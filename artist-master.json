@@ -1,0 +1,1908 @@
+{
+  "event": "spark2026-winter",
+  "scope": "event",
+  "version": "A001",
+  "artists": [
+    {
+      "id": "SP26-A0001",
+      "display_name": "LIT MOON",
+      "sources": [
+        "https://litmoon.jp/calendar/【特典あり】ライブ予定-7?mc_id=2049"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0002",
+      "display_name": "My_Stage",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0003",
+      "display_name": "山崎夢羽",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0004",
+      "display_name": "Root mimi",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0005",
+      "display_name": "シャルロット",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0006",
+      "display_name": "煌めき☆アンフォレント",
+      "sources": [
+        "https://x.com/kirafore_info"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0007",
+      "display_name": "MAGICAL SPEC",
+      "sources": [
+        "https://timetreeapp.com/public_calendars/magicalspec_official/events/3096584105376153157?locale=ja"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0008",
+      "display_name": "NEVER END ROLL",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0009",
+      "display_name": "myojou",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0010",
+      "display_name": "THE ORCHESTRA TOKYO",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0011",
+      "display_name": "ワガママなラストノート",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0012",
+      "display_name": "RiNCENT♯",
+      "sources": [
+        "https://rincent-official.com/news"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0013",
+      "display_name": "RAViDAVi",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0014",
+      "display_name": "君と見るそら",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0015",
+      "display_name": "Peel the Apple",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0016",
+      "display_name": "透色ドロップ",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0017",
+      "display_name": "フューチャーサイダー",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0018",
+      "display_name": "selfish",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0019",
+      "display_name": "ハルカエコー",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0020",
+      "display_name": "#よーよーよー",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0021",
+      "display_name": "Toi Toi Toi",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0022",
+      "display_name": "MyDearDarlin'",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0023",
+      "display_name": "#Mooove!",
+      "sources": [
+        "https://mooove.world/schedule/schedule-5286/"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0024",
+      "display_name": "かすみ草とステラ",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0025",
+      "display_name": "シンデレラ宣言！",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0026",
+      "display_name": "log you",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0027",
+      "display_name": "HzMe",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0028",
+      "display_name": "AKANECLUB.",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0029",
+      "display_name": "Palette Parade",
+      "sources": [
+        "https://paletteparade-idol.com/schedule/127028/"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0030",
+      "display_name": "Sophià la Mode",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0031",
+      "display_name": "太陽と踊れ月夜に唄え",
+      "sources": [
+        "https://taiyotsukiyo.com/news/live/2693/"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0032",
+      "display_name": "Bunny La Crew",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0033",
+      "display_name": "BNSI",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0034",
+      "display_name": "ZUTTOMOTTO",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0035",
+      "display_name": "ROOKEY♡ROOKEYS",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0036",
+      "display_name": "虜なるプレリュード",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0037",
+      "display_name": "Malcolm Mask McLaren",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0038",
+      "display_name": "NiLUNLOCK",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0039",
+      "display_name": "ハレとハレ！",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0040",
+      "display_name": "PIAGRIM",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0041",
+      "display_name": "Bibbidi Chu",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0042",
+      "display_name": "MixVeil",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0043",
+      "display_name": "マジカル・パンチライン",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0044",
+      "display_name": "SAI²Rium",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0045",
+      "display_name": "Melty BeaR",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0046",
+      "display_name": "SAISON",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0047",
+      "display_name": "ルージュブック",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0048",
+      "display_name": "メイビーME",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0049",
+      "display_name": "ルルネージュ",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0050",
+      "display_name": "テラテラ",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0051",
+      "display_name": "虹色の飛行少女",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0052",
+      "display_name": "点染テンセイ少女。",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0053",
+      "display_name": "碧の途中式",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0054",
+      "display_name": "17秒前の瞬きに光を",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0055",
+      "display_name": "ファーストプレイリスト",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0056",
+      "display_name": "KAMAITACI",
+      "sources": [
+        "https://kamaitaci.jp/event/detail.php?eid=5561"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0057",
+      "display_name": "LilyS/ash",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0058",
+      "display_name": "W.ダブルヴィー",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0059",
+      "display_name": "宵越しのアンサンブル",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0060",
+      "display_name": "びっくえんじぇる",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0061",
+      "display_name": "LAST PiECE",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0062",
+      "display_name": "あいすなっつ",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0063",
+      "display_name": "センチメンタル喫茶",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0064",
+      "display_name": "Maison*Lily",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0065",
+      "display_name": "リルアムール",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0066",
+      "display_name": "unFinale Tokyo",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0067",
+      "display_name": "スプスラッシュ",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0068",
+      "display_name": "YUGUREMI",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0069",
+      "display_name": "TEARS-ティアーズ-",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0070",
+      "display_name": "アオノシグナル",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0071",
+      "display_name": "NEFRALISE",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0072",
+      "display_name": "てんしめし！",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0073",
+      "display_name": "甘いものには毒がある。",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0074",
+      "display_name": "泡沫パーティーズ",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0075",
+      "display_name": "BabyDoll",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0076",
+      "display_name": "NORMiL",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0077",
+      "display_name": "MOMENT COLLECTION",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0078",
+      "display_name": "『TryVII』",
+      "sources": [],
+      "aliases": [
+        "「TryVII」"
+      ]
+    },
+    {
+      "id": "SP26-A0079",
+      "display_name": "Kitty_z",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0080",
+      "display_name": "オトメルキュール",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0081",
+      "display_name": "オカシリゾート",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0082",
+      "display_name": "昼夜逆転",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0083",
+      "display_name": "COLOR of COLOR",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0084",
+      "display_name": "Shibu3 project",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0085",
+      "display_name": "踊れ！神風",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0086",
+      "display_name": "Drawry.",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0087",
+      "display_name": "MATE×MATE!",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0088",
+      "display_name": "スターリットストーリー",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0089",
+      "display_name": "iCONiQ",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0090",
+      "display_name": "しろもん",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0091",
+      "display_name": "P1QUE",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0092",
+      "display_name": "iCON!",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0093",
+      "display_name": "ON THE AIR",
+      "sources": [],
+      "aliases": [
+        "ON THE AiR"
+      ]
+    },
+    {
+      "id": "SP26-A0094",
+      "display_name": "べるべっとセンテンス",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0095",
+      "display_name": "プライマリタイズ",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0096",
+      "display_name": "LOVE CHANT",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0097",
+      "display_name": "フィルフェリーチェ",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0098",
+      "display_name": "プエラの絶対値",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0099",
+      "display_name": "CoTei",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0100",
+      "display_name": "As a Cutie Pomeranian",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0101",
+      "display_name": "ネクスタリア",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0102",
+      "display_name": "限りなく白く",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0103",
+      "display_name": "JAPANARIZM",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0104",
+      "display_name": "ポジティブモンスター",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0105",
+      "display_name": "PATI PATI CANDY...☆",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0106",
+      "display_name": "SCRAMBLE SMILE",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0107",
+      "display_name": "君とのシナリオ",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0108",
+      "display_name": "Magi",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0109",
+      "display_name": "ミルフィオーレ",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0110",
+      "display_name": "玉響storage",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0111",
+      "display_name": "FLAPSTAR",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0112",
+      "display_name": "SMiLE DROP",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0113",
+      "display_name": "PSYRO",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0114",
+      "display_name": "Sistersあにま",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0115",
+      "display_name": "Dorothy∞Drop",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0116",
+      "display_name": "Cherie!",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0117",
+      "display_name": "HEROINES SCHOOL B1",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0118",
+      "display_name": "AiliceNoa",
+      "sources": [],
+      "aliases": [
+        "AiIiceNoa"
+      ]
+    },
+    {
+      "id": "SP26-A0119",
+      "display_name": "HEROINES SCHOOL C2",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0120",
+      "display_name": "MYUZAI",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0121",
+      "display_name": "HEROINES SCHOOL A2",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0122",
+      "display_name": "なないろパンダちゃん。",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0123",
+      "display_name": "BLUE REGRET。",
+      "sources": [],
+      "aliases": [
+        "BLUE REGRET."
+      ]
+    },
+    {
+      "id": "SP26-A0124",
+      "display_name": "Miluμ!",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0125",
+      "display_name": "MISS MY NOTES",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0126",
+      "display_name": "HERO CHARM",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0127",
+      "display_name": "KRD8",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0128",
+      "display_name": "New Crown",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0129",
+      "display_name": "文翠麗",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0130",
+      "display_name": "PHiZZ",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0131",
+      "display_name": "Innocent Lucia",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0132",
+      "display_name": "再生のルクトゥミー",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0133",
+      "display_name": "サイレントフィルム",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0134",
+      "display_name": "TRiSPHERE",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0135",
+      "display_name": "Claire♡Dolls",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0136",
+      "display_name": "空想ロマンス",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0137",
+      "display_name": "仮面女子",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0138",
+      "display_name": "純粋カフェラッテ",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0139",
+      "display_name": "瞬間シネマ",
+      "sources": [
+        "https://instalker.org/shunkancinema/status/2126300011260780858"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0140",
+      "display_name": "Noreco",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0141",
+      "display_name": "Aurora",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0142",
+      "display_name": "あ！恋見つけちゃいました…♡",
+      "sources": [],
+      "aliases": [
+        "あ！恋見つけちゃいました...♡"
+      ]
+    },
+    {
+      "id": "SP26-A0143",
+      "display_name": "LiVREAL",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0144",
+      "display_name": "sasanqua(船橋)",
+      "sources": [
+        "https://x.com/sasanquaunit"
+      ],
+      "aliases": [
+        "sasanqua（船橋）"
+      ],
+      "official_x": "https://x.com/sasanquaunit"
+    },
+    {
+      "id": "SP26-A0145",
+      "display_name": "UPローチ",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0146",
+      "display_name": "KAIJU ON THE STAGE",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0147",
+      "display_name": "Loulouchouchou",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0148",
+      "display_name": "antares",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0149",
+      "display_name": "蓋然性オルトイズム",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0150",
+      "display_name": "UNION FLEUR",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0151",
+      "display_name": "リットクロスxxx",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0152",
+      "display_name": "ツキナミ",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0153",
+      "display_name": "OLiDOL!",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0154",
+      "display_name": "メリーパレード",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0155",
+      "display_name": "NEOTOKYO-TRIBE",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0156",
+      "display_name": "アイドル革命",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0157",
+      "display_name": "LOOPARADE",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0158",
+      "display_name": "きみはれ。",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0159",
+      "display_name": "Lilite tune",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0160",
+      "display_name": "あたまのなかは8ビット⁉︎",
+      "sources": [],
+      "aliases": [
+        "あたまのなかは8ビット!?"
+      ]
+    },
+    {
+      "id": "SP26-A0161",
+      "display_name": "幻奏リフレクション",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0162",
+      "display_name": "Stella!",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0163",
+      "display_name": "7限目のフルール",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0164",
+      "display_name": "撫子の音返し",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0165",
+      "display_name": "ArcanaCharm",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0166",
+      "display_name": "ミライサガシ〜MIRAISAGASHI〜",
+      "sources": [],
+      "aliases": [
+        "ミライサガシ～MIRAISAGASHI～"
+      ]
+    },
+    {
+      "id": "SP26-A0167",
+      "display_name": "LUVRiX",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0168",
+      "display_name": "大スッキ♡新党！",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0169",
+      "display_name": "IVY",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0170",
+      "display_name": "iRiNE",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0171",
+      "display_name": "新世界ギルドール",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0172",
+      "display_name": "spiralia",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0173",
+      "display_name": "Blueberry Girls",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0174",
+      "display_name": "UNDO",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0175",
+      "display_name": "きっと大切だった",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0176",
+      "display_name": "メノニューイヤー",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0177",
+      "display_name": "Melodys High",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0178",
+      "display_name": "8°世界が変われば、",
+      "sources": [],
+      "aliases": [
+        "8° 世界が変われば、"
+      ]
+    },
+    {
+      "id": "SP26-A0179",
+      "display_name": "桃色革命",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0180",
+      "display_name": "このアイドルはフィクションです。",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0181",
+      "display_name": "SQRRL",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0182",
+      "display_name": "白地図プロローグ",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0183",
+      "display_name": "スターチスのラブレター",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0184",
+      "display_name": "LEVEL7",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0185",
+      "display_name": "可愛いって言わないと呪う！",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0186",
+      "display_name": "mementoa",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0187",
+      "display_name": "Brave Mental Orchestra",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0188",
+      "display_name": "ばたんキュン",
+      "sources": [],
+      "aliases": [
+        "ぱたんキュン"
+      ]
+    },
+    {
+      "id": "SP26-A0189",
+      "display_name": "IMUA",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0190",
+      "display_name": "BLUE DAYS CLUB",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0191",
+      "display_name": "MEMORI",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0192",
+      "display_name": "INSRiA",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0193",
+      "display_name": "アイドル失格",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0194",
+      "display_name": "夜明けの女神",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0195",
+      "display_name": "めろてぃっくちゃーむ",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0196",
+      "display_name": "透明な栞",
+      "sources": [
+        "https://toumeina-shiori.jp/350/"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0197",
+      "display_name": "RoLu ANGEL",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0198",
+      "display_name": "FLORERISA",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0199",
+      "display_name": "Rea Lis",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0200",
+      "display_name": "ぜろから☆すた→と",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0201",
+      "display_name": "ラナキュラ",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0202",
+      "display_name": "STAiNY",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0203",
+      "display_name": "花いろは",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0204",
+      "display_name": "パラディーク",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0205",
+      "display_name": "Sweet Alley",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0206",
+      "display_name": "RePLAY",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0207",
+      "display_name": "HIBANA",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0208",
+      "display_name": "Tohkei",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0209",
+      "display_name": "キングサリ",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0210",
+      "display_name": "Mirror,Mirror",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0211",
+      "display_name": "Kolokol",
+      "sources": [
+        "https://kolokol-official.com/schedule/detail/index/10844"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0212",
+      "display_name": "こみっきゅおん！",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0213",
+      "display_name": "マリークラウン",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0214",
+      "display_name": "chuLa",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0215",
+      "display_name": "カラフルスクリーム",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0216",
+      "display_name": "アンスリューム",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0217",
+      "display_name": "INUWASI",
+      "sources": [
+        "https://inuwasi.jp/event/detail.php?eid=5559"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0218",
+      "display_name": "夜光性アミューズ",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0219",
+      "display_name": "ハルニシオン",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0220",
+      "display_name": "ドラマチックレコード",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0221",
+      "display_name": "UtaGe!",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0222",
+      "display_name": "きゅ〜くる",
+      "sources": [],
+      "aliases": [
+        "きゅ～くる"
+      ]
+    },
+    {
+      "id": "SP26-A0223",
+      "display_name": "LittleSignal",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0224",
+      "display_name": "miao",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0225",
+      "display_name": "Lって何のLですか？",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0226",
+      "display_name": "恋に落ちる確率は限りなく低いが0じゃない",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0227",
+      "display_name": "ANOSORA",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0228",
+      "display_name": "サクヤコノハナ",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0229",
+      "display_name": "ネコプラpixx.",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0230",
+      "display_name": "シュレーディンガーの犬",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0231",
+      "display_name": "AMO million",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0232",
+      "display_name": "STARRY×NIGHT↗",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0233",
+      "display_name": "Pastel Closet",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0234",
+      "display_name": "amini",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0235",
+      "display_name": "AZATOY",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0236",
+      "display_name": "metarium",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0237",
+      "display_name": "feelNEO",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0238",
+      "display_name": "OS☆U",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0239",
+      "display_name": "One Last Bloom",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0240",
+      "display_name": "ポラリスマイル",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0241",
+      "display_name": "アキシブproject",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0242",
+      "display_name": "SEKAIE☆",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0243",
+      "display_name": "VVSiS",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0244",
+      "display_name": "PiRiRi",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0245",
+      "display_name": "ラビットビット",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0246",
+      "display_name": "天色のメロディー",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0247",
+      "display_name": "MAKE ONE",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0248",
+      "display_name": "あすとりーのうさぎ",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0249",
+      "display_name": "Mi'Line Hearts",
+      "sources": [],
+      "aliases": [
+        "Mi’Line Hearts"
+      ]
+    },
+    {
+      "id": "SP26-A0250",
+      "display_name": "ミライズ",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0251",
+      "display_name": "My Starry Diary",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0252",
+      "display_name": "夢みるアドレセンス",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0253",
+      "display_name": "ビーバイユー",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0254",
+      "display_name": "Beloved",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0255",
+      "display_name": "めろばぐ",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0256",
+      "display_name": "遥か、彼方。",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0257",
+      "display_name": "清麗使命女子",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0258",
+      "display_name": "neOen",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0259",
+      "display_name": "HEROINES SCHOOL A1",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0260",
+      "display_name": "HEROINES SCHOOL C1",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0261",
+      "display_name": "éclatcia",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0262",
+      "display_name": "はぐっと！",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0263",
+      "display_name": "シークレットシャノワール",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0264",
+      "display_name": "SUPER JYAPON",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0265",
+      "display_name": "蛍",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0266",
+      "display_name": "CURE'T",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0267",
+      "display_name": "ドキドキハキミノセイ",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0268",
+      "display_name": "異国のルミナリア",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0269",
+      "display_name": "Falench.",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0270",
+      "display_name": "Aproof",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0271",
+      "display_name": "&CUTE",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0272",
+      "display_name": "あくまで天使",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0273",
+      "display_name": "ブルーなままで",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0274",
+      "display_name": "hakanai",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0275",
+      "display_name": "#フラサービックル",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0276",
+      "display_name": "SEKAMONO",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0277",
+      "display_name": "思い出とプレゼント",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0278",
+      "display_name": "&youth!",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0279",
+      "display_name": "Coloration",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0280",
+      "display_name": "君と青",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0281",
+      "display_name": "もふる×クロス",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0282",
+      "display_name": "ワガマき",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0283",
+      "display_name": "Dozy✝Doze",
+      "sources": [],
+      "aliases": [
+        "Dozy+Doze"
+      ]
+    },
+    {
+      "id": "SP26-A0284",
+      "display_name": "笑う門には福来たる",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0285",
+      "display_name": "vVibe!",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0286",
+      "display_name": "LunaMoon",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0287",
+      "display_name": "キミニハネ",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0288",
+      "display_name": "FENRIR",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0289",
+      "display_name": "宙色シンドローム",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0290",
+      "display_name": "きゅんﾀﾋに一生を!?",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0291",
+      "display_name": "めろでぃーぷれいす",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0292",
+      "display_name": "ばり♡KAWA!!",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0293",
+      "display_name": "ESTLINK☆",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0294",
+      "display_name": "むーぷり",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0295",
+      "display_name": "Tialiss",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0296",
+      "display_name": "スキトオルアオ",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0297",
+      "display_name": "ANHEL",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0298",
+      "display_name": "SPRISE",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0299",
+      "display_name": "-天架-",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0300",
+      "display_name": "CULTURE HOLIC",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0301",
+      "display_name": "ミニスカポリス",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0302",
+      "display_name": "Reverse Tokyo",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0303",
+      "display_name": "あもるてぃえ",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0304",
+      "display_name": "永遠のセツナ",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0305",
+      "display_name": "マイナーガール",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0306",
+      "display_name": "ADMIRAL×BANQUET",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0307",
+      "display_name": "Fancy Film*",
+      "sources": [],
+      "aliases": []
+    },
+    {
+      "id": "SP26-A0308",
+      "display_name": "アイドルキャリア",
+      "sources": [],
+      "aliases": []
+    }
+  ]
+}
