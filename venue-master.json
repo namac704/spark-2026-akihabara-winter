@@ -1,0 +1,79 @@
+{
+  "version": "V002",
+  "checked": "2026-12-03",
+  "venues": [
+    {
+      "id": "stella",
+      "name": "アキバステラキューブ",
+      "address": "東京都千代田区外神田6-14-2",
+      "building": "サカイ末広ビル2F",
+      "source": "https://akiba-stella-cube.com/",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "bell",
+      "name": "ベルサール秋葉原",
+      "address": "東京都千代田区外神田3-12-8",
+      "building": "住友不動産秋葉原ビル",
+      "source": "https://toraticket-search.pia.jp/venue/venue_access_map.do?venueCd=BSAK",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "culture",
+      "name": "AKIBAカルチャーズ劇場",
+      "address": "東京都千代田区外神田1-7-6",
+      "building": "AKIBAカルチャーズZONE B1F",
+      "source": "https://akibalive.jp/access/",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "palms",
+      "name": "パームス秋葉原",
+      "address": "東京都千代田区外神田1-1-10",
+      "building": "パセラリゾーツAKIBAマルチエンターテインメント7F",
+      "source": "https://www.eventernote.com/places/884",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "soundnote",
+      "name": "SOUNDNOTE AKIHABARA",
+      "address": "東京都台東区台東1-27-1",
+      "building": "K3ビルB1F",
+      "source": "https://www.eventernote.com/places/19395",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "aoharium",
+      "name": "AOHARIUM TOKYO",
+      "address": "東京都千代田区神田和泉町1-2-19",
+      "building": "石井ビルB1F",
+      "source": "https://tiget.net/events/540641",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "convention",
+      "name": "秋葉原コンベンションホール",
+      "address": "東京都千代田区外神田1-18-13",
+      "building": "秋葉原ダイビル2F",
+      "source": "https://t.pia.jp/pia/venue/venue.do?venueCd=AHCH",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "ennichi",
+      "name": "縁日会場",
+      "address": null,
+      "building": null,
+      "latitude": null,
+      "longitude": null,
+      "location_status": "unverified",
+      "source": null
+    }
+  ]
+}

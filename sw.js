@@ -1,4 +1,4 @@
-const CACHE='spark2026-winter-shell-v08';
+const CACHE='spark2026-winter-shell-v10.0';
 const ROOT=new URL('./',self.location.href), INDEX=new URL('index.html',ROOT).href;
 const ASSETS=['index.html','manifest-v2.json','icon-192-v2.png','icon-512-v2.png','apple-touch-icon-v2.png'].map(p=>new URL(p,ROOT).href);
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(ASSETS.map(u=>new Request(u,{cache:'reload'})));await self.skipWaiting();})()));

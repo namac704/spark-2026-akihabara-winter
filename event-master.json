@@ -1,0 +1,15 @@
+{
+  "event": "SPARK2026 秋葉原冬祭",
+  "days": [
+    "2026-12-05",
+    "2026-12-06"
+  ],
+  "official_x": "https://x.com/SPARK_Fes",
+  "source": "https://eventerlog.com/ja/events/91d210f4-2ddb-4bb3-b0b3-f0544776bedc",
+  "ennichi_status": "schedule_available_location_unverified",
+  "venue_mapping": {
+    "conventionA": "convention",
+    "conventionB": "convention",
+    "ennichi": "ennichi"
+  }
+}
