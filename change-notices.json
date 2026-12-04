@@ -1,5 +1,5 @@
 {
-  "version": "N002",
+  "version": "N003",
   "event": "spark2026-winter",
   "records": [
     {
@@ -32,19 +32,19 @@
       "name": "SEKAIE☆",
       "start": 1020,
       "short": "要確認",
-      "detail": "要確認（同一ブース重複）",
+      "detail": "時刻・ブース要確認（出演者告知：17:50〜18:50／8番）",
       "status": "unresolved",
-      "source": "M004 comparison"
+      "source": "利用者提供出演者公式告知画像・主催者資料"
     },
     {
-      "day": "6",
+      "day": "5",
       "kind": "meet",
-      "name": "VVSiS",
-      "start": 1030,
-      "short": "要確認",
-      "detail": "要確認（同一ブース重複）",
-      "status": "unresolved",
-      "source": "M004 comparison"
+      "name": "PHiZZ",
+      "start": 1055,
+      "short": "短縮可能性",
+      "detail": "移動の都合により特典会時間が短くなる可能性あり（出演者告知）",
+      "status": "informational",
+      "source": "利用者提供出演者公式告知画像"
     }
   ]
 }
