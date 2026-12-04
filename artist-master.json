@@ -1,7 +1,7 @@
 {
   "event": "spark2026-winter",
   "scope": "event",
-  "version": "A015",
+  "version": "A018",
   "artists": [
     {
       "id": "SP26-A0001",
@@ -1794,7 +1794,7 @@
       ],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/taiyototsukiyo",
       "search_candidates": [
         "たいようとおどれつきよにうたえ",
         "たいつき"
@@ -1807,11 +1807,19 @@
             "たいようとおどれつきよにうたえ",
             "たいつき"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/taiyototsukiyo",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:47:19.060Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0032",
@@ -3205,12 +3213,21 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/ice_nuts_",
       "search_candidates": [],
-      "research": {},
+      "research": {
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/ice_nuts_",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:47:35.805Z",
+          "method": "human_review"
+        }
+      },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0063",
@@ -3218,12 +3235,21 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/senti_info",
       "search_candidates": [],
-      "research": {},
+      "research": {
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/senti_info",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:48:06.624Z",
+          "method": "human_review"
+        }
+      },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0064",
@@ -3278,12 +3304,21 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/rram_info",
       "search_candidates": [],
-      "research": {},
+      "research": {
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/rram_info",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:48:27.542Z",
+          "method": "human_review"
+        }
+      },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0066",
@@ -3291,7 +3326,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/unfinaletokyo",
       "search_candidates": [
         "アンフィナーレ東京"
       ],
@@ -3326,13 +3361,21 @@
           "notes": "Pass7: アカウント名指定検索。今回の結果では十分な根拠なし。",
           "candidate": "https://x.com/unfinaletokyo",
           "review_pass": 9
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "https://x.com/unfinaletokyo",
+          "official_x": "https://x.com/unfinaletokyo",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:43:05.527Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/unfinaletokyo"
       ],
-      "x_review_status": "method_attempted_unconfirmed"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0067",
@@ -3462,12 +3505,21 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/aoshigu_info",
       "search_candidates": [],
-      "research": {},
+      "research": {
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/aoshigu_info",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:48:37.846Z",
+          "method": "human_review"
+        }
+      },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0071",
@@ -3527,12 +3579,21 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/tenshimeshi",
       "search_candidates": [],
-      "research": {},
+      "research": {
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/tenshimeshi",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:48:44.056Z",
+          "method": "human_review"
+        }
+      },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0073",
@@ -3800,7 +3861,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/Kitty_z_idol",
       "search_candidates": [
         "キティーズ"
       ],
@@ -3811,11 +3872,19 @@
           "values": [
             "キティーズ"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/Kitty_z_idol",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:48:59.655Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0080",
@@ -3854,12 +3923,21 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/okashi_staff",
       "search_candidates": [],
-      "research": {},
+      "research": {
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/okashi_staff",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:49:08.500Z",
+          "method": "human_review"
+        }
+      },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0082",
@@ -3867,7 +3945,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/cygt_official",
       "search_candidates": [
         "ちゅうやぎゃくてん"
       ],
@@ -3878,11 +3956,19 @@
           "values": [
             "ちゅうやぎゃくてん"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/cygt_official",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:49:27.985Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0083",
@@ -4178,12 +4264,21 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/shiromon_idol",
       "search_candidates": [],
-      "research": {},
+      "research": {
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/shiromon_idol",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:49:36.584Z",
+          "method": "human_review"
+        }
+      },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0091",
@@ -4191,7 +4286,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/P1QUE_info",
       "search_candidates": [
         "ピーク"
       ],
@@ -4202,11 +4297,19 @@
           "values": [
             "ピーク"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/P1QUE_info",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:49:47.889Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0092",
@@ -4329,12 +4432,21 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/primarytides",
       "search_candidates": [],
-      "research": {},
+      "research": {
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/primarytides",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:49:59.786Z",
+          "method": "human_review"
+        }
+      },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0096",
@@ -4706,7 +4818,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/moricircle",
       "search_candidates": [
         "ポジモン"
       ],
@@ -4717,11 +4829,19 @@
           "values": [
             "ポジモン"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/moricircle",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:50:10.443Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0105",
@@ -4791,7 +4911,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/SCRAMBLE_SMILE",
       "search_candidates": [
         "スクランブルスマイル",
         "スクスマ"
@@ -4804,11 +4924,19 @@
             "スクランブルスマイル",
             "スクスマ"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/SCRAMBLE_SMILE",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:50:22.950Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0107",
@@ -4903,12 +5031,21 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/milfi_info",
       "search_candidates": [],
-      "research": {},
+      "research": {
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/milfi_info",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:50:40.954Z",
+          "method": "human_review"
+        }
+      },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0110",
@@ -4916,7 +5053,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/tamayurastorage",
       "search_candidates": [
         "たまゆらストレージ"
       ],
@@ -4927,11 +5064,19 @@
           "values": [
             "たまゆらストレージ"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/tamayurastorage",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:51:10.300Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0111",
@@ -5201,7 +5346,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/Heroineschool",
       "search_candidates": [
         "ヒロインズスクールB1"
       ],
@@ -5212,11 +5357,19 @@
           "values": [
             "ヒロインズスクールB1"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/Heroineschool",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:53:40.734Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0118",
@@ -5276,7 +5429,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/Heroineschool",
       "search_candidates": [
         "ヒロインズスクールC2"
       ],
@@ -5287,11 +5440,26 @@
           "values": [
             "ヒロインズスクールC2"
           ]
+        },
+        "A016": {
+          "status": "hold",
+          "candidate": "",
+          "official_x": "",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:54:12.549Z",
+          "method": "human_review"
+        },
+        "A017": {
+          "status": "confirmed",
+          "official_x": "https://x.com/Heroineschool",
+          "method": "human_review_shared_account_confirmation",
+          "date": "2026-12-04",
+          "note": "User confirmed all HEROINES SCHOOL units use the same official X account; original hold caused by extension duplicate guard."
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A017_human_review_shared"
     },
     {
       "id": "SP26-A0120",
@@ -5299,7 +5467,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/MYUZAI_idol",
       "search_candidates": [
         "ミューザイ"
       ],
@@ -5324,13 +5492,21 @@
           "notes": "Pass7: アカウント名指定検索。今回の結果では十分な根拠なし。",
           "candidate": "https://x.com/MYUZAI_idol",
           "review_pass": 9
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "https://x.com/MYUZAI_idol",
+          "official_x": "https://x.com/MYUZAI_idol",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:43:23.391Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/MYUZAI_idol"
       ],
-      "x_review_status": "method_attempted_unconfirmed"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0121",
@@ -5338,7 +5514,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/Heroineschool",
       "search_candidates": [
         "ヒロインズスクールA2"
       ],
@@ -5349,11 +5525,26 @@
           "values": [
             "ヒロインズスクールA2"
           ]
+        },
+        "A016": {
+          "status": "hold",
+          "candidate": "",
+          "official_x": "",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:54:25.562Z",
+          "method": "human_review"
+        },
+        "A017": {
+          "status": "confirmed",
+          "official_x": "https://x.com/Heroineschool",
+          "method": "human_review_shared_account_confirmation",
+          "date": "2026-12-04",
+          "note": "User confirmed all HEROINES SCHOOL units use the same official X account; original hold caused by extension duplicate guard."
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A017_human_review_shared"
     },
     {
       "id": "SP26-A0122",
@@ -5738,7 +5929,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/Innocent_Lucia_",
       "search_candidates": [
         "イノセントルチア"
       ],
@@ -5766,13 +5957,21 @@
           "notes": "Pass7: アカウント名指定検索。今回の結果では十分な根拠なし。",
           "candidate": "https://x.com/Innocent_Lucia_",
           "review_pass": 9
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "https://x.com/Innocent_Lucia_",
+          "official_x": "https://x.com/Innocent_Lucia_",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:43:33.952Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/Innocent_Lucia_"
       ],
-      "x_review_status": "method_attempted_unconfirmed"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0132",
@@ -5780,7 +5979,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/LTM__official",
       "search_candidates": [
         "さいせいのるくとぅみー"
       ],
@@ -5791,11 +5990,19 @@
           "values": [
             "さいせいのるくとぅみー"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/LTM__official",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:54:33.797Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0133",
@@ -5803,12 +6010,21 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/silentfilm_info",
       "search_candidates": [],
-      "research": {},
+      "research": {
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/silentfilm_info",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:54:42.416Z",
+          "method": "human_review"
+        }
+      },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0134",
@@ -5816,7 +6032,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/tri_sphere",
       "search_candidates": [
         "トライスフィア"
       ],
@@ -5827,11 +6043,19 @@
           "values": [
             "トライスフィア"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/tri_sphere",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:54:59.787Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0135",
@@ -5919,7 +6143,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/AliceProject_mb",
       "search_candidates": [
         "かめんじょし"
       ],
@@ -5930,11 +6154,19 @@
           "values": [
             "かめんじょし"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/AliceProject_mb",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:55:52.480Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0138",
@@ -5986,7 +6218,7 @@
       ],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/shunkancinema",
       "search_candidates": [
         "しゅんかんシネマ",
         "しゅんかんしねま"
@@ -6016,13 +6248,21 @@
           "notes": "Pass7: アカウント名指定検索。今回の結果では十分な根拠なし。",
           "candidate": "https://x.com/shunkancinema",
           "review_pass": 9
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "https://x.com/shunkancinema",
+          "official_x": "https://x.com/shunkancinema",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:43:39.735Z",
+          "method": "human_review"
         }
       },
       "research_status": "partial",
       "x_candidates": [
         "https://x.com/shunkancinema"
       ],
-      "x_review_status": "method_attempted_unconfirmed"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0140",
@@ -6297,7 +6537,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/kaiju_staff",
       "search_candidates": [
         "カイジュウオンザステージ"
       ],
@@ -6308,11 +6548,19 @@
           "values": [
             "カイジュウオンザステージ"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/kaiju_staff",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:56:32.269Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0147",
@@ -6493,12 +6741,21 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/litcross_xxx",
       "search_candidates": [],
-      "research": {},
+      "research": {
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/litcross_xxx",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:56:58.197Z",
+          "method": "human_review"
+        }
+      },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0152",
@@ -6537,12 +6794,21 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/ol__idol",
       "search_candidates": [],
-      "research": {},
+      "research": {
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/ol__idol",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:57:10.383Z",
+          "method": "human_review"
+        }
+      },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0154",
@@ -6635,7 +6901,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/idolkakumei_tw",
       "search_candidates": [
         "あいどるかくめい"
       ],
@@ -6646,11 +6912,19 @@
           "values": [
             "あいどるかくめい"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/idolkakumei_tw",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:57:29.765Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0157",
@@ -6844,7 +7118,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/g_reflection",
       "search_candidates": [
         "げんそうりふれくしょん"
       ],
@@ -6855,11 +7129,19 @@
           "values": [
             "げんそうりふれくしょん"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/g_reflection",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:57:47.485Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0162",
@@ -6867,7 +7149,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/stella_701",
       "search_candidates": [
         "ステラ"
       ],
@@ -6878,11 +7160,25 @@
           "values": [
             "ステラ"
           ]
+        },
+        "A016": {
+          "status": "not_found",
+          "candidate": "",
+          "official_x": "",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:00:09.782Z",
+          "method": "human_review"
+        },
+        "A018": {
+          "status": "confirmed",
+          "official_x": "https://x.com/stella_701",
+          "method": "human_review_user_supplied",
+          "date": "2026-12-04"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A018_human_review"
     },
     {
       "id": "SP26-A0163",
@@ -6890,7 +7186,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/nanafuru_",
       "search_candidates": [
         "ななげんめのふるーる",
         "ななフル"
@@ -6903,11 +7199,19 @@
             "ななげんめのふるーる",
             "ななフル"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/nanafuru_",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:00:20.007Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0164",
@@ -6915,7 +7219,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/nno_official_",
       "search_candidates": [
         "なでしこのおとがえし"
       ],
@@ -6926,11 +7230,19 @@
           "values": [
             "なでしこのおとがえし"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/nno_official_",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:00:38.359Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0165",
@@ -7080,7 +7392,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/daisukki_of",
       "search_candidates": [
         "だいすっきしんとう"
       ],
@@ -7091,11 +7403,19 @@
           "values": [
             "だいすっきしんとう"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/daisukki_of",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:00:56.502Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0169",
@@ -7317,7 +7637,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/UNDO_Official",
       "search_candidates": [
         "アンドゥ"
       ],
@@ -7328,11 +7648,25 @@
           "values": [
             "アンドゥ"
           ]
+        },
+        "A016": {
+          "status": "not_found",
+          "candidate": "",
+          "official_x": "",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:01:36.123Z",
+          "method": "human_review"
+        },
+        "A018": {
+          "status": "confirmed",
+          "official_x": "https://x.com/UNDO_Official",
+          "method": "human_review_user_supplied",
+          "date": "2026-12-04"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A018_human_review"
     },
     {
       "id": "SP26-A0175",
@@ -7340,7 +7674,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/kittotaisetsu",
       "search_candidates": [
         "きっとたいせつだった"
       ],
@@ -7351,11 +7685,19 @@
           "values": [
             "きっとたいせつだった"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/kittotaisetsu",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:01:45.904Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0176",
@@ -7581,7 +7923,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/SQRRL_official",
       "search_candidates": [
         "スクワール"
       ],
@@ -7592,11 +7934,19 @@
           "values": [
             "スクワール"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/SQRRL_official",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:02:20.594Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0182",
@@ -7604,7 +7954,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/HCPL_official",
       "search_candidates": [
         "はくちずぷろろーぐ"
       ],
@@ -7615,11 +7965,19 @@
           "values": [
             "はくちずぷろろーぐ"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/HCPL_official",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:02:35.135Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0183",
@@ -7627,12 +7985,21 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/stalove_staff",
       "search_candidates": [],
-      "research": {},
+      "research": {
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/stalove_staff",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:02:45.637Z",
+          "method": "human_review"
+        }
+      },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0184",
@@ -7831,12 +8198,21 @@
         "ぱたんキュン"
       ],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/batakyun_idol",
       "search_candidates": [],
-      "research": {},
+      "research": {
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/batakyun_idol",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:02:55.830Z",
+          "method": "human_review"
+        }
+      },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0189",
@@ -8065,7 +8441,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/memolan_yoake",
       "search_candidates": [
         "よあけのめがみ"
       ],
@@ -8076,11 +8452,19 @@
           "values": [
             "よあけのめがみ"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/memolan_yoake",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:03:05.022Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0195",
@@ -8088,12 +8472,21 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/merotic_charm",
       "search_candidates": [],
-      "research": {},
+      "research": {
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/merotic_charm",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:03:11.638Z",
+          "method": "human_review"
+        }
+      },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0196",
@@ -8103,7 +8496,7 @@
       ],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/toumeinashiori",
       "search_candidates": [
         "とうめいなしおり"
       ],
@@ -8114,11 +8507,19 @@
           "values": [
             "とうめいなしおり"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/toumeinashiori",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:03:19.070Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0197",
@@ -8126,7 +8527,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/rolu_angel",
       "search_candidates": [
         "ロルエンジェル"
       ],
@@ -8137,11 +8538,19 @@
           "values": [
             "ロルエンジェル"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/rolu_angel",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:03:33.245Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0198",
@@ -9983,7 +10392,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/AMO_million",
       "search_candidates": [
         "アモミリオン"
       ],
@@ -10019,13 +10428,21 @@
           "notes": "",
           "candidate": "https://x.com/AMO_million",
           "review_pass": 9
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "https://x.com/AMO_million",
+          "official_x": "https://x.com/AMO_million",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:43:50.411Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/AMO_million"
       ],
-      "x_review_status": "method_attempted_unconfirmed"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0232",
@@ -10033,7 +10450,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/STN_gmg",
       "search_candidates": [
         "スターリーナイト"
       ],
@@ -10059,13 +10476,21 @@
           "notes": "",
           "candidate": "https://x.com/STN_gmg",
           "review_pass": 9
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "https://x.com/STN_gmg",
+          "official_x": "https://x.com/STN_gmg",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:43:55.660Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/STN_gmg"
       ],
-      "x_review_status": "method_attempted_unconfirmed"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0233",
@@ -10535,7 +10960,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/SEKAIEofficial",
       "search_candidates": [
         "セカイエ",
         "せかいえ"
@@ -10570,13 +10995,21 @@
           "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
           "candidate": "https://x.com/SEKAIEofficial",
           "review_pass": 9
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "https://x.com/SEKAIEofficial",
+          "official_x": "https://x.com/SEKAIEofficial",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:44:02.027Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/SEKAIEofficial"
       ],
-      "x_review_status": "method_attempted_unconfirmed"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0243",
@@ -10584,7 +11017,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/vvsis_official",
       "search_candidates": [
         "ビビシス"
       ],
@@ -10612,13 +11045,21 @@
           "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
           "candidate": "https://x.com/vvsis_official",
           "review_pass": 9
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "https://x.com/vvsis_official",
+          "official_x": "https://x.com/vvsis_official",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:44:23.477Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/vvsis_official"
       ],
-      "x_review_status": "method_attempted_unconfirmed"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0244",
@@ -10626,7 +11067,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/PiRiRiofficial",
       "search_candidates": [
         "ピリリ"
       ],
@@ -10662,13 +11103,21 @@
           "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
           "candidate": "https://x.com/PiRiRiofficial",
           "review_pass": 9
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "https://x.com/PiRiRiofficial",
+          "official_x": "https://x.com/PiRiRiofficial",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:44:33.955Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/PiRiRiofficial"
       ],
-      "x_review_status": "method_attempted_unconfirmed"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0245",
@@ -10676,7 +11125,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/rabbitbit2022",
       "search_candidates": [],
       "research": {
         "A009": {
@@ -10693,13 +11142,21 @@
           "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
           "candidate": "https://x.com/rabbitbit2022",
           "review_pass": 9
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "https://x.com/rabbitbit2022",
+          "official_x": "https://x.com/rabbitbit2022",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:44:40.421Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/rabbitbit2022"
       ],
-      "x_review_status": "method_attempted_unconfirmed"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0246",
@@ -10707,7 +11164,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/amamelo_info",
       "search_candidates": [
         "あまいろのめろでぃー"
       ],
@@ -10718,11 +11175,19 @@
           "values": [
             "あまいろのめろでぃー"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/amamelo_info",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:03:39.413Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0247",
@@ -10769,12 +11234,21 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/Asutory_Usagi",
       "search_candidates": [],
-      "research": {},
+      "research": {
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/Asutory_Usagi",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:03:49.371Z",
+          "method": "human_review"
+        }
+      },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0249",
@@ -10822,12 +11296,21 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/merise_info",
       "search_candidates": [],
-      "research": {},
+      "research": {
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/merise_info",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:03:58.996Z",
+          "method": "human_review"
+        }
+      },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0251",
@@ -10944,12 +11427,21 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/bebyu_official",
       "search_candidates": [],
-      "research": {},
+      "research": {
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/bebyu_official",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:04:11.414Z",
+          "method": "human_review"
+        }
+      },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0254",
@@ -10957,7 +11449,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/be_loved2024",
       "search_candidates": [
         "ビーラブド"
       ],
@@ -10985,13 +11477,21 @@
           "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
           "candidate": "https://x.com/be_loved2024/",
           "review_pass": 9
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "https://x.com/be_loved2024",
+          "official_x": "https://x.com/be_loved2024",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:44:46.210Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/be_loved2024/"
       ],
-      "x_review_status": "method_attempted_unconfirmed"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0255",
@@ -10999,12 +11499,21 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/melo__bug",
       "search_candidates": [],
-      "research": {},
+      "research": {
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/melo__bug",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:04:19.076Z",
+          "method": "human_review"
+        }
+      },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0256",
@@ -11052,7 +11561,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/211idol",
       "search_candidates": [
         "せいれいしめいじょし"
       ],
@@ -11078,13 +11587,21 @@
           "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
           "candidate": "https://x.com/211idol",
           "review_pass": 9
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "https://x.com/211idol",
+          "official_x": "https://x.com/211idol",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:44:59.044Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/211idol"
       ],
-      "x_review_status": "method_attempted_unconfirmed"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0258",
@@ -11134,7 +11651,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/Heroineschool",
       "search_candidates": [
         "ヒロインズスクールA1"
       ],
@@ -11145,11 +11662,26 @@
           "values": [
             "ヒロインズスクールA1"
           ]
+        },
+        "A016": {
+          "status": "hold",
+          "candidate": "",
+          "official_x": "",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:04:46.039Z",
+          "method": "human_review"
+        },
+        "A017": {
+          "status": "confirmed",
+          "official_x": "https://x.com/Heroineschool",
+          "method": "human_review_shared_account_confirmation",
+          "date": "2026-12-04",
+          "note": "User confirmed all HEROINES SCHOOL units use the same official X account; original hold caused by extension duplicate guard."
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A017_human_review_shared"
     },
     {
       "id": "SP26-A0260",
@@ -11157,7 +11689,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/Heroineschool",
       "search_candidates": [
         "ヒロインズスクールC1"
       ],
@@ -11168,11 +11700,26 @@
           "values": [
             "ヒロインズスクールC1"
           ]
+        },
+        "A016": {
+          "status": "hold",
+          "candidate": "",
+          "official_x": "",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:04:55.714Z",
+          "method": "human_review"
+        },
+        "A017": {
+          "status": "confirmed",
+          "official_x": "https://x.com/Heroineschool",
+          "method": "human_review_shared_account_confirmation",
+          "date": "2026-12-04",
+          "note": "User confirmed all HEROINES SCHOOL units use the same official X account; original hold caused by extension duplicate guard."
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A017_human_review_shared"
     },
     {
       "id": "SP26-A0261",
@@ -11180,7 +11727,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/eclatcia_EIP",
       "search_candidates": [
         "エクラシア"
       ],
@@ -11206,13 +11753,21 @@
           "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
           "candidate": "https://x.com/eclatcia_EIP",
           "review_pass": 9
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "https://x.com/eclatcia_EIP",
+          "official_x": "https://x.com/eclatcia_EIP",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:45:03.497Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/eclatcia_EIP"
       ],
-      "x_review_status": "method_attempted_unconfirmed"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0262",
@@ -11220,7 +11775,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/huggto_official",
       "search_candidates": [],
       "research": {
         "A009": {
@@ -11237,13 +11792,21 @@
           "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
           "candidate": "https://x.com/huggto_official",
           "review_pass": 9
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "https://x.com/huggto_official",
+          "official_x": "https://x.com/huggto_official",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:45:07.035Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/huggto_official"
       ],
-      "x_review_status": "method_attempted_unconfirmed"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0263",
@@ -11326,7 +11889,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/_HOTARUofficial",
       "search_candidates": [
         "ほたる"
       ],
@@ -11352,13 +11915,21 @@
           "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
           "candidate": "https://x.com/_HOTARUofficial",
           "review_pass": 9
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "https://x.com/_HOTARUofficial",
+          "official_x": "https://x.com/_HOTARUofficial",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:45:11.961Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/_HOTARUofficial"
       ],
-      "x_review_status": "method_attempted_unconfirmed"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0266",
@@ -11527,7 +12098,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/aproof_official",
       "search_candidates": [
         "アプルーフ"
       ],
@@ -11555,13 +12126,21 @@
           "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
           "candidate": "https://x.com/aproof_official",
           "review_pass": 9
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "https://x.com/aproof_official",
+          "official_x": "https://x.com/aproof_official",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:45:29.795Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/aproof_official"
       ],
-      "x_review_status": "method_attempted_unconfirmed"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0271",
@@ -11569,7 +12148,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/andcute_idol",
       "search_candidates": [
         "アンドキュート"
       ],
@@ -11580,11 +12159,19 @@
           "values": [
             "アンドキュート"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/andcute_idol",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:05:39.896Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0272",
@@ -11592,7 +12179,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/akuten_info",
       "search_candidates": [
         "あくまでてんし"
       ],
@@ -11603,11 +12190,19 @@
           "values": [
             "あくまでてんし"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/akuten_info",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:06:09.322Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0273",
@@ -11615,12 +12210,21 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/_stay_blue",
       "search_candidates": [],
-      "research": {},
+      "research": {
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/_stay_blue",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:06:17.772Z",
+          "method": "human_review"
+        }
+      },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0274",
@@ -11693,7 +12297,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/FULABI_STAFF",
       "search_candidates": [
         "フラビ"
       ],
@@ -11704,11 +12308,19 @@
           "values": [
             "フラビ"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/FULABI_STAFF",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:06:25.153Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0276",
@@ -11754,7 +12366,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/omoidetopresent",
       "search_candidates": [
         "おもいでとぷれぜんと"
       ],
@@ -11765,11 +12377,19 @@
           "values": [
             "おもいでとぷれぜんと"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/omoidetopresent",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:06:33.788Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0278",
@@ -11817,7 +12437,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/Coloration_n",
       "search_candidates": [
         "カラレーション"
       ],
@@ -11843,13 +12463,21 @@
           "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
           "candidate": "https://x.com/Coloration_n",
           "review_pass": 9
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "https://x.com/Coloration_n",
+          "official_x": "https://x.com/Coloration_n",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:45:45.467Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/Coloration_n"
       ],
-      "x_review_status": "method_attempted_unconfirmed"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0280",
@@ -11897,12 +12525,21 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/mofrucrossinfo",
       "search_candidates": [],
-      "research": {},
+      "research": {
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/mofrucrossinfo",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:06:41.179Z",
+          "method": "human_review"
+        }
+      },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0282",
@@ -11943,7 +12580,7 @@
         "Dozy+Doze"
       ],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/DozyDoze_neo",
       "search_candidates": [
         "ドージードーズ"
       ],
@@ -11971,13 +12608,21 @@
           "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
           "candidate": "https://x.com/DozyDoze_neo",
           "review_pass": 9
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "https://x.com/DozyDoze_neo",
+          "official_x": "https://x.com/DozyDoze_neo",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:45:54.235Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/DozyDoze_neo"
       ],
-      "x_review_status": "method_attempted_unconfirmed"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0284",
@@ -11985,7 +12630,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/warafuku_info",
       "search_candidates": [
         "わらうかどにはふくきたる"
       ],
@@ -11996,11 +12641,19 @@
           "values": [
             "わらうかどにはふくきたる"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/warafuku_info",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:06:48.653Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0285",
@@ -12008,7 +12661,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/vVibemuse",
       "search_candidates": [
         "バイブ"
       ],
@@ -12034,13 +12687,21 @@
           "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
           "candidate": "https://x.com/vVibemuse",
           "review_pass": 9
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "https://x.com/vVibemuse",
+          "official_x": "https://x.com/vVibemuse",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:46:01.004Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/vVibemuse"
       ],
-      "x_review_status": "method_attempted_unconfirmed"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0286",
@@ -12048,7 +12709,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/LunaMoon_idol",
       "search_candidates": [
         "ルナムーン"
       ],
@@ -12076,13 +12737,21 @@
           "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
           "candidate": "https://x.com/LunaMoon_idol",
           "review_pass": 9
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "https://x.com/LunaMoon_idol",
+          "official_x": "https://x.com/LunaMoon_idol",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:46:16.688Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/LunaMoon_idol"
       ],
-      "x_review_status": "method_attempted_unconfirmed"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0287",
@@ -12090,12 +12759,21 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/kiminihane_info",
       "search_candidates": [],
-      "research": {},
+      "research": {
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/kiminihane_info",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:07:03.414Z",
+          "method": "human_review"
+        }
+      },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0288",
@@ -12103,7 +12781,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/FENRIR_idol",
       "search_candidates": [
         "フェンリル"
       ],
@@ -12114,11 +12792,19 @@
           "values": [
             "フェンリル"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/FENRIR_idol",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:07:28.247Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0289",
@@ -12126,7 +12812,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/sorairo_sdm",
       "search_candidates": [
         "そらいろしんどろーむ"
       ],
@@ -12137,11 +12823,19 @@
           "values": [
             "そらいろしんどろーむ"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/sorairo_sdm",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:07:39.540Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0290",
@@ -12189,12 +12883,21 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/melopl_official",
       "search_candidates": [],
-      "research": {},
+      "research": {
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/melopl_official",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:07:49.973Z",
+          "method": "human_review"
+        }
+      },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0292",
@@ -12202,12 +12905,21 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/barikawa_STAFF",
       "search_candidates": [],
-      "research": {},
+      "research": {
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/barikawa_STAFF",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:08:10.126Z",
+          "method": "human_review"
+        }
+      },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0293",
@@ -12255,20 +12967,31 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/mupuri_official",
       "search_candidates": [],
-      "research": {},
+      "research": {
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/mupuri_official",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:08:27.787Z",
+          "method": "human_review"
+        }
+      },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0295",
       "display_name": "Tialiss",
       "sources": [],
-      "aliases": [],
+      "aliases": [
+        "あいむふろむ！"
+      ],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/Imfrom_idol",
       "search_candidates": [
         "ティアリス"
       ],
@@ -12279,11 +13002,26 @@
           "values": [
             "ティアリス"
           ]
+        },
+        "A016": {
+          "status": "not_found",
+          "candidate": "",
+          "official_x": "",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:09:42.133Z",
+          "method": "human_review"
+        },
+        "A018": {
+          "status": "confirmed",
+          "official_x": "https://x.com/Imfrom_idol",
+          "method": "human_review_user_supplied",
+          "date": "2026-12-04",
+          "note": "User supplied announcement image stating あいむふろむ！（Tialiss）; account supplied by user."
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A018_human_review"
     },
     {
       "id": "SP26-A0296",
@@ -12291,12 +13029,21 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/sukitoruao",
       "search_candidates": [],
-      "research": {},
+      "research": {
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/sukitoruao",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:09:52.229Z",
+          "method": "human_review"
+        }
+      },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0297",
@@ -12304,7 +13051,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/ANHEL_neo",
       "search_candidates": [
         "アンヘル"
       ],
@@ -12315,11 +13062,25 @@
           "values": [
             "アンヘル"
           ]
+        },
+        "A016": {
+          "status": "not_found",
+          "candidate": "",
+          "official_x": "",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:10:08.740Z",
+          "method": "human_review"
+        },
+        "A018": {
+          "status": "confirmed",
+          "official_x": "https://x.com/ANHEL_neo",
+          "method": "human_review_user_supplied",
+          "date": "2026-12-04"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A018_human_review"
     },
     {
       "id": "SP26-A0298",
@@ -12327,7 +13088,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/SPRISE_OFFICIAL",
       "search_candidates": [
         "スプライズ"
       ],
@@ -12353,13 +13114,21 @@
           "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
           "candidate": "https://x.com/SPRISE_OFFICIAL",
           "review_pass": 9
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "https://x.com/SPRISE_OFFICIAL",
+          "official_x": "https://x.com/SPRISE_OFFICIAL",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:46:29.063Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/SPRISE_OFFICIAL"
       ],
-      "x_review_status": "method_attempted_unconfirmed"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0299",
@@ -12367,7 +13136,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/tenka_629",
       "search_candidates": [
         "てんか"
       ],
@@ -12378,11 +13147,19 @@
           "values": [
             "てんか"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/tenka_629",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:10:18.118Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0300",
@@ -12390,7 +13167,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/CULHOLI",
       "search_candidates": [
         "カルチャーホリック"
       ],
@@ -12401,11 +13178,19 @@
           "values": [
             "カルチャーホリック"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/CULHOLI",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:10:32.989Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0301",
@@ -12413,12 +13198,21 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/minisuka18",
       "search_candidates": [],
-      "research": {},
+      "research": {
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/minisuka18",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:10:42.102Z",
+          "method": "human_review"
+        }
+      },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0302",
@@ -12426,7 +13220,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/Reverse_Tokyo",
       "search_candidates": [
         "リバース東京"
       ],
@@ -12437,11 +13231,19 @@
           "values": [
             "リバース東京"
           ]
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/Reverse_Tokyo",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:10:54.935Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0303",
@@ -12449,12 +13251,21 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/amortier_",
       "search_candidates": [],
-      "research": {},
+      "research": {
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/amortier_",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:11:27.170Z",
+          "method": "human_review"
+        }
+      },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0304",
@@ -12462,7 +13273,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/eienno_setsuna",
       "search_candidates": [
         "えいえんのせつな"
       ],
@@ -12488,13 +13299,21 @@
           "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
           "candidate": "https://x.com/eienno_setsuna",
           "review_pass": 9
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "https://x.com/eienno_setsuna",
+          "official_x": "https://x.com/eienno_setsuna",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:46:34.489Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/eienno_setsuna"
       ],
-      "x_review_status": "method_attempted_unconfirmed"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0305",
@@ -12502,7 +13321,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/minorgirl_info",
       "search_candidates": [],
       "research": {
         "A009": {
@@ -12519,13 +13338,21 @@
           "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
           "candidate": "https://x.com/minorgirl_info",
           "review_pass": 9
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "https://x.com/minorgirl_info",
+          "official_x": "https://x.com/minorgirl_info",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:46:39.655Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/minorgirl_info"
       ],
-      "x_review_status": "method_attempted_unconfirmed"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0306",
@@ -12533,7 +13360,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/adban_official",
       "search_candidates": [
         "アドミラルバンケット"
       ],
@@ -12561,13 +13388,21 @@
           "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
           "candidate": "https://x.com/adban_official/",
           "review_pass": 9
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "https://x.com/adban_official",
+          "official_x": "https://x.com/adban_official",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:46:46.006Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/adban_official/"
       ],
-      "x_review_status": "method_attempted_unconfirmed"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0307",
@@ -12575,7 +13410,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/FancyFilm_info",
       "search_candidates": [
         "ファンシーフィルム",
         "ふぁんふぃる"
@@ -12610,13 +13445,21 @@
           "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
           "candidate": "https://x.com/FancyFilm_info",
           "review_pass": 9
+        },
+        "A016": {
+          "status": "confirmed",
+          "candidate": "https://x.com/FancyFilm_info",
+          "official_x": "https://x.com/FancyFilm_info",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T04:46:52.366Z",
+          "method": "human_review"
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/FancyFilm_info"
       ],
-      "x_review_status": "method_attempted_unconfirmed"
+      "x_review_status": "registered_A016_human_review"
     },
     {
       "id": "SP26-A0308",
@@ -12624,12 +13467,21 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/idolcareer25",
       "search_candidates": [],
-      "research": {},
+      "research": {
+        "A016": {
+          "status": "confirmed",
+          "candidate": "",
+          "official_x": "https://x.com/idolcareer25",
+          "evidence_url": "",
+          "checked_at": "2026-12-04T05:11:45.724Z",
+          "method": "human_review"
+        }
+      },
       "research_status": "pending",
       "x_candidates": [],
-      "x_review_status": "not_acquired"
+      "x_review_status": "registered_A016_human_review"
     }
   ]
 }

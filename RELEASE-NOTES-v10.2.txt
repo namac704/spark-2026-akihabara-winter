@@ -1,0 +1,11 @@
+v10.2 / D006 M003 E001 A018 V003 N001
+2026-12-04
+透明な栞・MixVeil: supplied official screenshots agree with existing six time slots. MixVeil booth 6F text differs from numeric booth 6; do not interpret as floor.
+spiralia: 12/5 meet and ennichi marked participation absent, original slots retained, corroborated by member post mirror; original X not retrieved.
+Palette Parade: current official homepage agrees with 21:35–22:35; M003 removes time warning; older detail page conflicts.
+-天架-: no 12/5 slot in D006; no added slot.
+12/6 wristband location and ennichi location unverified.
+Grok identity review not a release gate.
+Update: next shell version shown as explicit update control. Notice changes require a new appVersion release. Old v10.1 shell needs reopening/reload.
+
+Pre-release r6: distinguish artist announcements from organizer announcements in event guide and ennichi display. Unverified means not confirmed by this app. Schedule and artist data unchanged.

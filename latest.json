@@ -2,12 +2,14 @@
   "event": "spark2026-winter",
   "data": "schedule-d006.json",
   "dataVersion": "D006",
-  "meet": "meet-m002.json",
-  "meetVersion": "M002",
-  "appVersion": "v10.1",
+  "meet": "meet-m003.json",
+  "meetVersion": "M003",
+  "appVersion": "v10.2",
   "iconVersion": "v2",
   "ennichiVersion": "E001",
   "ennichi": "ennichi-e001.json",
-  "artistVersion": "A015",
-  "venueVersion": "V002"
+  "artistVersion": "A018",
+  "venueVersion": "V003",
+  "noticeVersion": "N001",
+  "notices": "change-notices.json"
 }

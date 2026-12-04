@@ -1,0 +1,90 @@
+{
+  "version": "N001",
+  "event": "spark2026-winter",
+  "records": [
+    {
+      "day": "5",
+      "kind": "meet",
+      "name": "瞬間シネマ",
+      "start": 1195,
+      "short": "要確認",
+      "detail": "要確認（特典会・縁日重複）",
+      "status": "unresolved",
+      "source": "official timetable comparison"
+    },
+    {
+      "day": "5",
+      "kind": "ennichi",
+      "name": "瞬間シネマ",
+      "start": 1235,
+      "short": "要確認",
+      "detail": "要確認（特典会・縁日重複）",
+      "status": "unresolved",
+      "source": "official timetable comparison"
+    },
+    {
+      "day": "5",
+      "kind": "live",
+      "name": "白地図プロローグ",
+      "start": 1280,
+      "short": "時刻要確認",
+      "detail": "時刻要確認（ライブ・特典会重複）",
+      "status": "unresolved",
+      "source": "official timetable comparison"
+    },
+    {
+      "day": "5",
+      "kind": "meet",
+      "name": "白地図プロローグ",
+      "start": 1290,
+      "short": "時刻要確認",
+      "detail": "時刻要確認（ライブ・特典会重複）",
+      "status": "unresolved",
+      "source": "official timetable comparison"
+    },
+    {
+      "day": "6",
+      "kind": "meet",
+      "name": "SEKAIE☆",
+      "start": 1070,
+      "short": "時刻要確認",
+      "detail": "時刻要確認（同一ブース重複）",
+      "status": "unresolved",
+      "source": "official timetable comparison"
+    },
+    {
+      "day": "6",
+      "kind": "meet",
+      "name": "PIAGRIM",
+      "start": 1075,
+      "short": "時刻要確認",
+      "detail": "時刻要確認（同一ブース重複）",
+      "status": "unresolved",
+      "source": "official timetable comparison"
+    },
+    {
+      "day": "5",
+      "kind": "meet",
+      "name": "spiralia",
+      "start": 1145,
+      "short": "参加なし",
+      "detail": "参加なし（ライブのみ）",
+      "status": "cancelled",
+      "source": "https://www.sotwe.com/spiralia_rika?lang=en",
+      "reported_post": "https://x.com/spiralia_info/status/2128482389102133517",
+      "evidence_status": "artist_member_post_mirror; original X not retrieved"
+    },
+    {
+      "day": "5",
+      "kind": "ennichi",
+      "name": "spiralia",
+      "start": 1250,
+      "short": "参加なし",
+      "detail": "参加なし（ライブのみ）",
+      "status": "cancelled",
+      "source": "https://www.sotwe.com/spiralia_rika?lang=en",
+      "reported_post": "https://x.com/spiralia_info/status/2128482389102133517",
+      "evidence_status": "artist_member_post_mirror; original X not retrieved"
+    }
+  ]
+}

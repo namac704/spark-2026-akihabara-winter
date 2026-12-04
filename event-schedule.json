@@ -1,6 +1,6 @@
 {
   "event": "spark2026-winter",
-  "version": "E002",
+  "version": "E003",
   "events": [
     {
       "id": "L-5-ベルサール秋葉原-1",
@@ -1638,7 +1638,17 @@
       "artist_id": "SP26-A0182",
       "venue": "AOHARIUM TOKYO",
       "start_min": 1280,
-      "end_min": 1295
+      "end_min": 1295,
+      "notice": {
+        "day": "5",
+        "kind": "live",
+        "name": "白地図プロローグ",
+        "start": 1280,
+        "short": "時刻要確認",
+        "detail": "時刻要確認（ライブ・特典会重複）",
+        "status": "unresolved",
+        "source": "official timetable comparison"
+      }
     },
     {
       "id": "L-5-AOHARIUM TOKYO-42",
@@ -3600,7 +3610,7 @@
       "booth": null,
       "start_min": 1295,
       "end_min": 1355,
-      "note": "終演後特典会・時刻要確認",
+      "note": "終演後特典会",
       "linked_live_event_ids": [
         "L-5-ベルサール秋葉原-29"
       ]
@@ -4953,7 +4963,17 @@
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-36"
-      ]
+      ],
+      "notice": {
+        "day": "5",
+        "kind": "meet",
+        "name": "瞬間シネマ",
+        "start": 1195,
+        "short": "要確認",
+        "detail": "要確認（特典会・縁日重複）",
+        "status": "unresolved",
+        "source": "official timetable comparison"
+      }
     },
     {
       "id": "M001-120",
@@ -5388,7 +5408,19 @@
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-31"
-      ]
+      ],
+      "notice": {
+        "day": "5",
+        "kind": "meet",
+        "name": "spiralia",
+        "start": 1145,
+        "short": "参加なし",
+        "detail": "参加なし（ライブのみ）",
+        "status": "cancelled",
+        "source": "https://www.sotwe.com/spiralia_rika?lang=en",
+        "reported_post": "https://x.com/spiralia_info/status/2128482389102133517",
+        "evidence_status": "artist_member_post_mirror; original X not retrieved"
+      }
     },
     {
       "id": "M001-149",
@@ -5913,7 +5945,17 @@
       "note": "時刻要確認",
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-41"
-      ]
+      ],
+      "notice": {
+        "day": "5",
+        "kind": "meet",
+        "name": "白地図プロローグ",
+        "start": 1290,
+        "short": "時刻要確認",
+        "detail": "時刻要確認（ライブ・特典会重複）",
+        "status": "unresolved",
+        "source": "official timetable comparison"
+      }
     },
     {
       "id": "M001-184",
@@ -7053,7 +7095,17 @@
       "note": "時刻要確認",
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-30"
-      ]
+      ],
+      "notice": {
+        "day": "6",
+        "kind": "meet",
+        "name": "SEKAIE☆",
+        "start": 1070,
+        "short": "時刻要確認",
+        "detail": "時刻要確認（同一ブース重複）",
+        "status": "unresolved",
+        "source": "official timetable comparison"
+      }
     },
     {
       "id": "M001-261",
@@ -7068,7 +7120,17 @@
       "note": "時刻要確認",
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-24"
-      ]
+      ],
+      "notice": {
+        "day": "6",
+        "kind": "meet",
+        "name": "PIAGRIM",
+        "start": 1075,
+        "short": "時刻要確認",
+        "detail": "時刻要確認（同一ブース重複）",
+        "status": "unresolved",
+        "source": "official timetable comparison"
+      }
     },
     {
       "id": "M001-262",
@@ -9313,7 +9375,19 @@
       "venue": "縁日会場",
       "booth": 9,
       "start_min": 1250,
-      "end_min": 1300
+      "end_min": 1300,
+      "notice": {
+        "day": "5",
+        "kind": "ennichi",
+        "name": "spiralia",
+        "start": 1250,
+        "short": "参加なし",
+        "detail": "参加なし（ライブのみ）",
+        "status": "cancelled",
+        "source": "https://www.sotwe.com/spiralia_rika?lang=en",
+        "reported_post": "https://x.com/spiralia_info/status/2128482389102133517",
+        "evidence_status": "artist_member_post_mirror; original X not retrieved"
+      }
     },
     {
       "id": "EN-5-10-01",
@@ -10093,7 +10167,17 @@
       "venue": "縁日会場",
       "booth": 18,
       "start_min": 1235,
-      "end_min": 1285
+      "end_min": 1285,
+      "notice": {
+        "day": "5",
+        "kind": "ennichi",
+        "name": "瞬間シネマ",
+        "start": 1235,
+        "short": "要確認",
+        "detail": "要確認（特典会・縁日重複）",
+        "status": "unresolved",
+        "source": "official timetable comparison"
+      }
     },
     {
       "id": "EN-6-01-01",
