@@ -1,7 +1,7 @@
 {
   "event": "spark2026-winter",
   "scope": "event",
-  "version": "A014",
+  "version": "A015",
   "artists": [
     {
       "id": "SP26-A0001",
@@ -60,7 +60,7 @@
         "まいすて"
       ],
       "reading": "マイステージ",
-      "official_x": "",
+      "official_x": "https://x.com/My_Stage_",
       "search_candidates": [],
       "research": {
         "A003": {
@@ -99,13 +99,20 @@
           "official_site_candidate": "https://mystage.fanpla.jp/",
           "evidence": "third-party directory explicit link from user saved webarchive",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "event_announcement_match",
+          "source": "https://www.teapaw.org/My_Stage_",
+          "notes": "12/5 9:50-10:10一致",
+          "candidate": "https://x.com/My_Stage_",
+          "review_pass": 9
         }
       },
       "research_status": "partial",
       "x_candidates": [
         "https://x.com/My_Stage_"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0003",
@@ -113,7 +120,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/yuhane_official",
       "search_candidates": [
         "山﨑夢羽",
         "やまざきゆはね"
@@ -130,13 +137,20 @@
             "山﨑夢羽",
             "やまざきゆはね"
           ]
+        },
+        "A015": {
+          "status": "event_announcement_match",
+          "source": "https://www.sotwe.com/yuhane_official",
+          "notes": "12/5 10:10-10:30一致",
+          "candidate": "https://x.com/yuhane_official",
+          "review_pass": 9
         }
       },
       "research_status": "partial",
       "x_candidates": [
         "https://x.com/yuhane_official"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0004",
@@ -226,7 +240,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/charlotte_ljus_",
       "search_candidates": [],
       "research": {
         "A008": {
@@ -245,13 +259,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.sotwe.com/Charlotte_ljus_",
+          "notes": "12/5出演告知",
+          "candidate": "https://x.com/charlotte_ljus_",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/charlotte_ljus_"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0006",
@@ -382,7 +403,7 @@
         "ネバエン"
       ],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/NEVER_END_ROLL_",
       "search_candidates": [
         "ネバエン",
         "ネバーエンドロール",
@@ -433,13 +454,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "exact"
+        },
+        "A015": {
+          "status": "event_announcement_match",
+          "source": "https://www.sotwe.com/never_end_roll_?lang=en",
+          "notes": "12/5 縁日見送り; 現行データに縁日なし",
+          "candidate": "https://x.com/NEVER_END_ROLL_",
+          "review_pass": 9
         }
       },
       "research_status": "partial",
       "x_candidates": [
         "https://x.com/NEVER_END_ROLL_"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0009",
@@ -447,7 +475,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/info_myojou",
       "search_candidates": [
         "みょうじょう"
       ],
@@ -487,13 +515,20 @@
           "official_site_candidate": "https://lit.link/myojou",
           "evidence": "third-party directory explicit link from user saved webarchive",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://teapawt.net/info_myojou",
+          "notes": "両日出演時刻告知",
+          "candidate": "https://x.com/info_myojou",
+          "review_pass": 9
         }
       },
       "research_status": "partial",
       "x_candidates": [
         "https://x.com/info_myojou"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0010",
@@ -572,7 +607,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/wgln_info",
       "search_candidates": [
         "ワガラノ",
         "わがままならすとのーと"
@@ -607,13 +642,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.nitter.cf/wgln_info",
+          "notes": "本人の主催公演告知",
+          "candidate": "https://x.com/wgln_info",
+          "review_pass": 9
         }
       },
       "research_status": "partial",
       "x_candidates": [
         "https://x.com/wgln_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0012",
@@ -688,7 +730,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/RAViDAVi_info",
       "search_candidates": [
         "ラビダビ"
       ],
@@ -723,13 +765,20 @@
             "ラビダビ"
           ],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.teapawt.org/RAViDAVi_info",
+          "notes": "プロフィール名一致、IDOL Watch・IdolSpikeのX表記一致",
+          "candidate": "https://x.com/RAViDAVi_info",
+          "review_pass": 9
         }
       },
       "research_status": "partial",
       "x_candidates": [
         "https://x.com/RAViDAVi_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0014",
@@ -737,7 +786,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/kimisora_JPN",
       "search_candidates": [
         "きみとみるそら",
         "きみそら"
@@ -758,13 +807,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "event_announcement_match",
+          "source": "https://teapaw.org/kikizakuzaku/reposts",
+          "notes": "12/5 14:30-14:55一致; 再投稿ページ",
+          "candidate": "https://x.com/kimisora_JPN",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/kimisora_JPN"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0015",
@@ -837,7 +893,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/sukiiro_drop",
       "search_candidates": [
         "すきいろどろっぷ",
         "すきいろ"
@@ -875,13 +931,20 @@
             "すきいろどろっぷ"
           ],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://teapaw.org/sukiiro_drop",
+          "notes": "本人のライブ告知、OTOTOY掲載リンク一致",
+          "candidate": "https://x.com/sukiiro_drop",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/sukiiro_drop"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0017",
@@ -948,7 +1011,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/selfish_staff",
       "search_candidates": [
         "セルフィッシュ",
         "せるふぃっしゅ"
@@ -976,13 +1039,20 @@
             "せるふぃっしゅ"
           ],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "event_announcement_match",
+          "source": "https://teapawt.net/selfish_staff?cursor=DAAHCgABHXgU7Vh__-sLAAIAAAATMjEyMTQ4NTc4MTYwMDczOTc1MQgAAwAAAAIAAA",
+          "notes": "12/5出演一致",
+          "candidate": "https://x.com/selfish_staff",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/selfish_staff"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0019",
@@ -990,7 +1060,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/harukaecho_idol",
       "search_candidates": [
         "はるかえこー",
         "ハルエ"
@@ -1021,13 +1091,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.teapaw.org/HARUKAECHO_IDOL",
+          "notes": "本人の定期公演告知",
+          "candidate": "https://x.com/harukaecho_idol",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/harukaecho_idol"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0020",
@@ -1035,7 +1112,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/yoyoyo01f",
       "search_candidates": [],
       "research": {
         "A007": {
@@ -1062,13 +1139,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.teapaw.org/yoyoyo01f",
+          "notes": "本人のライブ・特典告知",
+          "candidate": "https://x.com/yoyoyo01f",
+          "review_pass": 9
         }
       },
       "research_status": "partial",
       "x_candidates": [
         "https://x.com/yoyoyo01f"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0021",
@@ -1076,7 +1160,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/toitoitoi_staff",
       "search_candidates": [
         "トイトイトイ",
         "トイトイ"
@@ -1108,13 +1192,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://ww.twstalker.com/toitoitoi_staff",
+          "notes": "公式プロフィール名一致、IDOL Watch・handledexのX表記一致",
+          "candidate": "https://x.com/toitoitoi_staff",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/toitoitoi_staff"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0022",
@@ -1196,7 +1287,7 @@
       ],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/Moooveworld",
       "search_candidates": [
         "ムーブ",
         "ムーヴ"
@@ -1234,13 +1325,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.sotwe.com/Moooveworld",
+          "notes": "本人のLEADING SHIBUYA CIRCUIT出演告知",
+          "candidate": "https://x.com/Moooveworld",
+          "review_pass": 9
         }
       },
       "research_status": "partial",
       "x_candidates": [
         "https://x.com/Moooveworld"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0024",
@@ -1448,7 +1546,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/hzme_official",
       "search_candidates": [
         "ヘルツミー"
       ],
@@ -1494,13 +1592,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "exact"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.sotwe.com/hzme_official",
+          "notes": "両日縁日参加告知",
+          "candidate": "https://x.com/hzme_official",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/hzme_official"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0028",
@@ -1508,7 +1613,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/akaneclub_info",
       "search_candidates": [
         "アカネクラブ",
         "赤根クラブ"
@@ -1545,13 +1650,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "exact"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.xitter.gq/akaneclub_info",
+          "notes": "12/5ライブ特典会告知",
+          "candidate": "https://x.com/akaneclub_info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/akaneclub_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0029",
@@ -1634,7 +1746,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/Sophia_la_Mode",
       "search_candidates": [
         "ソフィアラ",
         "ソフィアラモード"
@@ -1659,13 +1771,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.sotwe.com/Sophia_la_Mode",
+          "notes": "本人の定期公演告知",
+          "candidate": "https://x.com/Sophia_la_Mode",
+          "review_pass": 9
         }
       },
       "research_status": "partial",
       "x_candidates": [
         "https://x.com/Sophia_la_Mode"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0031",
@@ -1700,7 +1819,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/bunnylacrew",
       "search_candidates": [
         "バニラクルー",
         "バニーラクルー",
@@ -1735,13 +1854,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "exact"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.sotwe.com/BunnyLaCrew?lang=id",
+          "notes": "両日ライブ告知",
+          "candidate": "https://x.com/bunnylacrew",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/bunnylacrew"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0033",
@@ -1749,7 +1875,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/BNSI_official",
       "search_candidates": [
         "ビーエヌエスアイ"
       ],
@@ -1778,13 +1904,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "exact"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://twstalker.com/BNSI_official",
+          "notes": "Pass7: 本人ライブ告知",
+          "candidate": "https://x.com/BNSI_official",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/BNSI_official"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0034",
@@ -1792,7 +1925,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/zuttomoofficial",
       "search_candidates": [
         "ずっともっと"
       ],
@@ -1820,13 +1953,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.xitter.gq/zuttomoofficial",
+          "notes": "12/5ライブ告知",
+          "candidate": "https://x.com/zuttomoofficial",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/zuttomoofficial"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0035",
@@ -1834,7 +1974,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/ROOKEYROOKEYS",
       "search_candidates": [
         "ルーキールーキーズ"
       ],
@@ -1861,13 +2001,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.sotwe.com/ROOKEYROOKEYS",
+          "notes": "本人の単独公演告知",
+          "candidate": "https://x.com/ROOKEYROOKEYS",
+          "review_pass": 9
         }
       },
       "research_status": "partial",
       "x_candidates": [
         "https://x.com/ROOKEYROOKEYS"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0036",
@@ -1875,7 +2022,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/TORIKO_staff",
       "search_candidates": [
         "とりこなるぷれりゅーど",
         "トリプレ"
@@ -1903,13 +2050,20 @@
             "トリプレ"
           ],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.sotwe.com/toriko_staff",
+          "notes": "12/5ライブ特典会告知",
+          "candidate": "https://x.com/TORIKO_staff",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/TORIKO_staff"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0037",
@@ -1971,7 +2125,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/NiLUNLOCK",
       "search_candidates": [
         "ニルアンロック"
       ],
@@ -2000,13 +2154,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "exact"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.teapaw.org/NiLUNLOCK",
+          "notes": "特別企画参加告知",
+          "candidate": "https://x.com/NiLUNLOCK",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/NiLUNLOCK"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0039",
@@ -2014,7 +2175,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/_HARETOHARE",
       "search_candidates": [],
       "research": {
         "A009": {
@@ -2024,13 +2185,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "event_announcement_match",
+          "source": "https://www.xitter.cf/_HARETOHARE",
+          "notes": "12/5 14:20-14:40一致",
+          "candidate": "https://x.com/_HARETOHARE",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/_HARETOHARE"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0040",
@@ -2038,7 +2206,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/PIAGRIM_O",
       "search_candidates": [
         "ピアグリム"
       ],
@@ -2059,13 +2227,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "new",
           "match": "exact"
+        },
+        "A015": {
+          "status": "event_announcement_match",
+          "source": "https://www.teapaw.org/PIAGRIM_O",
+          "notes": "17:15-17:35会場一致; 日付は抜粋で未確認",
+          "candidate": "https://x.com/PIAGRIM_O",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/PIAGRIM_O"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0041",
@@ -2073,7 +2248,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/Bibbidi_Chu",
       "search_candidates": [
         "ビビディチュウ"
       ],
@@ -2094,13 +2269,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "new",
           "match": "exact"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://evemo.me/creators/idol/bibbidi-chu; https://jpop-idol.live/idol-group/girls/bibbidi-chu-69f6e44a/",
+          "notes": "既存A012明示リンクと別サイト一致",
+          "candidate": "https://x.com/Bibbidi_Chu",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/Bibbidi_Chu"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0042",
@@ -2108,7 +2290,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/mixveilofficial",
       "search_candidates": [
         "ミックスヴェール",
         "ミックスベール"
@@ -2136,13 +2318,20 @@
           "official_site_candidate": "https://lit.link/mixveil_official",
           "evidence": "third-party directory explicit link from user saved webarchive",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.xitter.gq/mixveilofficial/status/2120140103343595914",
+          "notes": "12/5出演告知",
+          "candidate": "https://x.com/mixveilofficial",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/mixveilofficial"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0043",
@@ -2150,7 +2339,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/magipunofficial",
       "search_candidates": [
         "マジパン"
       ],
@@ -2173,13 +2362,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "official_site_confirmed",
+          "source": "https://magipun.com/",
+          "notes": "公式サイトのX表記",
+          "candidate": "https://x.com/magipunofficial",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/magipunofficial"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0044",
@@ -2187,7 +2383,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/sai2rium",
       "search_candidates": [
         "サイサイリウム",
         "サイリウム"
@@ -2217,13 +2413,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://idolwatch.jp/group/2967",
+          "notes": "X明記; 既存A009イベントディレクトリの明示リンク一致",
+          "candidate": "https://x.com/sai2rium",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/sai2rium"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0045",
@@ -2279,7 +2482,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/saison_idol",
       "search_candidates": [
         "セゾン"
       ],
@@ -2307,13 +2510,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://instalker.org/SAISON_idol",
+          "notes": "本人の活動告知",
+          "candidate": "https://x.com/saison_idol",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/saison_idol"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0047",
@@ -2321,7 +2531,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/rougebook_staff",
       "search_candidates": [],
       "research": {
         "A009": {
@@ -2331,13 +2541,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.youtube.com/watch?v=Pvj0C0lJgSY",
+          "notes": "ネットサイン会動画のX表記; https://idolwatch.jp/group/3004 と一致",
+          "candidate": "https://x.com/rougebook_staff",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/rougebook_staff"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0048",
@@ -2345,7 +2562,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/MAYBEME0707",
       "search_candidates": [
         "メイビーミー"
       ],
@@ -2374,13 +2591,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.sotwe.com/MAYBEME0707?lang=en",
+          "notes": "本人のワンマン・特典告知",
+          "candidate": "https://x.com/MAYBEME0707",
+          "review_pass": 9
         }
       },
       "research_status": "partial",
       "x_candidates": [
         "https://x.com/MAYBEME0707"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0049",
@@ -2388,7 +2612,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/ruruneige",
       "search_candidates": [
         "ルルネ"
       ],
@@ -2411,13 +2635,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.instalker.org/ruruneige",
+          "notes": "12/5タイムテーブル変更告知",
+          "candidate": "https://x.com/ruruneige",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/ruruneige"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0050",
@@ -2425,7 +2656,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/teratera_staff",
       "search_candidates": [],
       "research": {
         "A008": {
@@ -2444,13 +2675,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.sotwe.com/teratera_staff?lang=tr",
+          "notes": "12/5ライブ告知",
+          "candidate": "https://x.com/teratera_staff",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/teratera_staff"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0051",
@@ -2458,7 +2696,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/nijihikoushojo",
       "search_candidates": [
         "にじいろのひこうしょうじょ",
         "虹ひこ"
@@ -2495,13 +2733,20 @@
             "虹ひこ"
           ],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://nitter.cf/nijihikoushojo",
+          "notes": "本人のライブ・特典告知",
+          "candidate": "https://x.com/nijihikoushojo",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/nijihikoushojo"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0052",
@@ -2509,7 +2754,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/tenten_info",
       "search_candidates": [
         "てんせんてんせいしょうじょ"
       ],
@@ -2545,13 +2790,20 @@
             "てんせんてんせいしょうじょ"
           ],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://teapawt.org/tenten_info?cursor=DAAHCgABHYJyB82__-oLAAIAAAATMjEyMzczMzI2MzM2MTYzODQxMwgAAwAAAAIAAA",
+          "notes": "単独公演告知",
+          "candidate": "https://x.com/tenten_info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/tenten_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0053",
@@ -2559,7 +2811,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/aoshiki_info",
       "search_candidates": [
         "あおのとちゅうしき"
       ],
@@ -2578,13 +2830,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.teapaw.org/aoshiki_info",
+          "notes": "単独公演告知; https://aoshiki.jp/ と公演一致",
+          "candidate": "https://x.com/aoshiki_info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/aoshiki_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0054",
@@ -2592,7 +2851,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/nanataki_info",
       "search_candidates": [
         "じゅうななびょうまえのまばたきにひかりを",
         "17秒",
@@ -2615,13 +2874,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://xitter.cf/nanataki_info",
+          "notes": "ワンマン告知",
+          "candidate": "https://x.com/nanataki_info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/nanataki_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0055",
@@ -2629,7 +2895,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/FP_OFC_",
       "search_candidates": [],
       "research": {
         "A009": {
@@ -2645,13 +2911,20 @@
           "directory_source": "https://mawaseru.live/artists/?utm_source=chatgpt.com",
           "search_candidates": [],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.teapawt.net/FP_OFC_",
+          "notes": "12/5ライブ告知",
+          "candidate": "https://x.com/FP_OFC_",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/FP_OFC_"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0056",
@@ -2661,7 +2934,7 @@
       ],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/KAMAITACI_O",
       "search_candidates": [
         "かまいたち"
       ],
@@ -2680,13 +2953,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "event_announcement_match",
+          "source": "https://www.xitter.cf/KAMAITACI_O",
+          "notes": "12/5 20:15-20:35一致",
+          "candidate": "https://x.com/KAMAITACI_O",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/KAMAITACI_O"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0057",
@@ -2694,7 +2974,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/lilsla_official",
       "search_candidates": [
         "リリースラッシュ"
       ],
@@ -2723,13 +3003,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "exact"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.sotwe.com/lilsla_official?lang=en",
+          "notes": "差し入れ企画告知",
+          "candidate": "https://x.com/lilsla_official",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/lilsla_official"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0058",
@@ -2737,7 +3024,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/w__official",
       "search_candidates": [
         "ダブルヴィー",
         "ダブルビー"
@@ -2767,13 +3054,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.nitter.gq/w__official/status/2127755028526161943",
+          "notes": "12月ライブ予定告知",
+          "candidate": "https://x.com/w__official",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/w__official"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0059",
@@ -2781,7 +3075,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/koshian_info",
       "search_candidates": [
         "よいごしのあんさんぶる"
       ],
@@ -2800,13 +3094,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "event_announcement_match",
+          "source": "https://teapaw.org/koshian_info",
+          "notes": "12/5 21:15-21:35一致",
+          "candidate": "https://x.com/koshian_info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/koshian_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0060",
@@ -2814,7 +3115,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/big_angel5",
       "search_candidates": [],
       "research": {
         "A007": {
@@ -2841,13 +3142,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.sotwe.com/SPARK_Fes",
+          "notes": "主催者がグループ名とアカウントを明示",
+          "candidate": "https://x.com/big_angel5",
+          "review_pass": 9
         }
       },
       "research_status": "partial",
       "x_candidates": [
         "https://x.com/big_angel5"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0061",
@@ -2855,7 +3163,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/lastpiece__info",
       "search_candidates": [
         "ラストピース"
       ],
@@ -2876,13 +3184,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "new",
           "match": "exact"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://twstalker.com/LASTPiECE__info",
+          "notes": "本人活動告知",
+          "candidate": "https://x.com/lastpiece__info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/lastpiece__info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0062",
@@ -2916,7 +3231,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/maisonlily1",
       "search_candidates": [
         "メゾンリリー"
       ],
@@ -2942,13 +3257,20 @@
           "official_site_candidate": "https://lit.link/maisonlily",
           "evidence": "third-party directory explicit link from user saved webarchive",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://idol-audition-navi.jp/idol-audition/audition-plus-2026111534",
+          "notes": "運営会社の募集情報に公式X明記",
+          "candidate": "https://x.com/maisonlily1",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/maisonlily1"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0065",
@@ -2997,13 +3319,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "method_attempted_unconfirmed",
+          "source": "",
+          "notes": "Pass7: アカウント名指定検索。今回の結果では十分な根拠なし。",
+          "candidate": "https://x.com/unfinaletokyo",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/unfinaletokyo"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "method_attempted_unconfirmed"
     },
     {
       "id": "SP26-A0067",
@@ -3011,7 +3340,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/spslashofficial",
       "search_candidates": [],
       "research": {
         "A008": {
@@ -3030,13 +3359,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://idolsonar.com/g/414b0a0eee/ ; https://idolwatch.jp/group/2802",
+          "notes": "Pass7: 複数サイト明示一致",
+          "candidate": "https://x.com/spslashofficial",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/spslashofficial"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0068",
@@ -3044,7 +3380,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/ygrm_official",
       "search_candidates": [
         "ゆぐれみ",
         "ユグレミ"
@@ -3074,13 +3410,20 @@
             "ユグレミ"
           ],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://yuguremi-web.vercel.app/",
+          "notes": "公式サイトにX明記",
+          "candidate": "https://x.com/ygrm_official",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/ygrm_official"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0069",
@@ -3088,7 +3431,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/TEARS2022",
       "search_candidates": [],
       "research": {
         "A009": {
@@ -3098,13 +3441,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.nitter.cf/TEARS2022",
+          "notes": "Pass7: SPARK企画告知",
+          "candidate": "https://x.com/TEARS2022",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/TEARS2022"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0070",
@@ -3125,7 +3475,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/NEFRALISE",
       "search_candidates": [
         "ネフライズ",
         "ネフラリゼ"
@@ -3156,13 +3506,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "exact"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://nitter.cf/NEFRALISE",
+          "notes": "12/5ライブ告知",
+          "candidate": "https://x.com/NEFRALISE",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/NEFRALISE"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0072",
@@ -3183,7 +3540,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/amdk_official",
       "search_candidates": [
         "あまいものにはどくがある"
       ],
@@ -3208,13 +3565,20 @@
           "directory_source": "https://mawaseru.live/artists/?utm_source=chatgpt.com",
           "search_candidates": [],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://idolnews.murasaki-imo.cc/news/news-amdk-20261130",
+          "notes": "公式X投稿URL明記; https://xitter.gq/amdk_official/with_replies で活動告知",
+          "candidate": "https://x.com/amdk_official",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/amdk_official"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0074",
@@ -3222,7 +3586,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/utapa_official",
       "search_candidates": [
         "うたかたぱーてぃーず"
       ],
@@ -3241,13 +3605,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.sotwe.com/utapa_official",
+          "notes": "生誕祭告知",
+          "candidate": "https://x.com/utapa_official",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/utapa_official"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0075",
@@ -3255,7 +3626,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/babydoll__0330",
       "search_candidates": [
         "ベビードール"
       ],
@@ -3276,13 +3647,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "new",
           "match": "exact"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://evemo.me/creators/idol/bebidoru",
+          "notes": "X明記; https://www.sotwe.com/babydoll__0330 のプロフィール一致",
+          "candidate": "https://x.com/babydoll__0330",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/babydoll__0330"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0076",
@@ -3290,7 +3668,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/NORMiL_official",
       "search_candidates": [
         "ノーミル"
       ],
@@ -3311,13 +3689,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "new",
           "match": "exact"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://timetreeapp.com/public_calendars/normil_rize/events/3097207729503000500?locale=ja",
+          "notes": "Pass7: 活動カレンダーのX明示",
+          "candidate": "https://x.com/NORMiL_official",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/NORMiL_official"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0077",
@@ -3325,7 +3710,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/MOCOLE_official",
       "search_candidates": [
         "モーメントコレクション"
       ],
@@ -3343,13 +3728,20 @@
           "official_site_candidate": "https://lit.link/momentcollection",
           "evidence": "third-party directory explicit link from user saved webarchive",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://idolnews.murasaki-imo.cc/news/news-mocole-20261130",
+          "notes": "Pass7: 運営発表の投稿URL",
+          "candidate": "https://x.com/MOCOLE_official",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/MOCOLE_official"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0078",
@@ -3359,7 +3751,7 @@
         "「TryVII」"
       ],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/tryvii_official",
       "search_candidates": [
         "トライセブン"
       ],
@@ -3387,13 +3779,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.sotwe.com/TryVII_official",
+          "notes": "12/5ライブ縁日告知",
+          "candidate": "https://x.com/tryvii_official",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/tryvii_official"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0079",
@@ -3424,7 +3823,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/otomercure",
       "search_candidates": [],
       "research": {
         "A009": {
@@ -3434,13 +3833,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://teapawt.net/otomercure",
+          "notes": "SPARK 12/5 16:10-16:25 特典会16:35-17:35 告知",
+          "candidate": "https://x.com/otomercure",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/otomercure"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0081",
@@ -3484,7 +3890,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/CoC___info",
       "search_candidates": [
         "カラーオブカラー"
       ],
@@ -3503,13 +3909,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.sotwe.com/coc___info?lang=en",
+          "notes": "12/5ライブ縁日告知",
+          "candidate": "https://x.com/CoC___info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/CoC___info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0084",
@@ -3517,7 +3930,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/Shibu3project",
       "search_candidates": [
         "シブサン",
         "しぶさん"
@@ -3538,13 +3951,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.sotwe.com/Shibu3project",
+          "notes": "12/5ライブ告知",
+          "candidate": "https://x.com/Shibu3project",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/Shibu3project"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0085",
@@ -3552,7 +3972,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/odorekamikaze",
       "search_candidates": [
         "おどれかみかぜ"
       ],
@@ -3571,13 +3991,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.nitter.cf/odorekamikaze/status/2125560146311131391",
+          "notes": "運営の卒業告知",
+          "candidate": "https://x.com/odorekamikaze",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/odorekamikaze"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0086",
@@ -3585,7 +4012,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/drawry0920",
       "search_candidates": [
         "ドローリー"
       ],
@@ -3606,13 +4033,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "new",
           "match": "exact"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://eventerlog.com/events/c82b79b3-b788-4885-9b68-c6cc28c2aff8",
+          "notes": "Pass7: 主催イベント投稿URL",
+          "candidate": "https://x.com/drawry0920",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/drawry0920"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0087",
@@ -3620,7 +4054,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/matemate_info",
       "search_candidates": [
         "メイトメイト",
         "まてまて"
@@ -3650,13 +4084,20 @@
           "official_site_candidate": "https://lit.link/matemate_info",
           "evidence": "third-party directory explicit link from user saved webarchive",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.xitter.gq/MATEMATE_info",
+          "notes": "Pass7: SPARK差し入れ企画告知",
+          "candidate": "https://x.com/matemate_info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/matemate_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0088",
@@ -3664,7 +4105,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/starlit_story",
       "search_candidates": [],
       "research": {
         "A009": {
@@ -3674,13 +4115,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www13.twstalker.com/starlit_story",
+          "notes": "Pass7: 公式プロフィールと活動告知",
+          "candidate": "https://x.com/starlit_story",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/starlit_story"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0089",
@@ -3688,7 +4136,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/iCONiQ_official",
       "search_candidates": [
         "アイコニック"
       ],
@@ -3709,13 +4157,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "new",
           "match": "exact"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.sotwe.com/iCONiQ_official",
+          "notes": "両日ライブ告知",
+          "candidate": "https://x.com/iCONiQ_official",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/iCONiQ_official"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0090",
@@ -3759,7 +4214,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/iCON__INFO",
       "search_candidates": [
         "アイコン"
       ],
@@ -3780,13 +4235,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "new",
           "match": "exact"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.sotwe.com/iCON__INFO",
+          "notes": "Pass7: 本人活動告知",
+          "candidate": "https://x.com/iCON__INFO",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/iCON__INFO"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0093",
@@ -3796,7 +4258,7 @@
         "ON THE AiR"
       ],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/ONTHEAIR_info",
       "search_candidates": [
         "オンザエア"
       ],
@@ -3815,13 +4277,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.sotwe.com/ontheair_info?lang=en",
+          "notes": "両日ライブ告知",
+          "candidate": "https://x.com/ONTHEAIR_info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/ONTHEAIR_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0094",
@@ -3829,7 +4298,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/velten_OFC",
       "search_candidates": [],
       "research": {
         "A009": {
@@ -3839,13 +4308,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.sotwe.com/velten_OFC",
+          "notes": "生誕祭活動報告",
+          "candidate": "https://x.com/velten_OFC",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/velten_OFC"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0095",
@@ -3866,7 +4342,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/L0VE_CHANT",
       "search_candidates": [
         "ラブチャント"
       ],
@@ -3895,13 +4371,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "exact"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://evemo.me/creators/idol/love-chant ; https://mawaseru.live/e/spark202612-winter/ ; https://jpop-idol.live/idol-group/girls/love-chant-b0f8bd92/",
+          "notes": "Pass7: 既存明示リンク2件と新規明示リンク一致",
+          "candidate": "https://x.com/L0VE_CHANT",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/L0VE_CHANT"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0097",
@@ -3909,7 +4392,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/fulufuli_info",
       "search_candidates": [
         "フルフリ"
       ],
@@ -3929,13 +4412,20 @@
             "フルフリ"
           ],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.nitter.gq/fulufuli_info/status/2126269808626769946",
+          "notes": "差し入れ企画参加告知",
+          "candidate": "https://x.com/fulufuli_info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/fulufuli_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0098",
@@ -3943,7 +4433,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/puella_mgr",
       "search_candidates": [
         "ぷえらのぜったいち"
       ],
@@ -3962,13 +4452,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.teapaw.org/puella_mgr",
+          "notes": "12/5ライブ特典会告知",
+          "candidate": "https://x.com/puella_mgr",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/puella_mgr"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0099",
@@ -3976,7 +4473,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/cotei_official",
       "search_candidates": [
         "コテイ"
       ],
@@ -3995,13 +4492,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://evemo.me/creators/idol/cotei ; https://mawaseru.live/e/spark202612-winter/ ; https://idolspike.com/idols/cotei",
+          "notes": "Pass7: 既存明示リンクと新規情報一致",
+          "candidate": "https://x.com/cotei_official",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/cotei_official"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0100",
@@ -4009,7 +4513,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/aacp_official",
       "search_candidates": [
         "アズアキューティーポメラニアン",
         "ポメラニアン"
@@ -4040,13 +4544,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "exact"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.sotwe.com/aacp_official",
+          "notes": "12/5縁日告知",
+          "candidate": "https://x.com/aacp_official",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/aacp_official"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0101",
@@ -4054,7 +4565,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/nextaria_info",
       "search_candidates": [],
       "research": {
         "A009": {
@@ -4064,13 +4575,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.sotwe.com/nextaria_info",
+          "notes": "12/5ライブ告知",
+          "candidate": "https://x.com/nextaria_info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/nextaria_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0102",
@@ -4078,7 +4596,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/HOKKAIDO__IDOL",
       "search_candidates": [
         "かぎりなくしろく",
         "かぎしろ"
@@ -4115,13 +4633,20 @@
             "かぎりなくしろく"
           ],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.sotwe.com/HOKKAIDO__IDOL",
+          "notes": "両日ライブ告知",
+          "candidate": "https://x.com/HOKKAIDO__IDOL",
+          "review_pass": 9
         }
       },
       "research_status": "partial",
       "x_candidates": [
         "https://x.com/HOKKAIDO__IDOL"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0103",
@@ -4129,7 +4654,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/japanarizm_info",
       "search_candidates": [
         "ジャパナリズム",
         "ジャパナリ"
@@ -4160,13 +4685,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://idolwatch.jp/group/2917 ; https://mawaseru.live/e/spark202612-winter/",
+          "notes": "Pass7: 既存明示リンクと新規明示リンク一致",
+          "candidate": "https://x.com/japanarizm_info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/japanarizm_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0104",
@@ -4197,7 +4729,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/pati_pati_candy",
       "search_candidates": [
         "パチパチキャンディ",
         "を「パチキャン"
@@ -4238,13 +4770,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "normalized"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://mobile.twstalker.com/pati_pati_candy",
+          "notes": "Pass7: 本人ライブ告知",
+          "candidate": "https://x.com/pati_pati_candy",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/pati_pati_candy"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0106",
@@ -4277,7 +4816,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/staff_kimishina",
       "search_candidates": [
         "きみとのしなりお"
       ],
@@ -4296,13 +4835,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://mobile.twstalker.com/staff_kimishina",
+          "notes": "Pass7: 本人公演告知",
+          "candidate": "https://x.com/staff_kimishina",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/staff_kimishina"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0108",
@@ -4310,7 +4856,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/Magi__official",
       "search_candidates": [
         "マギ"
       ],
@@ -4336,13 +4882,20 @@
           "official_site_candidate": "https://licht2026.my.canva.site/magi",
           "evidence": "third-party directory explicit link from user saved webarchive",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://teapaw.org/Magi__official/status/2126325260459069813",
+          "notes": "両日ライブ告知",
+          "candidate": "https://x.com/Magi__official",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/Magi__official"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0109",
@@ -4386,7 +4939,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/FLAPSTAR_info",
       "search_candidates": [
         "フラップスター"
       ],
@@ -4405,13 +4958,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://xitter.cf/FLAPSTAR_info",
+          "notes": "両日ライブ告知",
+          "candidate": "https://x.com/FLAPSTAR_info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/FLAPSTAR_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0112",
@@ -4419,7 +4979,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/smile_drop0125",
       "search_candidates": [
         "スマイルドロップ"
       ],
@@ -4438,13 +4998,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.twstalker.com/smile_drop0125",
+          "notes": "Pass7: 本人ワンマン告知",
+          "candidate": "https://x.com/smile_drop0125",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/smile_drop0125"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0113",
@@ -4452,7 +5019,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/PSYRO_official",
       "search_candidates": [
         "サイロ"
       ],
@@ -4481,13 +5048,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "exact"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.xitter.cf/PSYRO_official",
+          "notes": "Pass7: 本人ワンマン告知",
+          "candidate": "https://x.com/PSYRO_official",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/PSYRO_official"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0114",
@@ -4495,7 +5069,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/sisters_anima",
       "search_candidates": [
         "シスターズあにま",
         "シスターズアニマ"
@@ -4524,13 +5098,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.nitter.cf/sisters_anima",
+          "notes": "Pass7: 本人ライブ告知",
+          "candidate": "https://x.com/sisters_anima",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/sisters_anima"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0115",
@@ -4538,7 +5119,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/Doro__info",
       "search_candidates": [
         "ドロシードロップ"
       ],
@@ -4559,13 +5140,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "new",
           "match": "exact"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://xitter.cf/doro__info",
+          "notes": "12/5ライブ告知",
+          "candidate": "https://x.com/Doro__info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/Doro__info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0116",
@@ -4573,7 +5161,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/cherie_idol",
       "search_candidates": [
         "シェリー"
       ],
@@ -4592,13 +5180,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.sotwe.com/cherie_idol",
+          "notes": "12/5ライブ告知",
+          "candidate": "https://x.com/cherie_idol",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/cherie_idol"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0117",
@@ -4631,7 +5226,7 @@
         "AiIiceNoa"
       ],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/AiliceNoa_info",
       "search_candidates": [
         "アイリスノア"
       ],
@@ -4660,13 +5255,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "exact"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.sotwe.com/AiliceNoa_info?lang=id",
+          "notes": "Pass7: 本人ライブ告知",
+          "candidate": "https://x.com/AiliceNoa_info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/AiliceNoa_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0119",
@@ -4715,13 +5317,20 @@
           "official_site_candidate": "https://lit.link/MYUZAI_idol",
           "evidence": "third-party directory explicit link from user saved webarchive",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "method_attempted_unconfirmed",
+          "source": "",
+          "notes": "Pass7: アカウント名指定検索。今回の結果では十分な根拠なし。",
+          "candidate": "https://x.com/MYUZAI_idol",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/MYUZAI_idol"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "method_attempted_unconfirmed"
     },
     {
       "id": "SP26-A0121",
@@ -4752,7 +5361,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/NANAPAN_GDL",
       "search_candidates": [],
       "research": {
         "A009": {
@@ -4762,13 +5371,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://nanapan.base.ec/about",
+          "notes": "Pass7: 公式ショップの公式X明示",
+          "candidate": "https://x.com/NANAPAN_GDL",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/NANAPAN_GDL"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0123",
@@ -4778,7 +5394,7 @@
         "BLUE REGRET."
       ],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/BLUEREGRET_GDL",
       "search_candidates": [
         "ブルーリグレット",
         "ブルリグ"
@@ -4809,13 +5425,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "exact"
+        },
+        "A015": {
+          "status": "event_announcement_match",
+          "source": "https://www.xitter.cf/BLUEREGRET_GDL",
+          "notes": "12/5 15:15-15:30一致",
+          "candidate": "https://x.com/BLUEREGRET_GDL",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/BLUEREGRET_GDL"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0124",
@@ -4823,7 +5446,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/Milu_info",
       "search_candidates": [
         "ミルミュー"
       ],
@@ -4841,13 +5464,20 @@
           "official_site_candidate": "https://oz-entertainment.jp/group/milu-milu/",
           "evidence": "third-party directory explicit link from user saved webarchive",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.sotwe.com/Milu_info",
+          "notes": "12/5ライブ告知",
+          "candidate": "https://x.com/Milu_info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/Milu_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0125",
@@ -4855,7 +5485,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/missmynotes",
       "search_candidates": [
         "ミスマイノーツ"
       ],
@@ -4881,13 +5511,20 @@
           "official_site_candidate": "https://lit.link/missmynotes",
           "evidence": "third-party directory explicit link from user saved webarchive",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://twstalker.com/missmynotes; https://idolwatch.jp/group/720",
+          "notes": "メンバーの所属表記とX表記一致",
+          "candidate": "https://x.com/missmynotes",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/missmynotes"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0126",
@@ -4895,7 +5532,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/hero_charm",
       "search_candidates": [
         "ヒーローチャーム"
       ],
@@ -4916,13 +5553,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "new",
           "match": "exact"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.nitter.gq/hero_charm",
+          "notes": "差し入れ企画告知",
+          "candidate": "https://x.com/hero_charm",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/hero_charm"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0127",
@@ -4930,7 +5574,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/krd_08",
       "search_candidates": [
         "ケーアールディーエイト"
       ],
@@ -4958,13 +5602,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.sotwe.com/krd_08",
+          "notes": "12/5出演告知",
+          "candidate": "https://x.com/krd_08",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/krd_08"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0128",
@@ -4972,7 +5623,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/NewCrown_idol",
       "search_candidates": [
         "ニュークラウン"
       ],
@@ -4993,13 +5644,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "new",
           "match": "exact"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.sotwe.com/newcrown_idol?lang=id",
+          "notes": "12/5ライブ特典会告知",
+          "candidate": "https://x.com/NewCrown_idol",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/NewCrown_idol"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0129",
@@ -5007,7 +5665,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/bunsuirei_1015",
       "search_candidates": [],
       "research": {
         "A009": {
@@ -5017,13 +5675,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.ntv-wands.co.jp/news/articles/moi0dz6ibbp75fwt.html",
+          "notes": "Pass7: 公式FC運営会社の明示",
+          "candidate": "https://x.com/bunsuirei_1015",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/bunsuirei_1015"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0130",
@@ -5031,7 +5696,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/PHiZZ_official",
       "search_candidates": [
         "フィズ"
       ],
@@ -5052,13 +5717,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "new",
           "match": "normalized"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.sotwe.com/PHiZZ_official ; https://buppan.app/artists/PHiZZ",
+          "notes": "Pass7: プロフィールと明示リンク一致",
+          "candidate": "https://x.com/PHiZZ_official",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/PHiZZ_official"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0131",
@@ -5087,13 +5759,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "new",
           "match": "exact"
+        },
+        "A015": {
+          "status": "method_attempted_unconfirmed",
+          "source": "",
+          "notes": "Pass7: アカウント名指定検索。今回の結果では十分な根拠なし。",
+          "candidate": "https://x.com/Innocent_Lucia_",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/Innocent_Lucia_"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "method_attempted_unconfirmed"
     },
     {
       "id": "SP26-A0132",
@@ -5160,7 +5839,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/ClaireDolls2024",
       "search_candidates": [
         "クレアドールズ"
       ],
@@ -5179,13 +5858,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://idolnews.murasaki-imo.cc/news/news-clairedolls-20261201 ; https://idolwatch.jp/group/2535",
+          "notes": "Pass7: 運営発表投稿URLと明示リンク",
+          "candidate": "https://x.com/ClaireDolls2024",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/ClaireDolls2024"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0136",
@@ -5193,7 +5879,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/kuuso_info",
       "search_candidates": [
         "くうそうろまんす"
       ],
@@ -5212,13 +5898,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.xitter.cf/kuuso_info",
+          "notes": "Pass7: 本人活動告知",
+          "candidate": "https://x.com/kuuso_info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/kuuso_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0137",
@@ -5249,7 +5942,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/latte_idol",
       "search_candidates": [
         "じゅんすいかふぇらって",
         "純ラテ"
@@ -5270,13 +5963,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.sotwe.com/latte_idol",
+          "notes": "12/5ライブ告知",
+          "candidate": "https://x.com/latte_idol",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/latte_idol"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0139",
@@ -5309,13 +6009,20 @@
           "values": [
             "しゅんかんしねま"
           ]
+        },
+        "A015": {
+          "status": "method_attempted_unconfirmed",
+          "source": "",
+          "notes": "Pass7: アカウント名指定検索。今回の結果では十分な根拠なし。",
+          "candidate": "https://x.com/shunkancinema",
+          "review_pass": 9
         }
       },
       "research_status": "partial",
       "x_candidates": [
         "https://x.com/shunkancinema"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "method_attempted_unconfirmed"
     },
     {
       "id": "SP26-A0140",
@@ -5323,7 +6030,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/Noreco_official/",
       "search_candidates": [
         "ノレコ"
       ],
@@ -5344,13 +6051,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "new",
           "match": "exact"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.sotwe.com/Noreco_official ; https://evemo.me/creators/idol/noreco",
+          "notes": "Pass7: プロフィールと明示リンク一致",
+          "candidate": "https://x.com/Noreco_official/",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/Noreco_official/"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0141",
@@ -5358,7 +6072,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/Aurora_OFC__",
       "search_candidates": [
         "オーロラ"
       ],
@@ -5387,13 +6101,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "exact"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://instalker.org/Aurora_OFC__/status/2126307555995459764",
+          "notes": "12/5ライブ告知",
+          "candidate": "https://x.com/Aurora_OFC__",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/Aurora_OFC__"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0142",
@@ -5403,7 +6124,7 @@
         "あ！恋見つけちゃいました...♡"
       ],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/koimitu_info",
       "search_candidates": [
         "あこいみつけちゃいました",
         "こいみつ"
@@ -5434,13 +6155,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "reviewed typographic variant",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://we.twstalker.com/koimitu_info",
+          "notes": "本人のメンバー活動休止告知",
+          "candidate": "https://x.com/koimitu_info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/koimitu_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0143",
@@ -5448,7 +6176,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/LiVREALofficial",
       "search_candidates": [
         "リブリアル"
       ],
@@ -5477,13 +6205,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "exact"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.sotwe.com/livrealofficial",
+          "notes": "両日ライブ告知",
+          "candidate": "https://x.com/LiVREALofficial",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/LiVREALofficial"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0144",
@@ -5522,7 +6257,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/uproach_0411",
       "search_candidates": [
         "アップローチ"
       ],
@@ -5541,13 +6276,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.sotwe.com/uproach_0411",
+          "notes": "本人の新アー写・ライブ告知",
+          "candidate": "https://x.com/uproach_0411",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/uproach_0411"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0146",
@@ -5628,7 +6370,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/antares_info",
       "search_candidates": [
         "アンタレス"
       ],
@@ -5649,13 +6391,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "new",
           "match": "exact"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www13.twstalker.com/antares_info",
+          "notes": "本人のライブ・特典告知",
+          "candidate": "https://x.com/antares_info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/antares_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0149",
@@ -5663,7 +6412,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/orutizumu",
       "search_candidates": [
         "がいぜんせいおるといずむ"
       ],
@@ -5683,13 +6432,20 @@
           "reading": "",
           "evidence": "third-party profile URL slug; not verified X",
           "match": "normalized name"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.nitter.cf/orutizumu",
+          "notes": "両日ライブ告知",
+          "candidate": "https://x.com/orutizumu",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/orutizumu"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0150",
@@ -5697,7 +6453,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/unionfleur_OFC",
       "search_candidates": [
         "ユニオンフルール"
       ],
@@ -5716,13 +6472,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.nitter.cf/unionfleur_OFC",
+          "notes": "両日ライブ告知",
+          "candidate": "https://x.com/unionfleur_OFC",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/unionfleur_OFC"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0151",
@@ -5743,7 +6506,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/tknm_info",
       "search_candidates": [],
       "research": {
         "A009": {
@@ -5753,13 +6516,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://teapaw.org/tknm_info?sort=popular",
+          "notes": "12/5縁日参加告知",
+          "candidate": "https://x.com/tknm_info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/tknm_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0153",
@@ -5780,7 +6550,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/merryparade0513",
       "search_candidates": [],
       "research": {
         "A009": {
@@ -5790,13 +6560,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.xitter.cf/merryparade0513/status/2126843594694656362",
+          "notes": "本人の12/1ライブ告知",
+          "candidate": "https://x.com/merryparade0513",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/merryparade0513"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0155",
@@ -5804,7 +6581,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/neotokyotribe",
       "search_candidates": [
         "ネオトーキョートライブ",
         "ネオトラ"
@@ -5837,13 +6614,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "exact"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.neotokyotribe.com/",
+          "notes": "公式サイトのXリンク先一致、SPARK両日告知",
+          "candidate": "https://x.com/neotokyotribe",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/neotokyotribe"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0156",
@@ -5874,7 +6658,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/LOOPARADE",
       "search_candidates": [
         "ルーパレード"
       ],
@@ -5903,13 +6687,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "exact"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.sotwe.com/looparade?lang=en",
+          "notes": "12/5出演告知",
+          "candidate": "https://x.com/LOOPARADE",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/LOOPARADE"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0158",
@@ -5917,7 +6708,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/kimihare_915",
       "search_candidates": [],
       "research": {
         "A009": {
@@ -5927,13 +6718,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www13.twstalker.com/kimihare_915",
+          "notes": "本人の周年公演・主催告知",
+          "candidate": "https://x.com/kimihare_915",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/kimihare_915"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0159",
@@ -5941,7 +6739,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/Lilitetune",
       "search_candidates": [
         "リリットチューン"
       ],
@@ -5970,13 +6768,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "exact"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://teapawt.net/lilitetune",
+          "notes": "特典会告知",
+          "candidate": "https://x.com/Lilitetune",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/Lilitetune"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0160",
@@ -5986,7 +6791,7 @@
         "あたまのなかは8ビット!?"
       ],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/8_bit_idol",
       "search_candidates": [
         "あたまのなかははちびっと",
         "あたぱち"
@@ -6018,13 +6823,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "reviewed typographic variant",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.teapawt.net/8_bit_idol",
+          "notes": "本人のライブ活動報告",
+          "candidate": "https://x.com/8_bit_idol",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/8_bit_idol"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0161",
@@ -6126,7 +6938,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/ArcanaCharm",
       "search_candidates": [
         "アルカナチャーム"
       ],
@@ -6155,13 +6967,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "exact"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.showroom-live.com/room/profile?room_id=575449",
+          "notes": "公式SHOWROOMプロフィールのXリンク",
+          "candidate": "https://x.com/ArcanaCharm",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/ArcanaCharm"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0166",
@@ -6171,7 +6990,7 @@
         "ミライサガシ～MIRAISAGASHI～"
       ],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/mirasaga_info",
       "search_candidates": [],
       "research": {
         "A009": {
@@ -6181,13 +7000,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://security.twstalker.com/mirasaga_info",
+          "notes": "本人のライブ告知",
+          "candidate": "https://x.com/mirasaga_info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/mirasaga_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0167",
@@ -6195,7 +7021,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/luvrix_idol",
       "search_candidates": [
         "ラブリックス"
       ],
@@ -6233,13 +7059,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "exact"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://ja.twitcasting.tv/yuma_luvrix",
+          "notes": "所属メンバーのプロフィールと https://idolspike.com/idols/luvrix のX表記一致",
+          "candidate": "https://x.com/luvrix_idol",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/luvrix_idol"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0168",
@@ -6270,7 +7103,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/Ivy_tokyo_",
       "search_candidates": [
         "アイビー"
       ],
@@ -6299,13 +7132,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "exact"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.xitter.cf/Ivy_tokyo_",
+          "notes": "12/5出演告知",
+          "candidate": "https://x.com/Ivy_tokyo_",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/Ivy_tokyo_"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0170",
@@ -6313,7 +7153,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/iRiNE_official",
       "search_candidates": [
         "アイリネ"
       ],
@@ -6334,13 +7174,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "new",
           "match": "exact"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.youtube.com/channel/UCIkZexTymzy9eCO02KuAKEg",
+          "notes": "公式YouTubeのXリンク",
+          "candidate": "https://x.com/iRiNE_official",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/iRiNE_official"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0171",
@@ -6348,7 +7195,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/shinsekaguild",
       "search_candidates": [
         "しんせかいぎるどーる"
       ],
@@ -6367,13 +7214,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.instalker.org/shinsekaguild",
+          "notes": "本人の周年ワンマン告知",
+          "candidate": "https://x.com/shinsekaguild",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/shinsekaguild"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0172",
@@ -6381,7 +7235,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/spiralia_info",
       "search_candidates": [
         "スパイラリア"
       ],
@@ -6400,13 +7254,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "reviewed typographic variant",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://security.twstalker.com/spiralia_info",
+          "notes": "本人のラジオ出演告知",
+          "candidate": "https://x.com/spiralia_info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/spiralia_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0173",
@@ -6414,7 +7275,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/blg_info",
       "search_candidates": [
         "ブルーベリーガールズ"
       ],
@@ -6435,13 +7296,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "new",
           "match": "exact"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://nitter.gq/blg_info",
+          "notes": "本人のライブ活動報告",
+          "candidate": "https://x.com/blg_info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/blg_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0174",
@@ -6495,7 +7363,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/menonew_senden",
       "search_candidates": [],
       "research": {
         "A008": {
@@ -6514,13 +7382,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www13.twstalker.com/menonew_senden",
+          "notes": "本人のライブ告知",
+          "candidate": "https://x.com/menonew_senden",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/menonew_senden"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0177",
@@ -6528,7 +7403,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/official_mh0713",
       "search_candidates": [
         "メロディーズハイ"
       ],
@@ -6554,13 +7429,20 @@
           "official_site_candidate": "https://lit.link/melodyshigh",
           "evidence": "third-party directory explicit link from user saved webarchive",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.xitter.gq/official_mh0713",
+          "notes": "12/5ライブ告知",
+          "candidate": "https://x.com/official_mh0713",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/official_mh0713"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0178",
@@ -6570,7 +7452,7 @@
         "8° 世界が変われば、"
       ],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/8ware_idol",
       "search_candidates": [
         "はちどせかいがかわれば"
       ],
@@ -6589,13 +7471,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://mobile.twstalker.com/8ware_idol",
+          "notes": "本人のライブ・特典告知",
+          "candidate": "https://x.com/8ware_idol",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/8ware_idol"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0179",
@@ -6603,7 +7492,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/momoirokakumei",
       "search_candidates": [
         "ももいろかくめい"
       ],
@@ -6631,13 +7520,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://teapawt.org/momoirokakumei",
+          "notes": "12/5出演告知",
+          "candidate": "https://x.com/momoirokakumei",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/momoirokakumei"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0180",
@@ -6645,7 +7541,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/idol_fiction",
       "search_candidates": [
         "このあいどるはふぃくしょんです"
       ],
@@ -6664,13 +7560,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www13.twstalker.com/idol_fiction",
+          "notes": "本人の物販・特典会案内",
+          "candidate": "https://x.com/idol_fiction",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/idol_fiction"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0181",
@@ -6737,7 +7640,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/LEVEL7_koshiki",
       "search_candidates": [
         "レベルセブン"
       ],
@@ -6766,13 +7669,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "exact"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://l-tike.com/artist/000000000664367/",
+          "notes": "ローチケのX埋込、https://evemo.me/creators/idol/level7 と一致",
+          "candidate": "https://x.com/LEVEL7_koshiki",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/LEVEL7_koshiki"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0185",
@@ -6780,7 +7690,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/kawanoro_info",
       "search_candidates": [
         "かわいいっていわないとのろう"
       ],
@@ -6799,13 +7709,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.instalker.org/kawanoro_info/status/2127394720825700753",
+          "notes": "本人の撮影レギュレーション告知",
+          "candidate": "https://x.com/kawanoro_info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/kawanoro_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0186",
@@ -6813,7 +7730,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/_mementoa_",
       "search_candidates": [
         "メメントア"
       ],
@@ -6839,13 +7756,20 @@
           "official_site_candidate": "",
           "evidence": "third-party directory explicit link from user saved webarchive",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.teapaw.org/_mementoa_",
+          "notes": "本人のワンマン告知",
+          "candidate": "https://x.com/_mementoa_",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/_mementoa_"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0187",
@@ -6853,7 +7777,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/BMO_info",
       "search_candidates": [
         "ブレイブメンタルオーケストラ",
         "ブレメン"
@@ -6884,13 +7808,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "exact"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://timetreeapp.com/public_calendars/bmo_sch/3110986628178629264?locale=ja",
+          "notes": "公式スケジュールのXリンク",
+          "candidate": "https://x.com/BMO_info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/BMO_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0188",
@@ -6913,7 +7844,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/imua_idol/",
       "search_candidates": [
         "イムア"
       ],
@@ -6934,13 +7865,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "new",
           "match": "exact"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.teapawt.net/imua_idol",
+          "notes": "本人の初楽曲・ライブ告知",
+          "candidate": "https://x.com/imua_idol/",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/imua_idol/"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0190",
@@ -6948,7 +7886,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/BLUEDAYSCLUB",
       "search_candidates": [
         "ブルーデイズクラブ"
       ],
@@ -6969,13 +7907,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "new",
           "match": "exact"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.galpo.info/news/15613",
+          "notes": "デビュー報道の公式X明示、本人投稿 https://www.xitter.gq/BLUEDAYSCLUB/status/2124026298326802568",
+          "candidate": "https://x.com/BLUEDAYSCLUB",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/BLUEDAYSCLUB"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0191",
@@ -7022,7 +7967,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/INSRiA_JPN",
       "search_candidates": [
         "インスリア"
       ],
@@ -7051,13 +7996,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "exact"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://twstalker.com/INSRiA_JPN",
+          "notes": "本人の配信・募集告知",
+          "candidate": "https://x.com/INSRiA_JPN",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/INSRiA_JPN"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0193",
@@ -7065,7 +8017,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/nolongeridol",
       "search_candidates": [
         "あいどるしっかく"
       ],
@@ -7092,13 +8044,20 @@
             "あいどるしっかく"
           ],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://instalker.org/nolongeridol",
+          "notes": "本人のSPARK告知、縁日メンバー一部不参加",
+          "candidate": "https://x.com/nolongeridol",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/nolongeridol"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0194",
@@ -7190,7 +8149,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/FLORE_RISA",
       "search_candidates": [
         "フロレリサ",
         "フロレリーサ",
@@ -7221,13 +8180,20 @@
           "evidence": "directory + mirror; similar name collision; candidate only",
           "aliases": [],
           "x_candidate": "https://x.com/FLORE_RISA"
+        },
+        "A015": {
+          "status": "event_announcement_match",
+          "source": "https://www.xitter.cf/FLORE_RISA",
+          "notes": "両日出演一致",
+          "candidate": "https://x.com/FLORE_RISA",
+          "review_pass": 9
         }
       },
       "research_status": "partial",
       "x_candidates": [
         "https://x.com/FLORE_RISA"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0199",
@@ -7235,7 +8201,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/ReaLis_official",
       "search_candidates": [
         "リアリス"
       ],
@@ -7254,13 +8220,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.sotwe.com/ReaLis_official",
+          "notes": "本人のライブ活動報告・募集告知",
+          "candidate": "https://x.com/ReaLis_official",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/ReaLis_official"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0200",
@@ -7268,7 +8241,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/0start_gmg",
       "search_candidates": [
         "ぜろすた"
       ],
@@ -7297,13 +8270,20 @@
           "directory_source": "https://mawaseru.live/artists/?utm_source=chatgpt.com",
           "search_candidates": [],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://buppan.app/artists/%E3%81%9C%E3%82%8D%E3%81%8B%E3%82%89%E2%98%86%E3%81%99%E3%81%9F%E2%86%92%E3%81%A8; https://mawaseru.live/e/spark202612-winter/",
+          "notes": "既存A009明示リンクと別サイト一致",
+          "candidate": "https://x.com/0start_gmg",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/0start_gmg"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0201",
@@ -7311,7 +8291,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/ranaqura_info",
       "search_candidates": [],
       "research": {
         "A007": {
@@ -7344,13 +8324,20 @@
           "directory_source": "https://mawaseru.live/artists/?utm_source=chatgpt.com",
           "search_candidates": [],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "event_announcement_match",
+          "source": "https://teapawt.net/ranaqura_info",
+          "notes": "12/6 10:55-11:15一致",
+          "candidate": "https://x.com/ranaqura_info",
+          "review_pass": 9
         }
       },
       "research_status": "partial",
       "x_candidates": [
         "https://x.com/ranaqura_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0202",
@@ -7358,7 +8345,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/stainy_official",
       "search_candidates": [
         "ステイニー"
       ],
@@ -7392,13 +8379,20 @@
           "directory_source": "https://mawaseru.live/artists/?utm_source=chatgpt.com",
           "search_candidates": [],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.sotwe.com/STAiNY_official",
+          "notes": "12/6 11:15-11:40",
+          "candidate": "https://x.com/stainy_official",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/stainy_official"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0203",
@@ -7406,7 +8400,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/hanairoha_ww",
       "search_candidates": [
         "はないろは"
       ],
@@ -7434,13 +8428,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://teapaw.org/hanairoha_ww",
+          "notes": "12/6 自身の出演告知",
+          "candidate": "https://x.com/hanairoha_ww",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/hanairoha_ww"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0204",
@@ -7448,7 +8449,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/para_deeq",
       "search_candidates": [],
       "research": {
         "A008": {
@@ -7473,13 +8474,20 @@
           "directory_source": "https://mawaseru.live/artists/?utm_source=chatgpt.com",
           "search_candidates": [],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.teapawt.net/para_deeq",
+          "notes": "12/6 自身の出演とケーキ企画",
+          "candidate": "https://x.com/para_deeq",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/para_deeq"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0205",
@@ -7568,7 +8576,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/RePLAY_BIR",
       "search_candidates": [
         "リプレイ",
         "りぷれい"
@@ -7596,13 +8604,20 @@
             "りぷれい"
           ],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.sotwe.com/replay_bir",
+          "notes": "12/6 13:00-13:20",
+          "candidate": "https://x.com/RePLAY_BIR",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/RePLAY_BIR"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0207",
@@ -7610,7 +8625,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/hbn_187",
       "search_candidates": [
         "ひばな",
         "ヒバナ"
@@ -7657,13 +8672,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "exact"
+        },
+        "A015": {
+          "status": "event_announcement_match",
+          "source": "https://www.sotwe.com/HBN_187",
+          "notes": "DAY2一致",
+          "candidate": "https://x.com/hbn_187",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/hbn_187"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0208",
@@ -7671,7 +8693,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/Tohkei_info",
       "search_candidates": [
         "トーケイ",
         "とうけい"
@@ -7714,13 +8736,20 @@
           "directory_source": "https://mawaseru.live/artists/?utm_source=chatgpt.com",
           "search_candidates": [],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.eventernote.com/events/502058; https://idolwatch.jp/group/2970",
+          "notes": "主催公演の関連投稿URLとX表記一致",
+          "candidate": "https://x.com/Tohkei_info",
+          "review_pass": 9
         }
       },
       "research_status": "partial",
       "x_candidates": [
         "https://x.com/Tohkei_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0209",
@@ -7728,7 +8757,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/kingsari_0430",
       "search_candidates": [
         "キンサリ"
       ],
@@ -7770,13 +8799,20 @@
           "directory_source": "https://mawaseru.live/artists/?utm_source=chatgpt.com",
           "search_candidates": [],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://idolspike.com/idols/kingsari; https://idolwatch.jp/group/3009",
+          "notes": "異なる外部サイトのX表記一致",
+          "candidate": "https://x.com/kingsari_0430",
+          "review_pass": 9
         }
       },
       "research_status": "partial",
       "x_candidates": [
         "https://x.com/kingsari_0430"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0210",
@@ -7852,7 +8888,7 @@
       ],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/klkl_official",
       "search_candidates": [
         "コロコル",
         "ころこる"
@@ -7897,13 +8933,20 @@
             "ころこる"
           ],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://teapawt.net/klkl_official",
+          "notes": "12/6 15:55-16:20",
+          "candidate": "https://x.com/klkl_official",
+          "review_pass": 9
         }
       },
       "research_status": "partial",
       "x_candidates": [
         "https://x.com/klkl_official"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0212",
@@ -7911,7 +8954,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/comiqon",
       "search_candidates": [],
       "research": {
         "A007": {
@@ -7935,13 +8978,20 @@
           "directory_source": "https://mawaseru.live/artists/?utm_source=chatgpt.com",
           "search_candidates": [],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.sotwe.com/comiqon?lang=en",
+          "notes": "本人のライブ活動告知",
+          "candidate": "https://x.com/comiqon",
+          "review_pass": 9
         }
       },
       "research_status": "partial",
       "x_candidates": [
         "https://x.com/comiqon"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0213",
@@ -7949,7 +8999,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/mrcr_info",
       "search_candidates": [
         "マリクラ"
       ],
@@ -7980,13 +9030,20 @@
             "マリクラ"
           ],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.teapaw.org/MRCR_info",
+          "notes": "12/6 17:15-17:40",
+          "candidate": "https://x.com/mrcr_info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/mrcr_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0214",
@@ -7994,7 +9051,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/chula_official",
       "search_candidates": [
         "チュラ",
         "ちゅら"
@@ -8031,13 +9088,20 @@
             "ちゅら"
           ],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.sotwe.com/chuLa_official",
+          "notes": "本人TikTok告知",
+          "candidate": "https://x.com/chula_official",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/chula_official"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0215",
@@ -8045,7 +9109,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/colorful_scream",
       "search_candidates": [
         "カラスク",
         "からふるすくりーむ"
@@ -8093,13 +9157,20 @@
             "カラスク"
           ],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.tkma.co.jp/jpop_top/colorful_scream.html",
+          "notes": "レコード会社公式Xリンク",
+          "candidate": "https://x.com/colorful_scream",
+          "review_pass": 9
         }
       },
       "research_status": "partial",
       "x_candidates": [
         "https://x.com/colorful_scream"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0216",
@@ -8107,7 +9178,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/anthurium0317",
       "search_candidates": [],
       "research": {
         "A007": {
@@ -8134,13 +9205,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://wew.twstalker.com/sota_itooshi; https://twstalker.com/anthurium0317",
+          "notes": "本人の現体制終了告知転載・メンバー紹介一致",
+          "candidate": "https://x.com/anthurium0317",
+          "review_pass": 9
         }
       },
       "research_status": "partial",
       "x_candidates": [
         "https://x.com/anthurium0317"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0217",
@@ -8150,7 +9228,7 @@
       ],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/INUWASI_O",
       "search_candidates": [
         "イヌワシ",
         "いぬわし"
@@ -8205,13 +9283,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "exact"
+        },
+        "A015": {
+          "status": "event_announcement_match",
+          "source": "https://nitter.cf/INUWASI_O/with_replies",
+          "notes": "12/6 19:25-19:50; 特典会20:00-21:00 一致",
+          "candidate": "https://x.com/INUWASI_O",
+          "review_pass": 9
         }
       },
       "research_status": "partial",
       "x_candidates": [
         "https://x.com/INUWASI_O"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0218",
@@ -8219,7 +9304,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/Yoruamiofficial",
       "search_candidates": [
         "やこうせいあみゅーず",
         "よるあみ"
@@ -8268,13 +9353,20 @@
             "よるあみ"
           ],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.nitter.gq/yoruamiofficial",
+          "notes": "本人のメンバー紹介と公演告知",
+          "candidate": "https://x.com/Yoruamiofficial",
+          "review_pass": 9
         }
       },
       "research_status": "partial",
       "x_candidates": [
         "https://x.com/Yoruamiofficial"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0219",
@@ -8282,7 +9374,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/info_HNS",
       "search_candidates": [],
       "research": {
         "A007": {
@@ -8315,13 +9407,20 @@
           "directory_source": "https://mawaseru.live/artists/?utm_source=chatgpt.com",
           "search_candidates": [],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://instalker.org/info_HNS",
+          "notes": "12/6 20:20-20:45",
+          "candidate": "https://x.com/info_HNS",
+          "review_pass": 9
         }
       },
       "research_status": "partial",
       "x_candidates": [
         "https://x.com/info_HNS"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0220",
@@ -8331,7 +9430,7 @@
         "ドマレコ"
       ],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/DMRC_info",
       "search_candidates": [
         "ドラレコ",
         "どらまちっくれこーど"
@@ -8389,13 +9488,20 @@
             "どらまちっくれこーど"
           ],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "event_announcement_match",
+          "source": "https://www.sotwe.com/DMRC_info",
+          "notes": "12/6 20:45-21:10一致",
+          "candidate": "https://x.com/DMRC_info",
+          "review_pass": 9
         }
       },
       "research_status": "partial",
       "x_candidates": [
         "https://x.com/DMRC_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0221",
@@ -8403,7 +9509,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/info_UtaGe",
       "search_candidates": [
         "うたげ",
         "ウタゲ"
@@ -8446,13 +9552,20 @@
           "directory_source": "https://mawaseru.live/artists/?utm_source=chatgpt.com",
           "search_candidates": [],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "event_announcement_match",
+          "source": "https://www.sotwe.com/info_UtaGe",
+          "notes": "12/6 出演告知一致",
+          "candidate": "https://x.com/info_UtaGe",
+          "review_pass": 9
         }
       },
       "research_status": "partial",
       "x_candidates": [
         "https://x.com/info_UtaGe"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0222",
@@ -8462,7 +9575,7 @@
         "きゅ～くる"
       ],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/cu_clu",
       "search_candidates": [],
       "research": {
         "A009": {
@@ -8472,13 +9585,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.sotwe.com/cu_clu",
+          "notes": "SPARK企画告知",
+          "candidate": "https://x.com/cu_clu",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/cu_clu"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0223",
@@ -8486,7 +9606,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/LittleSignal714",
       "search_candidates": [
         "リトルシグナル"
       ],
@@ -8507,13 +9627,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "new",
           "match": "exact"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.twstalker.com/LittleSignal714",
+          "notes": "本人の主催フェス活動報告",
+          "candidate": "https://x.com/LittleSignal714",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/LittleSignal714"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0224",
@@ -8521,7 +9648,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/miao__official",
       "search_candidates": [
         "ミャオ"
       ],
@@ -8556,13 +9683,20 @@
           "official_site_candidate": "https://miao-info.com/",
           "evidence": "third-party directory explicit link from user saved webarchive",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://nitter.cf/miao__official",
+          "notes": "12/6 11:00-11:20",
+          "candidate": "https://x.com/miao__official",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/miao__official"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0225",
@@ -8570,7 +9704,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/lnan_idol",
       "search_candidates": [
         "えるってなんのえるですか"
       ],
@@ -8591,13 +9725,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "new",
           "match": "exact"
+        },
+        "A015": {
+          "status": "official_site_confirmed",
+          "source": "https://ladypromotion.online/code-l/",
+          "notes": "所属事務所公式X明記・出演告知も確認",
+          "candidate": "https://x.com/lnan_idol",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/lnan_idol"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0226",
@@ -8605,7 +9746,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/koikagi_info",
       "search_candidates": [
         "こいにおちるかくりつはかぎりなくひくいがぜろじゃない",
         "コイカギ"
@@ -8633,13 +9774,20 @@
             "コイカギ"
           ],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://xitter.cf/koikagi_info",
+          "notes": "12/6 12:25-12:45",
+          "candidate": "https://x.com/koikagi_info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/koikagi_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0227",
@@ -8647,7 +9795,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/anosora_info",
       "search_candidates": [
         "あのそら"
       ],
@@ -8668,13 +9816,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "new",
           "match": "exact"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.nitter.gq/anosora_info",
+          "notes": "12/6 12:45-13:05",
+          "candidate": "https://x.com/anosora_info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/anosora_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0228",
@@ -8682,7 +9837,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/skkh_official",
       "search_candidates": [
         "サクハナ"
       ],
@@ -8705,13 +9860,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://www.youtube.com/channel/UCim3Me0ZrOnHPEqV_Yo4aZA",
+          "notes": "公式YouTubeのXリンク",
+          "candidate": "https://x.com/skkh_official",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/skkh_official"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0229",
@@ -8719,7 +9881,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/necoplastic",
       "search_candidates": [
         "ねこぷら"
       ],
@@ -8747,13 +9909,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.sotwe.com/necoplastic",
+          "notes": "SPARK特別企画への自身の参加告知",
+          "candidate": "https://x.com/necoplastic",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/necoplastic"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0230",
@@ -8761,7 +9930,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/schro_official",
       "search_candidates": [
         "シュレ犬",
         "しゅれいぬ"
@@ -8793,13 +9962,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://teapaw.org/schro_official",
+          "notes": "12/6 14:10-14:30",
+          "candidate": "https://x.com/schro_official",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/schro_official"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0231",
@@ -8836,13 +10012,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "exact"
+        },
+        "A015": {
+          "status": "method_attempted_unconfirmed",
+          "source": "",
+          "notes": "",
+          "candidate": "https://x.com/AMO_million",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/AMO_million"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "method_attempted_unconfirmed"
     },
     {
       "id": "SP26-A0232",
@@ -8869,13 +10052,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "method_attempted_unconfirmed",
+          "source": "",
+          "notes": "",
+          "candidate": "https://x.com/STN_gmg",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/STN_gmg"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "method_attempted_unconfirmed"
     },
     {
       "id": "SP26-A0233",
@@ -8883,7 +10073,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/Pasclo_official",
       "search_candidates": [
         "パステルクローゼット"
       ],
@@ -8912,13 +10102,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "exact"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.teapawt.net/Pasclo_official",
+          "notes": "12/6 自身のライブ告知",
+          "candidate": "https://x.com/Pasclo_official",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/Pasclo_official"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0234",
@@ -8926,7 +10123,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/amini_info",
       "search_candidates": [
         "アミニ"
       ],
@@ -8956,13 +10153,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "exact"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.teapawt.net/amini_info",
+          "notes": "12/6 15:55-16:15",
+          "candidate": "https://x.com/amini_info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/amini_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0235",
@@ -8970,7 +10174,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/azatoy_idol",
       "search_candidates": [
         "アザトイ"
       ],
@@ -9008,13 +10212,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "exact"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.sotwe.com/AZATOY_info",
+          "notes": "公式スケジュールアカウントがメインアカウントと明記・出演告知",
+          "candidate": "https://x.com/azatoy_idol",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/azatoy_idol"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0236",
@@ -9022,7 +10233,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/metarium_info",
       "search_candidates": [
         "メタリウム"
       ],
@@ -9057,13 +10268,20 @@
           "official_site_candidate": "https://lit.link/metarium",
           "evidence": "third-party directory explicit link from user saved webarchive",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://nitter.cf/metarium_info/with_replies",
+          "notes": "12/6 16:35-16:55",
+          "candidate": "https://x.com/metarium_info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/metarium_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0237",
@@ -9071,7 +10289,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/feelhugpro",
       "search_candidates": [
         "フィールネオ",
         "ふぃーるねお"
@@ -9116,13 +10334,20 @@
             "ふぃーるねお"
           ],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.teapawt.net/feelhugpro",
+          "notes": "12/6 16:55-17:15",
+          "candidate": "https://x.com/feelhugpro",
+          "review_pass": 9
         }
       },
       "research_status": "partial",
       "x_candidates": [
         "https://x.com/feelhugpro"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0238",
@@ -9130,7 +10355,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/osuofficial",
       "search_candidates": [
         "オーエスユー"
       ],
@@ -9158,13 +10383,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://idolwatch.jp/group/2753; https://idolspike.com/idols/osu",
+          "notes": "異なる外部サイトのX表記一致",
+          "candidate": "https://x.com/osuofficial",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/osuofficial"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0239",
@@ -9172,7 +10404,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/onelastbloom",
       "search_candidates": [
         "ワンラストブルーム"
       ],
@@ -9191,13 +10423,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://nitter.gq/mashirotsumugi; https://idolwatch.jp/group/2329",
+          "notes": "本人ワンマン告知転載とX表記一致",
+          "candidate": "https://x.com/onelastbloom",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/onelastbloom"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0240",
@@ -9205,7 +10444,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/polarismile0530",
       "search_candidates": [],
       "research": {
         "A009": {
@@ -9215,13 +10454,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://w.twstalker.com/polarismile0530",
+          "notes": "別イベントの自身のライブ告知・公式プロフィール",
+          "candidate": "https://x.com/polarismile0530",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/polarismile0530"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0241",
@@ -9229,7 +10475,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/akishibuproject",
       "search_candidates": [
         "アキシブ",
         "アキシブプロジェクト"
@@ -9268,13 +10514,20 @@
             "アキシブ"
           ],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://mawaseru.live/a/akishibu_project/",
+          "notes": "グループ公式投稿への明示リンク、EVEMOも一致",
+          "candidate": "https://x.com/akishibuproject",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/akishibuproject"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0242",
@@ -9310,13 +10563,20 @@
             "せかいえ"
           ],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "method_attempted_unconfirmed",
+          "source": "",
+          "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
+          "candidate": "https://x.com/SEKAIEofficial",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/SEKAIEofficial"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "method_attempted_unconfirmed"
     },
     {
       "id": "SP26-A0243",
@@ -9345,13 +10605,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "method_attempted_unconfirmed",
+          "source": "",
+          "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
+          "candidate": "https://x.com/vvsis_official",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/vvsis_official"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "method_attempted_unconfirmed"
     },
     {
       "id": "SP26-A0244",
@@ -9388,13 +10655,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "exact"
+        },
+        "A015": {
+          "status": "method_attempted_unconfirmed",
+          "source": "",
+          "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
+          "candidate": "https://x.com/PiRiRiofficial",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/PiRiRiofficial"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "method_attempted_unconfirmed"
     },
     {
       "id": "SP26-A0245",
@@ -9412,13 +10686,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "method_attempted_unconfirmed",
+          "source": "",
+          "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
+          "candidate": "https://x.com/rabbitbit2022",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/rabbitbit2022"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "method_attempted_unconfirmed"
     },
     {
       "id": "SP26-A0246",
@@ -9449,7 +10730,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/MAKEONE_info",
       "search_candidates": [
         "メイクワン"
       ],
@@ -9467,13 +10748,20 @@
           "official_site_candidate": "",
           "evidence": "third-party directory explicit link from user saved webarchive",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://instalker.org/MAKEONE_info/status/2126301866833400304",
+          "notes": "12/6 出演告知",
+          "candidate": "https://x.com/MAKEONE_info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/MAKEONE_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0248",
@@ -9496,7 +10784,7 @@
         "Mi’Line Hearts"
       ],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/MiLineHearts",
       "search_candidates": [
         "マイラインハーツ"
       ],
@@ -9513,13 +10801,20 @@
           "x_candidate": "https://x.com/MiLineHearts",
           "evidence": "third-party directory explicit link; apostrophe variant",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.sotwe.com/MiLineHearts",
+          "notes": "12/6 出演告知",
+          "candidate": "https://x.com/MiLineHearts",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/MiLineHearts"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0250",
@@ -9540,7 +10835,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/MyStarryDiary",
       "search_candidates": [
         "マイスターリーダイアリー"
       ],
@@ -9566,13 +10861,20 @@
           "official_site_candidate": "https://lit.link/mystarrydiary",
           "evidence": "third-party directory explicit link from user saved webarchive",
           "comparison": "agreement"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.sotwe.com/MyStarryDiary?lang=en",
+          "notes": "12/6 出演告知",
+          "candidate": "https://x.com/MyStarryDiary",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/MyStarryDiary"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0252",
@@ -9580,7 +10882,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/y_adolescence",
       "search_candidates": [
         "ゆめみるあどれせんす",
         "夢アド"
@@ -9621,13 +10923,20 @@
             "夢アド"
           ],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "profile_activity_confirmed",
+          "source": "https://ja.twitcasting.tv/y_adolescence; https://idolwatch.jp/group/2939",
+          "notes": "本人ツイキャスプロフィールと外部X表記一致",
+          "candidate": "https://x.com/y_adolescence",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/y_adolescence"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0253",
@@ -9669,13 +10978,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "new",
           "match": "exact"
+        },
+        "A015": {
+          "status": "method_attempted_unconfirmed",
+          "source": "",
+          "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
+          "candidate": "https://x.com/be_loved2024/",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/be_loved2024/"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "method_attempted_unconfirmed"
     },
     {
       "id": "SP26-A0255",
@@ -9696,7 +11012,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/harukana_info",
       "search_candidates": [
         "はるかかなた"
       ],
@@ -9715,13 +11031,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://nitter.cf/harukana_info",
+          "notes": "12/6 出演告知",
+          "candidate": "https://x.com/harukana_info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/harukana_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0257",
@@ -9748,13 +11071,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "method_attempted_unconfirmed",
+          "source": "",
+          "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
+          "candidate": "https://x.com/211idol",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/211idol"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "method_attempted_unconfirmed"
     },
     {
       "id": "SP26-A0258",
@@ -9869,13 +11199,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "method_attempted_unconfirmed",
+          "source": "",
+          "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
+          "candidate": "https://x.com/eclatcia_EIP",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/eclatcia_EIP"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "method_attempted_unconfirmed"
     },
     {
       "id": "SP26-A0262",
@@ -9893,13 +11230,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "method_attempted_unconfirmed",
+          "source": "",
+          "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
+          "candidate": "https://x.com/huggto_official",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/huggto_official"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "method_attempted_unconfirmed"
     },
     {
       "id": "SP26-A0263",
@@ -9907,7 +11251,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/secretchatnoir",
       "search_candidates": [],
       "research": {
         "A009": {
@@ -9917,13 +11261,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://teapawt.net/secretchatnoir",
+          "notes": "12/6 出演告知",
+          "candidate": "https://x.com/secretchatnoir",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/secretchatnoir"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0264",
@@ -9931,7 +11282,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/japon1201",
       "search_candidates": [
         "スーパージャポン",
         "すぱじゃぽ"
@@ -9954,13 +11305,20 @@
           "reading": "スーパージャポン",
           "evidence": "third-party profile URL slug; not verified X",
           "match": "normalized name"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.instalker.org/japon1201/status/2123023428793892894",
+          "notes": "12/6 秋葉原SPARK告知",
+          "candidate": "https://x.com/japon1201",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/japon1201"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0265",
@@ -9987,13 +11345,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "method_attempted_unconfirmed",
+          "source": "",
+          "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
+          "candidate": "https://x.com/_HOTARUofficial",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/_HOTARUofficial"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "method_attempted_unconfirmed"
     },
     {
       "id": "SP26-A0266",
@@ -10001,7 +11366,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/CURET_Official",
       "search_candidates": [
         "キュレット"
       ],
@@ -10020,13 +11385,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://site.twstalker.com/CURET_Official",
+          "notes": "別イベントの自身の出演告知",
+          "candidate": "https://x.com/CURET_Official",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/CURET_Official"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0267",
@@ -10034,7 +11406,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/dokkimi_info",
       "search_candidates": [
         "どきどきはきみのせい"
       ],
@@ -10054,13 +11426,20 @@
             "どきどきはきみのせい"
           ],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www13.twstalker.com/dokkimi_info",
+          "notes": "自身のライブ終了報告",
+          "candidate": "https://x.com/dokkimi_info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/dokkimi_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0268",
@@ -10068,7 +11447,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/stagewonder1",
       "search_candidates": [
         "いこくのるみなりあ"
       ],
@@ -10087,13 +11466,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.sotwe.com/stagewonder1",
+          "notes": "12/6 出演告知・公式Xと明記",
+          "candidate": "https://x.com/stagewonder1",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/stagewonder1"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0269",
@@ -10101,7 +11487,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/falench_idol",
       "search_candidates": [
         "ファレンチ"
       ],
@@ -10120,13 +11506,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://idolwatch.jp/group/2889",
+          "notes": "IDOL Watch・EVEMO・buppanの明示リンク一致",
+          "candidate": "https://x.com/falench_idol",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/falench_idol"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0270",
@@ -10155,13 +11548,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "new",
           "match": "exact"
+        },
+        "A015": {
+          "status": "method_attempted_unconfirmed",
+          "source": "",
+          "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
+          "candidate": "https://x.com/aproof_official",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/aproof_official"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "method_attempted_unconfirmed"
     },
     {
       "id": "SP26-A0271",
@@ -10228,7 +11628,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/hakanai_story",
       "search_candidates": [
         "はかない"
       ],
@@ -10272,13 +11672,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "agreement",
           "match": "exact"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.sotwe.com/hakanai_story",
+          "notes": "12/6 出演告知",
+          "candidate": "https://x.com/hakanai_story",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/hakanai_story"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0275",
@@ -10309,7 +11716,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/sekamono",
       "search_candidates": [
         "セカモノ"
       ],
@@ -10326,13 +11733,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.sotwe.com/sekamono",
+          "notes": "12/6 出演告知",
+          "candidate": "https://x.com/sekamono",
+          "review_pass": 9
         }
       },
       "research_status": "partial",
       "x_candidates": [
         "https://x.com/sekamono"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0277",
@@ -10363,7 +11777,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/and_youth_",
       "search_candidates": [
         "アンドユース"
       ],
@@ -10382,13 +11796,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.xitter.cf/and_youth_",
+          "notes": "12/6 遠征応援告知",
+          "candidate": "https://x.com/and_youth_",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/and_youth_"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0279",
@@ -10415,13 +11836,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "method_attempted_unconfirmed",
+          "source": "",
+          "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
+          "candidate": "https://x.com/Coloration_n",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/Coloration_n"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "method_attempted_unconfirmed"
     },
     {
       "id": "SP26-A0280",
@@ -10429,7 +11857,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/kimiao_JPN",
       "search_candidates": [
         "きみとあお"
       ],
@@ -10448,13 +11876,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://instalker.org/kimiao_JPN",
+          "notes": "12/6 出演告知",
+          "candidate": "https://x.com/kimiao_JPN",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/kimiao_JPN"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0281",
@@ -10475,7 +11910,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/wgmmkiite",
       "search_candidates": [],
       "research": {
         "A009": {
@@ -10485,13 +11920,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://teapawt.net/wgmmkiite?cursor=DAAHCgABHYP890k__-sLAAIAAAATMjEyNDA5Nzc0MTIyMzgwMDkyMwgAAwAAAAIAAA",
+          "notes": "12/6 出演告知",
+          "candidate": "https://x.com/wgmmkiite",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/wgmmkiite"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0283",
@@ -10522,13 +11964,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "new",
           "match": "normalized"
+        },
+        "A015": {
+          "status": "method_attempted_unconfirmed",
+          "source": "",
+          "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
+          "candidate": "https://x.com/DozyDoze_neo",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/DozyDoze_neo"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "method_attempted_unconfirmed"
     },
     {
       "id": "SP26-A0284",
@@ -10578,13 +12027,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "method_attempted_unconfirmed",
+          "source": "",
+          "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
+          "candidate": "https://x.com/vVibemuse",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/vVibemuse"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "method_attempted_unconfirmed"
     },
     {
       "id": "SP26-A0286",
@@ -10613,13 +12069,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "new",
           "match": "exact"
+        },
+        "A015": {
+          "status": "method_attempted_unconfirmed",
+          "source": "",
+          "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
+          "candidate": "https://x.com/LunaMoon_idol",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/LunaMoon_idol"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "method_attempted_unconfirmed"
     },
     {
       "id": "SP26-A0287",
@@ -10686,7 +12149,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/kyuntahi",
       "search_candidates": [
         "きゅんしにいっしょうを"
       ],
@@ -10705,13 +12168,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://teapawt.org/kyuntahi",
+          "notes": "12/6 出演告知",
+          "candidate": "https://x.com/kyuntahi",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/kyuntahi"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0291",
@@ -10745,7 +12215,7 @@
       "sources": [],
       "aliases": [],
       "reading": "",
-      "official_x": "",
+      "official_x": "https://x.com/estlink2021",
       "search_candidates": [
         "エストリンク"
       ],
@@ -10764,13 +12234,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "event_identity_confirmed",
+          "source": "https://www.instalker.org/estlink2021",
+          "notes": "12/6 出演・ケーキ企画告知",
+          "candidate": "https://x.com/estlink2021",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/estlink2021"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "registered_A015"
     },
     {
       "id": "SP26-A0294",
@@ -10869,13 +12346,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "method_attempted_unconfirmed",
+          "source": "",
+          "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
+          "candidate": "https://x.com/SPRISE_OFFICIAL",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/SPRISE_OFFICIAL"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "method_attempted_unconfirmed"
     },
     {
       "id": "SP26-A0299",
@@ -10997,13 +12481,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "method_attempted_unconfirmed",
+          "source": "",
+          "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
+          "candidate": "https://x.com/eienno_setsuna",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/eienno_setsuna"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "method_attempted_unconfirmed"
     },
     {
       "id": "SP26-A0305",
@@ -11021,13 +12512,20 @@
           "evidence": "third-party explicit X link in saved embedded JSON",
           "match": "exact",
           "comparison": "new"
+        },
+        "A015": {
+          "status": "method_attempted_unconfirmed",
+          "source": "",
+          "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
+          "candidate": "https://x.com/minorgirl_info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/minorgirl_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "method_attempted_unconfirmed"
     },
     {
       "id": "SP26-A0306",
@@ -11056,13 +12554,20 @@
           "evidence": "third-party explicit link from saved webarchive",
           "comparison": "new",
           "match": "exact"
+        },
+        "A015": {
+          "status": "method_attempted_unconfirmed",
+          "source": "",
+          "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
+          "candidate": "https://x.com/adban_official/",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/adban_official/"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "method_attempted_unconfirmed"
     },
     {
       "id": "SP26-A0307",
@@ -11098,13 +12603,20 @@
             "ふぁんふぃる"
           ],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A015": {
+          "status": "method_attempted_unconfirmed",
+          "source": "",
+          "notes": "Pass4: 候補名・イベント名検索実施。本人性根拠未確定",
+          "candidate": "https://x.com/FancyFilm_info",
+          "review_pass": 9
         }
       },
       "research_status": "pending",
       "x_candidates": [
         "https://x.com/FancyFilm_info"
       ],
-      "x_review_status": "candidate_pending"
+      "x_review_status": "method_attempted_unconfirmed"
     },
     {
       "id": "SP26-A0308",
