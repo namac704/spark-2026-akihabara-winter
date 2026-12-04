@@ -1,5 +1,5 @@
 {
-  "version": "V004",
+  "version": "V005",
   "checked": "2026-12-03",
   "venues": [
     {
@@ -72,10 +72,7 @@
       "building": null,
       "latitude": null,
       "longitude": null,
-      "location_status": "saturday_artist_announcements_sunday_unverified",
-      "source": "https://www.instalker.org/PtA_staff",
-      "reference_address": "東京都千代田区外神田3-12-8",
-      "reference_building": "ベルサール秋葉原1F エントランス（出演者告知をもとに独自整理・主催者未確認）"
+      "location_status": "per_performance_only"
     }
   ]
 }
