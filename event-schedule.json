@@ -1,6 +1,6 @@
 {
   "event": "spark2026-winter",
-  "version": "E003",
+  "version": "E004",
   "events": [
     {
       "id": "L-5-ベルサール秋葉原-1",
@@ -1786,51 +1786,6 @@
       "end_min": 805
     },
     {
-      "id": "L-5-AKIBAカルチャーズ劇場-13",
-      "date": "2026-12-05",
-      "kind": "live",
-      "artist_id": null,
-      "venue": "AKIBAカルチャーズ劇場",
-      "start_min": 805,
-      "end_min": 820
-    },
-    {
-      "id": "L-5-AKIBAカルチャーズ劇場-14",
-      "date": "2026-12-05",
-      "kind": "live",
-      "artist_id": null,
-      "venue": "AKIBAカルチャーズ劇場",
-      "start_min": 825,
-      "end_min": 840
-    },
-    {
-      "id": "L-5-AKIBAカルチャーズ劇場-15",
-      "date": "2026-12-05",
-      "kind": "live",
-      "artist_id": null,
-      "venue": "AKIBAカルチャーズ劇場",
-      "start_min": 840,
-      "end_min": 855
-    },
-    {
-      "id": "L-5-AKIBAカルチャーズ劇場-16",
-      "date": "2026-12-05",
-      "kind": "live",
-      "artist_id": null,
-      "venue": "AKIBAカルチャーズ劇場",
-      "start_min": 855,
-      "end_min": 870
-    },
-    {
-      "id": "L-5-AKIBAカルチャーズ劇場-17",
-      "date": "2026-12-05",
-      "kind": "live",
-      "artist_id": null,
-      "venue": "AKIBAカルチャーズ劇場",
-      "start_min": 870,
-      "end_min": 885
-    },
-    {
       "id": "L-5-AKIBAカルチャーズ劇場-18",
       "date": "2026-12-05",
       "kind": "live",
@@ -3105,8 +3060,8 @@
       "kind": "live",
       "artist_id": "SP26-A0303",
       "venue": "SOUNDNOTE AKIHABARA",
-      "start_min": 1165,
-      "end_min": 1180
+      "start_min": 1180,
+      "end_min": 1195
     },
     {
       "id": "L-6-SOUNDNOTE AKIHABARA-10",
@@ -3114,8 +3069,8 @@
       "kind": "live",
       "artist_id": "SP26-A0304",
       "venue": "SOUNDNOTE AKIHABARA",
-      "start_min": 1180,
-      "end_min": 1195
+      "start_min": 1195,
+      "end_min": 1210
     },
     {
       "id": "L-6-SOUNDNOTE AKIHABARA-11",
@@ -3123,8 +3078,8 @@
       "kind": "live",
       "artist_id": "SP26-A0158",
       "venue": "SOUNDNOTE AKIHABARA",
-      "start_min": 1195,
-      "end_min": 1210
+      "start_min": 1210,
+      "end_min": 1225
     },
     {
       "id": "L-6-SOUNDNOTE AKIHABARA-12",
@@ -3132,8 +3087,8 @@
       "kind": "live",
       "artist_id": "SP26-A0305",
       "venue": "SOUNDNOTE AKIHABARA",
-      "start_min": 1210,
-      "end_min": 1225
+      "start_min": 1235,
+      "end_min": 1250
     },
     {
       "id": "L-6-SOUNDNOTE AKIHABARA-13",
@@ -3141,8 +3096,8 @@
       "kind": "live",
       "artist_id": "SP26-A0176",
       "venue": "SOUNDNOTE AKIHABARA",
-      "start_min": 1235,
-      "end_min": 1250
+      "start_min": 1165,
+      "end_min": 1180
     },
     {
       "id": "L-6-SOUNDNOTE AKIHABARA-14",
@@ -3186,14 +3141,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0001",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 1,
       "start_min": 600,
       "end_min": 660,
       "note": null,
       "linked_live_event_ids": [
         "L-5-ベルサール秋葉原-1"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-002",
@@ -3201,14 +3158,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0005",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 1,
       "start_min": 680,
       "end_min": 740,
       "note": null,
       "linked_live_event_ids": [
         "L-5-ベルサール秋葉原-5"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-003",
@@ -3216,14 +3175,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0009",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 1,
       "start_min": 775,
       "end_min": 835,
       "note": null,
       "linked_live_event_ids": [
         "L-5-ベルサール秋葉原-9"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-004",
@@ -3231,14 +3192,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0013",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 1,
       "start_min": 880,
       "end_min": 940,
       "note": null,
       "linked_live_event_ids": [
         "L-5-ベルサール秋葉原-13"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-005",
@@ -3246,14 +3209,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0017",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 1,
       "start_min": 985,
       "end_min": 1045,
       "note": null,
       "linked_live_event_ids": [
         "L-5-ベルサール秋葉原-17"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-006",
@@ -3261,14 +3226,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0021",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 1,
       "start_min": 1090,
       "end_min": 1150,
       "note": null,
       "linked_live_event_ids": [
         "L-5-ベルサール秋葉原-21"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-007",
@@ -3276,14 +3243,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0025",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 1,
       "start_min": 1195,
       "end_min": 1255,
       "note": null,
       "linked_live_event_ids": [
         "L-5-ベルサール秋葉原-25"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-008",
@@ -3291,14 +3260,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0002",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 2,
       "start_min": 620,
       "end_min": 680,
       "note": null,
       "linked_live_event_ids": [
         "L-5-ベルサール秋葉原-2"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-009",
@@ -3306,14 +3277,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0006",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 2,
       "start_min": 700,
       "end_min": 760,
       "note": "要確認",
       "linked_live_event_ids": [
         "L-5-ベルサール秋葉原-6"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-010",
@@ -3321,14 +3294,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0010",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 2,
       "start_min": 800,
       "end_min": 860,
       "note": null,
       "linked_live_event_ids": [
         "L-5-ベルサール秋葉原-10"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-011",
@@ -3336,14 +3311,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0014",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 2,
       "start_min": 905,
       "end_min": 965,
       "note": null,
       "linked_live_event_ids": [
         "L-5-ベルサール秋葉原-14"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-012",
@@ -3351,14 +3328,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0018",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 2,
       "start_min": 1010,
       "end_min": 1070,
       "note": null,
       "linked_live_event_ids": [
         "L-5-ベルサール秋葉原-18"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-013",
@@ -3366,14 +3345,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0022",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 2,
       "start_min": 1115,
       "end_min": 1175,
       "note": null,
       "linked_live_event_ids": [
         "L-5-ベルサール秋葉原-22"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-014",
@@ -3381,14 +3362,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0026",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 2,
       "start_min": 1220,
       "end_min": 1280,
       "note": null,
       "linked_live_event_ids": [
         "L-5-ベルサール秋葉原-26"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-015",
@@ -3396,14 +3379,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0003",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 3,
       "start_min": 640,
       "end_min": 700,
       "note": null,
       "linked_live_event_ids": [
         "L-5-ベルサール秋葉原-3"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-016",
@@ -3411,14 +3396,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0007",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 3,
       "start_min": 720,
       "end_min": 780,
       "note": null,
       "linked_live_event_ids": [
         "L-5-ベルサール秋葉原-7"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-017",
@@ -3426,14 +3413,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0011",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 3,
       "start_min": 825,
       "end_min": 885,
       "note": null,
       "linked_live_event_ids": [
         "L-5-ベルサール秋葉原-11"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-018",
@@ -3441,14 +3430,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0015",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 3,
       "start_min": 930,
       "end_min": 990,
       "note": null,
       "linked_live_event_ids": [
         "L-5-ベルサール秋葉原-15"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-019",
@@ -3456,14 +3447,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0019",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 3,
       "start_min": 1035,
       "end_min": 1095,
       "note": null,
       "linked_live_event_ids": [
         "L-5-ベルサール秋葉原-19"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-020",
@@ -3471,14 +3464,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0023",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 3,
       "start_min": 1140,
       "end_min": 1200,
       "note": null,
       "linked_live_event_ids": [
         "L-5-ベルサール秋葉原-23"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-021",
@@ -3486,14 +3481,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0004",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 4,
       "start_min": 660,
       "end_min": 720,
       "note": null,
       "linked_live_event_ids": [
         "L-5-ベルサール秋葉原-4"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-022",
@@ -3501,14 +3498,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0008",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 4,
       "start_min": 750,
       "end_min": 810,
       "note": null,
       "linked_live_event_ids": [
         "L-5-ベルサール秋葉原-8"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-023",
@@ -3516,14 +3515,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0012",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 4,
       "start_min": 850,
       "end_min": 910,
       "note": null,
       "linked_live_event_ids": [
         "L-5-ベルサール秋葉原-12"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-024",
@@ -3531,14 +3532,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0016",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 4,
       "start_min": 955,
       "end_min": 1015,
       "note": null,
       "linked_live_event_ids": [
         "L-5-ベルサール秋葉原-16"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-025",
@@ -3546,14 +3549,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0020",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 4,
       "start_min": 1060,
       "end_min": 1120,
       "note": null,
       "linked_live_event_ids": [
         "L-5-ベルサール秋葉原-20"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-026",
@@ -3561,14 +3566,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0024",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 4,
       "start_min": 1165,
       "end_min": 1225,
       "note": null,
       "linked_live_event_ids": [
         "L-5-ベルサール秋葉原-24"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-027",
@@ -3576,14 +3583,16 @@
       "kind": "post_show",
       "artist_id": "SP26-A0027",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": null,
       "start_min": 1295,
       "end_min": 1355,
       "note": "終演後特典会",
       "linked_live_event_ids": [
         "L-5-ベルサール秋葉原-27"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-028",
@@ -3591,14 +3600,16 @@
       "kind": "post_show",
       "artist_id": "SP26-A0028",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": null,
       "start_min": 1295,
       "end_min": 1355,
       "note": "終演後特典会",
       "linked_live_event_ids": [
         "L-5-ベルサール秋葉原-28"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-029",
@@ -3606,14 +3617,16 @@
       "kind": "post_show",
       "artist_id": "SP26-A0029",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": null,
       "start_min": 1295,
       "end_min": 1355,
       "note": "終演後特典会",
       "linked_live_event_ids": [
         "L-5-ベルサール秋葉原-29"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-030",
@@ -3621,14 +3634,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0030",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 5,
       "start_min": 705,
       "end_min": 765,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールA-1"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-031",
@@ -3636,14 +3651,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0034",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 5,
       "start_min": 785,
       "end_min": 845,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールA-5"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-032",
@@ -3651,14 +3668,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0038",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 5,
       "start_min": 870,
       "end_min": 930,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールA-9"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-033",
@@ -3666,14 +3685,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0042",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 5,
       "start_min": 950,
       "end_min": 1010,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールA-13"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-034",
@@ -3681,14 +3702,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0046",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 5,
       "start_min": 1035,
       "end_min": 1095,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールA-17"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-035",
@@ -3696,14 +3719,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0049",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 5,
       "start_min": 1105,
       "end_min": 1165,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールA-20"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-036",
@@ -3711,14 +3736,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0052",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 5,
       "start_min": 1175,
       "end_min": 1235,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールA-23"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-037",
@@ -3726,14 +3753,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0055",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 5,
       "start_min": 1245,
       "end_min": 1305,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールA-26"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-038",
@@ -3741,14 +3770,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0031",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 6,
       "start_min": 725,
       "end_min": 785,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールA-2"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-039",
@@ -3756,14 +3787,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0035",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 6,
       "start_min": 805,
       "end_min": 865,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールA-6"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-040",
@@ -3771,14 +3804,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0039",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 6,
       "start_min": 890,
       "end_min": 950,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールA-10"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-041",
@@ -3786,14 +3821,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0043",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 6,
       "start_min": 970,
       "end_min": 1030,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールA-14"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-042",
@@ -3801,14 +3838,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0047",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 6,
       "start_min": 1055,
       "end_min": 1115,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールA-18"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-043",
@@ -3816,14 +3855,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0050",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 6,
       "start_min": 1125,
       "end_min": 1185,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールA-21"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-044",
@@ -3831,14 +3872,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0053",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 6,
       "start_min": 1195,
       "end_min": 1255,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールA-24"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-045",
@@ -3846,14 +3889,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0056",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 6,
       "start_min": 1265,
       "end_min": 1325,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールA-27"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-046",
@@ -3861,14 +3906,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0032",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 7,
       "start_min": 745,
       "end_min": 805,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールA-3"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-047",
@@ -3876,14 +3923,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0036",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 7,
       "start_min": 825,
       "end_min": 885,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールA-7"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-048",
@@ -3891,14 +3940,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0040",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 7,
       "start_min": 910,
       "end_min": 970,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールA-11"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-049",
@@ -3906,14 +3957,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0044",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 7,
       "start_min": 995,
       "end_min": 1055,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールA-15"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-050",
@@ -3921,14 +3974,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0048",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 7,
       "start_min": 1075,
       "end_min": 1135,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールA-19"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-051",
@@ -3936,14 +3991,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0051",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 7,
       "start_min": 1145,
       "end_min": 1205,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールA-22"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-052",
@@ -3951,14 +4008,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0054",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 7,
       "start_min": 1215,
       "end_min": 1275,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールA-25"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-053",
@@ -3966,14 +4025,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0057",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 7,
       "start_min": 1285,
       "end_min": 1345,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールA-28"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-054",
@@ -3981,14 +4042,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0033",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 8,
       "start_min": 765,
       "end_min": 825,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールA-4"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-055",
@@ -3996,14 +4059,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0037",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 8,
       "start_min": 850,
       "end_min": 910,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールA-8"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-056",
@@ -4011,14 +4076,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0041",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 8,
       "start_min": 930,
       "end_min": 990,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールA-12"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-057",
@@ -4026,14 +4093,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0045",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 8,
       "start_min": 1015,
       "end_min": 1075,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールA-16"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-058",
@@ -4041,14 +4110,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0059",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 8,
       "start_min": 1135,
       "end_min": 1195,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールA-30"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-059",
@@ -4056,14 +4127,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0060",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 8,
       "start_min": 1205,
       "end_min": 1265,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールA-31"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-060",
@@ -4071,14 +4144,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0058",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 8,
       "start_min": 1285,
       "end_min": 1345,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールA-29"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-061",
@@ -4086,14 +4161,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0061",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 9,
       "start_min": 700,
       "end_min": 760,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-1"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-062",
@@ -4101,14 +4178,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0066",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 9,
       "start_min": 775,
       "end_min": 835,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-6"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-063",
@@ -4116,14 +4195,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0071",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 9,
       "start_min": 855,
       "end_min": 915,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-11"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-064",
@@ -4131,14 +4212,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0076",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 9,
       "start_min": 935,
       "end_min": 995,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-16"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-065",
@@ -4146,14 +4229,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0081",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 9,
       "start_min": 1010,
       "end_min": 1070,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-21"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-066",
@@ -4161,14 +4246,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0086",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 9,
       "start_min": 1090,
       "end_min": 1150,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-26"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-067",
@@ -4176,14 +4263,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0091",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 9,
       "start_min": 1170,
       "end_min": 1230,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-31"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-068",
@@ -4191,14 +4280,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0095",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 9,
       "start_min": 1240,
       "end_min": 1300,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-35"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-069",
@@ -4206,14 +4297,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0100",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 9,
       "start_min": 1310,
       "end_min": 1370,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-40"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-070",
@@ -4221,14 +4314,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0062",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 10,
       "start_min": 715,
       "end_min": 775,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-2"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-071",
@@ -4236,14 +4331,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0067",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 10,
       "start_min": 790,
       "end_min": 850,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-7"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-072",
@@ -4251,14 +4348,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0072",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 10,
       "start_min": 870,
       "end_min": 930,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-12"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-073",
@@ -4266,14 +4365,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0077",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 10,
       "start_min": 950,
       "end_min": 1010,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-17"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-074",
@@ -4281,14 +4382,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0082",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 10,
       "start_min": 1025,
       "end_min": 1085,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-22"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-075",
@@ -4296,14 +4399,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0087",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 10,
       "start_min": 1105,
       "end_min": 1165,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-27"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-076",
@@ -4311,14 +4416,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0092",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 10,
       "start_min": 1185,
       "end_min": 1245,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-32"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-077",
@@ -4326,14 +4433,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0096",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 10,
       "start_min": 1255,
       "end_min": 1315,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-36"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-078",
@@ -4341,14 +4450,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0063",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 11,
       "start_min": 730,
       "end_min": 790,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-3"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-079",
@@ -4356,14 +4467,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0068",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 11,
       "start_min": 805,
       "end_min": 865,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-8"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-080",
@@ -4371,14 +4484,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0073",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 11,
       "start_min": 885,
       "end_min": 945,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-13"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-081",
@@ -4386,14 +4501,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0078",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 11,
       "start_min": 965,
       "end_min": 1025,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-18"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-082",
@@ -4401,14 +4518,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0083",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 11,
       "start_min": 1045,
       "end_min": 1105,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-23"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-083",
@@ -4416,14 +4535,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0088",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 11,
       "start_min": 1120,
       "end_min": 1180,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-28"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-084",
@@ -4431,14 +4552,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0093",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 11,
       "start_min": 1200,
       "end_min": 1260,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-33"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-085",
@@ -4446,14 +4569,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0097",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 11,
       "start_min": 1270,
       "end_min": 1330,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-37"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-086",
@@ -4461,14 +4586,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0064",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 12,
       "start_min": 745,
       "end_min": 805,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-4"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-087",
@@ -4476,14 +4603,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0069",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 12,
       "start_min": 825,
       "end_min": 885,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-9"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-088",
@@ -4491,14 +4620,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0074",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 12,
       "start_min": 900,
       "end_min": 960,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-14"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-089",
@@ -4506,14 +4637,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0079",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 12,
       "start_min": 980,
       "end_min": 1040,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-19"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-090",
@@ -4521,14 +4654,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0084",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 12,
       "start_min": 1060,
       "end_min": 1120,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-24"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-091",
@@ -4536,14 +4671,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0089",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 12,
       "start_min": 1135,
       "end_min": 1195,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-29"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-092",
@@ -4551,14 +4688,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0094",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 12,
       "start_min": 1215,
       "end_min": 1275,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-34"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-093",
@@ -4566,14 +4705,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0098",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原UDX 6F 605",
       "booth": 12,
       "start_min": 1285,
       "end_min": 1345,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-38"
-      ]
+      ],
+      "location_id": "udx",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-094",
@@ -4581,14 +4722,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0065",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "OneUp末広町",
       "booth": 13,
       "start_min": 760,
       "end_min": 820,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-5"
-      ]
+      ],
+      "location_id": "oneup",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-095",
@@ -4596,14 +4739,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0070",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "OneUp末広町",
       "booth": 13,
       "start_min": 840,
       "end_min": 900,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-10"
-      ]
+      ],
+      "location_id": "oneup",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-096",
@@ -4611,14 +4756,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0075",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "OneUp末広町",
       "booth": 13,
       "start_min": 915,
       "end_min": 975,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-15"
-      ]
+      ],
+      "location_id": "oneup",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-097",
@@ -4626,14 +4773,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0080",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "OneUp末広町",
       "booth": 13,
       "start_min": 995,
       "end_min": 1055,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-20"
-      ]
+      ],
+      "location_id": "oneup",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-098",
@@ -4641,14 +4790,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0085",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "OneUp末広町",
       "booth": 13,
       "start_min": 1075,
       "end_min": 1135,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-25"
-      ]
+      ],
+      "location_id": "oneup",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-099",
@@ -4656,14 +4807,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0090",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "OneUp末広町",
       "booth": 13,
       "start_min": 1155,
       "end_min": 1215,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-30"
-      ]
+      ],
+      "location_id": "oneup",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-100",
@@ -4671,14 +4824,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0102",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "OneUp末広町",
       "booth": 13,
       "start_min": 1225,
       "end_min": 1285,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-42"
-      ]
+      ],
+      "location_id": "oneup",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-101",
@@ -4686,14 +4841,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0099",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "OneUp末広町",
       "booth": 13,
       "start_min": 1295,
       "end_min": 1355,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-39"
-      ]
+      ],
+      "location_id": "oneup",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-102",
@@ -4701,14 +4858,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0101",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "OneUp末広町",
       "booth": 14,
       "start_min": 1170,
       "end_min": 1230,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-41"
-      ]
+      ],
+      "location_id": "oneup",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-103",
@@ -4716,14 +4875,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0103",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "OneUp末広町",
       "booth": 14,
       "start_min": 1240,
       "end_min": 1300,
       "note": null,
       "linked_live_event_ids": [
         "L-5-秋葉原コンベンションホールB-43"
-      ]
+      ],
+      "location_id": "oneup",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-104",
@@ -4731,14 +4892,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0104",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "グレイドパーク秋葉原",
       "booth": 15,
       "start_min": 645,
       "end_min": 705,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-1"
-      ]
+      ],
+      "location_id": "glade",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-105",
@@ -4746,14 +4909,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0109",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "グレイドパーク秋葉原",
       "booth": 15,
       "start_min": 720,
       "end_min": 780,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-6"
-      ]
+      ],
+      "location_id": "glade",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-106",
@@ -4761,14 +4926,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0114",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "グレイドパーク秋葉原",
       "booth": 15,
       "start_min": 800,
       "end_min": 860,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-11"
-      ]
+      ],
+      "location_id": "glade",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-107",
@@ -4776,14 +4943,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0119",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "グレイドパーク秋葉原",
       "booth": 15,
       "start_min": 880,
       "end_min": 940,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-16"
-      ]
+      ],
+      "location_id": "glade",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-108",
@@ -4791,14 +4960,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0124",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "貸し会議室ルームス 神田／淡路町店",
       "booth": 15,
       "start_min": 960,
       "end_min": 1020,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-21"
-      ]
+      ],
+      "location_id": "rooms",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-109",
@@ -4806,14 +4977,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0129",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "貸し会議室ルームス 神田／淡路町店",
       "booth": 15,
       "start_min": 1035,
       "end_min": 1095,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-26"
-      ]
+      ],
+      "location_id": "rooms",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-110",
@@ -4821,14 +4994,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0133",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "貸し会議室ルームス 神田／淡路町店",
       "booth": 15,
       "start_min": 1105,
       "end_min": 1165,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-30"
-      ]
+      ],
+      "location_id": "rooms",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-111",
@@ -4836,14 +5011,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0137",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "貸し会議室ルームス 神田／淡路町店",
       "booth": 15,
       "start_min": 1175,
       "end_min": 1235,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-34"
-      ]
+      ],
+      "location_id": "rooms",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-112",
@@ -4851,14 +5028,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0105",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "グレイドパーク秋葉原",
       "booth": 16,
       "start_min": 660,
       "end_min": 720,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-2"
-      ]
+      ],
+      "location_id": "glade",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-113",
@@ -4866,14 +5045,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0110",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "グレイドパーク秋葉原",
       "booth": 16,
       "start_min": 735,
       "end_min": 795,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-7"
-      ]
+      ],
+      "location_id": "glade",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-114",
@@ -4881,14 +5062,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0115",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "グレイドパーク秋葉原",
       "booth": 16,
       "start_min": 815,
       "end_min": 875,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-12"
-      ]
+      ],
+      "location_id": "glade",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-115",
@@ -4896,14 +5079,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0120",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "Good Space会議室 神田梶山ビル3F",
       "booth": 16,
       "start_min": 895,
       "end_min": 955,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-17"
-      ]
+      ],
+      "location_id": "good",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-116",
@@ -4911,14 +5096,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0125",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "Good Space会議室 神田梶山ビル3F",
       "booth": 16,
       "start_min": 975,
       "end_min": 1035,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-22"
-      ]
+      ],
+      "location_id": "good",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-117",
@@ -4926,14 +5113,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0130",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "Good Space会議室 神田梶山ビル3F",
       "booth": 16,
       "start_min": 1055,
       "end_min": 1115,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-27"
-      ]
+      ],
+      "location_id": "good",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-118",
@@ -4941,14 +5130,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0134",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "Good Space会議室 神田梶山ビル3F",
       "booth": 16,
       "start_min": 1125,
       "end_min": 1185,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-31"
-      ]
+      ],
+      "location_id": "good",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-119",
@@ -4956,10 +5147,10 @@
       "kind": "meet",
       "artist_id": "SP26-A0139",
       "venue": "パームス秋葉原",
-      "actual_location": null,
-      "booth": 16,
-      "start_min": 1195,
-      "end_min": 1255,
+      "actual_location": "RIVERLD神田",
+      "booth": 20,
+      "start_min": 1040,
+      "end_min": 1100,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-36"
@@ -4973,7 +5164,9 @@
         "detail": "要確認（特典会・縁日重複）",
         "status": "unresolved",
         "source": "official timetable comparison"
-      }
+      },
+      "location_id": "river",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-120",
@@ -4981,14 +5174,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0106",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "グレイドパーク秋葉原",
       "booth": 17,
       "start_min": 675,
       "end_min": 735,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-3"
-      ]
+      ],
+      "location_id": "glade",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-121",
@@ -4996,14 +5191,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0111",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "グレイドパーク秋葉原",
       "booth": 17,
       "start_min": 755,
       "end_min": 815,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-8"
-      ]
+      ],
+      "location_id": "glade",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-122",
@@ -5011,14 +5208,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0116",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "グレイドパーク秋葉原",
       "booth": 17,
       "start_min": 830,
       "end_min": 890,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-13"
-      ]
+      ],
+      "location_id": "glade",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-123",
@@ -5026,14 +5225,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0121",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "貸し会議室ルームス 神田／淡路町店",
       "booth": 17,
       "start_min": 910,
       "end_min": 970,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-18"
-      ]
+      ],
+      "location_id": "rooms",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-124",
@@ -5041,14 +5242,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0126",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "貸し会議室ルームス 神田／淡路町店",
       "booth": 17,
       "start_min": 990,
       "end_min": 1050,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-23"
-      ]
+      ],
+      "location_id": "rooms",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-125",
@@ -5056,14 +5259,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0131",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "貸し会議室ルームス 神田／淡路町店",
       "booth": 17,
       "start_min": 1070,
       "end_min": 1130,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-28"
-      ]
+      ],
+      "location_id": "rooms",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-126",
@@ -5071,14 +5276,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0135",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "貸し会議室ルームス 神田／淡路町店",
       "booth": 17,
       "start_min": 1140,
       "end_min": 1200,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-32"
-      ]
+      ],
+      "location_id": "rooms",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-127",
@@ -5086,14 +5293,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0107",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "グレイドパーク秋葉原",
       "booth": 18,
       "start_min": 690,
       "end_min": 750,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-4"
-      ]
+      ],
+      "location_id": "glade",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-128",
@@ -5101,14 +5310,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0112",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "グレイドパーク秋葉原",
       "booth": 18,
       "start_min": 770,
       "end_min": 830,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-9"
-      ]
+      ],
+      "location_id": "glade",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-129",
@@ -5116,14 +5327,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0117",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "グレイドパーク秋葉原",
       "booth": 18,
       "start_min": 845,
       "end_min": 905,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-14"
-      ]
+      ],
+      "location_id": "glade",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-130",
@@ -5131,14 +5344,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0122",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "Good Space会議室 神田梶山ビル3F",
       "booth": 18,
       "start_min": 925,
       "end_min": 985,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-19"
-      ]
+      ],
+      "location_id": "good",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-131",
@@ -5146,14 +5361,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0127",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "Good Space会議室 神田梶山ビル3F",
       "booth": 18,
       "start_min": 1005,
       "end_min": 1065,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-24"
-      ]
+      ],
+      "location_id": "good",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-132",
@@ -5161,14 +5378,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0132",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "Good Space会議室 神田梶山ビル3F",
       "booth": 18,
       "start_min": 1085,
       "end_min": 1145,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-29"
-      ]
+      ],
+      "location_id": "good",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-133",
@@ -5176,14 +5395,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0136",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "Good Space会議室 神田梶山ビル3F",
       "booth": 18,
       "start_min": 1155,
       "end_min": 1215,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-33"
-      ]
+      ],
+      "location_id": "good",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-134",
@@ -5191,14 +5412,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0108",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "グレイドパーク秋葉原",
       "booth": 19,
       "start_min": 705,
       "end_min": 765,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-5"
-      ]
+      ],
+      "location_id": "glade",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-135",
@@ -5206,14 +5429,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0113",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "グレイドパーク秋葉原",
       "booth": 19,
       "start_min": 785,
       "end_min": 845,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-10"
-      ]
+      ],
+      "location_id": "glade",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-136",
@@ -5221,14 +5446,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0118",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "グレイドパーク秋葉原",
       "booth": 19,
       "start_min": 865,
       "end_min": 925,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-15"
-      ]
+      ],
+      "location_id": "glade",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-137",
@@ -5236,14 +5463,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0123",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "RIVERLD神田",
       "booth": 19,
       "start_min": 940,
       "end_min": 1000,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-20"
-      ]
+      ],
+      "location_id": "river",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-138",
@@ -5251,14 +5480,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0128",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "RIVERLD神田",
       "booth": 19,
       "start_min": 1020,
       "end_min": 1080,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-25"
-      ]
+      ],
+      "location_id": "river",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-139",
@@ -5266,14 +5497,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0140",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "RIVERLD神田",
       "booth": 19,
       "start_min": 1095,
       "end_min": 1155,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-37"
-      ]
+      ],
+      "location_id": "river",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-140",
@@ -5281,14 +5514,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0138",
       "venue": "パームス秋葉原",
-      "actual_location": null,
-      "booth": 20,
-      "start_min": 1040,
-      "end_min": 1100,
+      "actual_location": "Good Space会議室 神田梶山ビル3F",
+      "booth": 16,
+      "start_min": 1195,
+      "end_min": 1255,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-35"
-      ]
+      ],
+      "location_id": "good",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-141",
@@ -5296,14 +5531,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0141",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "RIVERLD神田",
       "booth": 20,
       "start_min": 1110,
       "end_min": 1170,
       "note": null,
       "linked_live_event_ids": [
         "L-5-パームス秋葉原-38"
-      ]
+      ],
+      "location_id": "river",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-142",
@@ -5311,14 +5548,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0142",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 21,
       "start_min": 675,
       "end_min": 735,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-1"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-143",
@@ -5326,14 +5565,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0147",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 21,
       "start_min": 750,
       "end_min": 810,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-6"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-144",
@@ -5341,14 +5582,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0152",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 21,
       "start_min": 830,
       "end_min": 890,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-11"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-145",
@@ -5356,14 +5599,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0157",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 21,
       "start_min": 910,
       "end_min": 970,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-16"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-146",
@@ -5371,14 +5616,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0162",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 21,
       "start_min": 990,
       "end_min": 1050,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-21"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-147",
@@ -5386,14 +5633,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0167",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 21,
       "start_min": 1065,
       "end_min": 1125,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-26"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-148",
@@ -5401,7 +5650,7 @@
       "kind": "meet",
       "artist_id": "SP26-A0172",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 21,
       "start_min": 1145,
       "end_min": 1205,
@@ -5420,7 +5669,9 @@
         "source": "https://www.sotwe.com/spiralia_rika?lang=en",
         "reported_post": "https://x.com/spiralia_info/status/2128482389102133517",
         "evidence_status": "artist_member_post_mirror; original X not retrieved"
-      }
+      },
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-149",
@@ -5428,14 +5679,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0176",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 21,
       "start_min": 1215,
       "end_min": 1275,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-35"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-150",
@@ -5443,14 +5696,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0180",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 21,
       "start_min": 1285,
       "end_min": 1345,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-39"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-151",
@@ -5458,14 +5713,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0143",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 22,
       "start_min": 690,
       "end_min": 750,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-2"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-152",
@@ -5473,14 +5730,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0148",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 22,
       "start_min": 765,
       "end_min": 825,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-7"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-153",
@@ -5488,14 +5747,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0153",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 22,
       "start_min": 845,
       "end_min": 905,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-12"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-154",
@@ -5503,14 +5764,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0158",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 22,
       "start_min": 925,
       "end_min": 985,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-17"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-155",
@@ -5518,14 +5781,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0163",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 22,
       "start_min": 1005,
       "end_min": 1065,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-22"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-156",
@@ -5533,14 +5798,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0168",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 22,
       "start_min": 1085,
       "end_min": 1145,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-27"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-157",
@@ -5548,14 +5815,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0173",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 22,
       "start_min": 1160,
       "end_min": 1220,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-32"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-158",
@@ -5563,14 +5832,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0177",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 22,
       "start_min": 1230,
       "end_min": 1290,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-36"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-159",
@@ -5578,14 +5849,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0181",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 22,
       "start_min": 1300,
       "end_min": 1360,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-40"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-160",
@@ -5593,14 +5866,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0144",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 23,
       "start_min": 705,
       "end_min": 765,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-3"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-161",
@@ -5608,14 +5883,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0149",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 23,
       "start_min": 785,
       "end_min": 845,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-8"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-162",
@@ -5623,14 +5900,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0154",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 23,
       "start_min": 860,
       "end_min": 920,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-13"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-163",
@@ -5638,14 +5917,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0159",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 23,
       "start_min": 940,
       "end_min": 1000,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-18"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-164",
@@ -5653,14 +5934,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0164",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 23,
       "start_min": 1020,
       "end_min": 1080,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-23"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-165",
@@ -5668,14 +5951,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0169",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 23,
       "start_min": 1100,
       "end_min": 1160,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-28"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-166",
@@ -5683,14 +5968,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0174",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 23,
       "start_min": 1180,
       "end_min": 1240,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-33"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-167",
@@ -5698,14 +5985,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0178",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 23,
       "start_min": 1250,
       "end_min": 1310,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-37"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-168",
@@ -5713,14 +6002,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0145",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 24,
       "start_min": 720,
       "end_min": 780,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-4"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-169",
@@ -5728,14 +6019,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0150",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 24,
       "start_min": 800,
       "end_min": 860,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-9"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-170",
@@ -5743,14 +6036,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0155",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 24,
       "start_min": 875,
       "end_min": 935,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-14"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-171",
@@ -5758,14 +6053,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0160",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 24,
       "start_min": 955,
       "end_min": 1015,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-19"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-172",
@@ -5773,14 +6070,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0165",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 24,
       "start_min": 1035,
       "end_min": 1095,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-24"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-173",
@@ -5788,14 +6087,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0170",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 24,
       "start_min": 1115,
       "end_min": 1175,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-29"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-174",
@@ -5803,14 +6104,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0175",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 24,
       "start_min": 1195,
       "end_min": 1255,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-34"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-175",
@@ -5818,14 +6121,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0179",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 24,
       "start_min": 1265,
       "end_min": 1325,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-38"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-176",
@@ -5833,14 +6138,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0146",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 25,
       "start_min": 735,
       "end_min": 795,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-5"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-177",
@@ -5848,14 +6155,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0151",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 25,
       "start_min": 815,
       "end_min": 875,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-10"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-178",
@@ -5863,14 +6172,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0156",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 25,
       "start_min": 895,
       "end_min": 955,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-15"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-179",
@@ -5878,14 +6189,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0161",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 25,
       "start_min": 970,
       "end_min": 1030,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-20"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-180",
@@ -5893,14 +6206,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0166",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 25,
       "start_min": 1050,
       "end_min": 1110,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-25"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-181",
@@ -5908,14 +6223,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0171",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 25,
       "start_min": 1130,
       "end_min": 1190,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-30"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-182",
@@ -5923,14 +6240,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0184",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 25,
       "start_min": 1220,
       "end_min": 1280,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-43"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-183",
@@ -5938,11 +6257,11 @@
       "kind": "meet",
       "artist_id": "SP26-A0182",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 25,
-      "start_min": 1290,
-      "end_min": 1350,
-      "note": "時刻要確認",
+      "start_min": 1305,
+      "end_min": 1365,
+      "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-41"
       ],
@@ -5955,7 +6274,9 @@
         "detail": "時刻要確認（ライブ・特典会重複）",
         "status": "unresolved",
         "source": "official timetable comparison"
-      }
+      },
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-184",
@@ -5963,14 +6284,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0183",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 26,
       "start_min": 1165,
       "end_min": 1225,
       "note": "時刻要確認",
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-42"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-185",
@@ -5978,14 +6301,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0185",
       "venue": "AOHARIUM TOKYO",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 26,
       "start_min": 1235,
       "end_min": 1295,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AOHARIUM TOKYO-44"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-186",
@@ -5993,14 +6318,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0186",
       "venue": "AKIBAカルチャーズ劇場",
-      "actual_location": null,
+      "actual_location": "BUSINESS SYNDICATE KANDA BASE",
       "booth": 27,
       "start_min": 645,
       "end_min": 705,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AKIBAカルチャーズ劇場-1"
-      ]
+      ],
+      "location_id": "base",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-187",
@@ -6008,14 +6335,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0191",
       "venue": "AKIBAカルチャーズ劇場",
-      "actual_location": null,
+      "actual_location": "BUSINESS SYNDICATE KANDA BASE",
       "booth": 27,
       "start_min": 720,
       "end_min": 780,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AKIBAカルチャーズ劇場-6"
-      ]
+      ],
+      "location_id": "base",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-188",
@@ -6023,26 +6352,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0195",
       "venue": "AKIBAカルチャーズ劇場",
-      "actual_location": null,
+      "actual_location": "BUSINESS SYNDICATE KANDA BASE",
       "booth": 27,
       "start_min": 790,
       "end_min": 850,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AKIBAカルチャーズ劇場-10"
-      ]
-    },
-    {
-      "id": "M001-189",
-      "date": "2026-12-05",
-      "kind": "pending",
-      "artist_id": null,
-      "venue": "AKIBAカルチャーズ劇場",
-      "actual_location": null,
-      "booth": 27,
-      "start_min": 860,
-      "end_min": 920,
-      "note": null
+      ],
+      "location_id": "base",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-190",
@@ -6050,14 +6369,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0187",
       "venue": "AKIBAカルチャーズ劇場",
-      "actual_location": null,
+      "actual_location": "BUSINESS SYNDICATE KANDA BASE",
       "booth": 28,
       "start_min": 660,
       "end_min": 720,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AKIBAカルチャーズ劇場-2"
-      ]
+      ],
+      "location_id": "base",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-191",
@@ -6065,14 +6386,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0192",
       "venue": "AKIBAカルチャーズ劇場",
-      "actual_location": null,
+      "actual_location": "BUSINESS SYNDICATE KANDA BASE",
       "booth": 28,
       "start_min": 735,
       "end_min": 795,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AKIBAカルチャーズ劇場-7"
-      ]
+      ],
+      "location_id": "base",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-192",
@@ -6080,26 +6403,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0196",
       "venue": "AKIBAカルチャーズ劇場",
-      "actual_location": null,
+      "actual_location": "BUSINESS SYNDICATE KANDA BASE",
       "booth": 28,
       "start_min": 805,
       "end_min": 865,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AKIBAカルチャーズ劇場-11"
-      ]
-    },
-    {
-      "id": "M001-193",
-      "date": "2026-12-05",
-      "kind": "pending",
-      "artist_id": null,
-      "venue": "AKIBAカルチャーズ劇場",
-      "actual_location": null,
-      "booth": 28,
-      "start_min": 875,
-      "end_min": 935,
-      "note": null
+      ],
+      "location_id": "base",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-194",
@@ -6107,14 +6420,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0188",
       "venue": "AKIBAカルチャーズ劇場",
-      "actual_location": null,
+      "actual_location": "AKIBAカルチャーズ劇場",
       "booth": 29,
       "start_min": 675,
       "end_min": 735,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AKIBAカルチャーズ劇場-3"
-      ]
+      ],
+      "location_id": "culture",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-195",
@@ -6122,14 +6437,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0193",
       "venue": "AKIBAカルチャーズ劇場",
-      "actual_location": null,
+      "actual_location": "AKIBAカルチャーズ劇場",
       "booth": 29,
       "start_min": 755,
       "end_min": 815,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AKIBAカルチャーズ劇場-8"
-      ]
+      ],
+      "location_id": "culture",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-196",
@@ -6137,26 +6454,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0197",
       "venue": "AKIBAカルチャーズ劇場",
-      "actual_location": null,
+      "actual_location": "AKIBAカルチャーズ劇場",
       "booth": 29,
       "start_min": 825,
       "end_min": 885,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AKIBAカルチャーズ劇場-12"
-      ]
-    },
-    {
-      "id": "M001-197",
-      "date": "2026-12-05",
-      "kind": "pending",
-      "artist_id": null,
-      "venue": "AKIBAカルチャーズ劇場",
-      "actual_location": null,
-      "booth": 29,
-      "start_min": 895,
-      "end_min": 955,
-      "note": null
+      ],
+      "location_id": "culture",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-198",
@@ -6164,14 +6471,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0189",
       "venue": "AKIBAカルチャーズ劇場",
-      "actual_location": null,
+      "actual_location": "BUSINESS SYNDICATE KANDA BASE",
       "booth": 30,
       "start_min": 690,
       "end_min": 750,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AKIBAカルチャーズ劇場-4"
-      ]
+      ],
+      "location_id": "base",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-199",
@@ -6179,26 +6488,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0194",
       "venue": "AKIBAカルチャーズ劇場",
-      "actual_location": null,
+      "actual_location": "BUSINESS SYNDICATE KANDA BASE",
       "booth": 30,
       "start_min": 770,
       "end_min": 830,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AKIBAカルチャーズ劇場-9"
-      ]
-    },
-    {
-      "id": "M001-200",
-      "date": "2026-12-05",
-      "kind": "pending",
-      "artist_id": null,
-      "venue": "AKIBAカルチャーズ劇場",
-      "actual_location": null,
-      "booth": 30,
-      "start_min": 840,
-      "end_min": 900,
-      "note": null
+      ],
+      "location_id": "base",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-201",
@@ -6206,14 +6505,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0190",
       "venue": "AKIBAカルチャーズ劇場",
-      "actual_location": null,
+      "actual_location": "AKIBAカルチャーズ劇場",
       "booth": 31,
       "start_min": 705,
       "end_min": 765,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AKIBAカルチャーズ劇場-5"
-      ]
+      ],
+      "location_id": "culture",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-202",
@@ -6221,26 +6522,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0198",
       "venue": "AKIBAカルチャーズ劇場",
-      "actual_location": null,
+      "actual_location": "AKIBAカルチャーズ劇場",
       "booth": 31,
       "start_min": 795,
       "end_min": 855,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AKIBAカルチャーズ劇場-18"
-      ]
-    },
-    {
-      "id": "M001-203",
-      "date": "2026-12-05",
-      "kind": "pending",
-      "artist_id": null,
-      "venue": "AKIBAカルチャーズ劇場",
-      "actual_location": null,
-      "booth": 32,
-      "start_min": 740,
-      "end_min": 800,
-      "note": null
+      ],
+      "location_id": "culture",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-204",
@@ -6248,14 +6539,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0199",
       "venue": "AKIBAカルチャーズ劇場",
-      "actual_location": null,
+      "actual_location": "AKIBAカルチャーズ劇場",
       "booth": 32,
       "start_min": 810,
       "end_min": 870,
       "note": null,
       "linked_live_event_ids": [
         "L-5-AKIBAカルチャーズ劇場-19"
-      ]
+      ],
+      "location_id": "culture",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-205",
@@ -6263,14 +6556,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0093",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 1,
       "start_min": 600,
       "end_min": 660,
       "note": null,
       "linked_live_event_ids": [
         "L-6-ベルサール秋葉原-1"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-206",
@@ -6278,14 +6573,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0201",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 1,
       "start_min": 685,
       "end_min": 745,
       "note": null,
       "linked_live_event_ids": [
         "L-6-ベルサール秋葉原-5"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-207",
@@ -6293,14 +6590,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0205",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 1,
       "start_min": 790,
       "end_min": 850,
       "note": null,
       "linked_live_event_ids": [
         "L-6-ベルサール秋葉原-9"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-208",
@@ -6308,14 +6607,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0208",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 1,
       "start_min": 885,
       "end_min": 945,
       "note": null,
       "linked_live_event_ids": [
         "L-6-ベルサール秋葉原-13"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-209",
@@ -6323,14 +6624,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0211",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 1,
       "start_min": 990,
       "end_min": 1050,
       "note": null,
       "linked_live_event_ids": [
         "L-6-ベルサール秋葉原-17"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-210",
@@ -6338,14 +6641,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0214",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 1,
       "start_min": 1095,
       "end_min": 1155,
       "note": null,
       "linked_live_event_ids": [
         "L-6-ベルサール秋葉原-21"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-211",
@@ -6353,14 +6658,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0217",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 1,
       "start_min": 1200,
       "end_min": 1260,
       "note": null,
       "linked_live_event_ids": [
         "L-6-ベルサール秋葉原-25"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-212",
@@ -6368,14 +6675,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0200",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 2,
       "start_min": 620,
       "end_min": 680,
       "note": null,
       "linked_live_event_ids": [
         "L-6-ベルサール秋葉原-2"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-213",
@@ -6383,14 +6692,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0202",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 2,
       "start_min": 710,
       "end_min": 770,
       "note": null,
       "linked_live_event_ids": [
         "L-6-ベルサール秋葉原-6"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-214",
@@ -6398,14 +6709,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0206",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 2,
       "start_min": 810,
       "end_min": 870,
       "note": null,
       "linked_live_event_ids": [
         "L-6-ベルサール秋葉原-10"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-215",
@@ -6413,14 +6726,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0209",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 2,
       "start_min": 915,
       "end_min": 975,
       "note": null,
       "linked_live_event_ids": [
         "L-6-ベルサール秋葉原-14"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-216",
@@ -6428,14 +6743,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0027",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 2,
       "start_min": 1020,
       "end_min": 1080,
       "note": null,
       "linked_live_event_ids": [
         "L-6-ベルサール秋葉原-18"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-217",
@@ -6443,14 +6760,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0215",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 2,
       "start_min": 1125,
       "end_min": 1185,
       "note": null,
       "linked_live_event_ids": [
         "L-6-ベルサール秋葉原-22"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-218",
@@ -6458,14 +6777,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0007",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 3,
       "start_min": 640,
       "end_min": 700,
       "note": null,
       "linked_live_event_ids": [
         "L-6-ベルサール秋葉原-3"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-219",
@@ -6473,14 +6794,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0203",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 3,
       "start_min": 735,
       "end_min": 795,
       "note": null,
       "linked_live_event_ids": [
         "L-6-ベルサール秋葉原-7"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-220",
@@ -6488,14 +6811,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0013",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 3,
       "start_min": 835,
       "end_min": 895,
       "note": null,
       "linked_live_event_ids": [
         "L-6-ベルサール秋葉原-11"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-221",
@@ -6503,14 +6828,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0210",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 3,
       "start_min": 940,
       "end_min": 1000,
       "note": null,
       "linked_live_event_ids": [
         "L-6-ベルサール秋葉原-15"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-222",
@@ -6518,14 +6845,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0212",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 3,
       "start_min": 1045,
       "end_min": 1105,
       "note": null,
       "linked_live_event_ids": [
         "L-6-ベルサール秋葉原-19"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-223",
@@ -6533,14 +6862,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0216",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 3,
       "start_min": 1150,
       "end_min": 1210,
       "note": null,
       "linked_live_event_ids": [
         "L-6-ベルサール秋葉原-23"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-224",
@@ -6548,14 +6879,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0012",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 4,
       "start_min": 660,
       "end_min": 720,
       "note": null,
       "linked_live_event_ids": [
         "L-6-ベルサール秋葉原-4"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-225",
@@ -6563,14 +6896,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0204",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 4,
       "start_min": 760,
       "end_min": 820,
       "note": null,
       "linked_live_event_ids": [
         "L-6-ベルサール秋葉原-8"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-226",
@@ -6578,14 +6913,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0207",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 4,
       "start_min": 860,
       "end_min": 920,
       "note": null,
       "linked_live_event_ids": [
         "L-6-ベルサール秋葉原-12"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-227",
@@ -6593,14 +6930,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0009",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 4,
       "start_min": 965,
       "end_min": 1025,
       "note": null,
       "linked_live_event_ids": [
         "L-6-ベルサール秋葉原-16"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-228",
@@ -6608,14 +6947,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0213",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 4,
       "start_min": 1070,
       "end_min": 1130,
       "note": null,
       "linked_live_event_ids": [
         "L-6-ベルサール秋葉原-20"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-229",
@@ -6623,14 +6964,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0029",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": 4,
-      "start_min": 1175,
-      "end_min": 1235,
+      "start_min": 1185,
+      "end_min": 1245,
       "note": null,
       "linked_live_event_ids": [
         "L-6-ベルサール秋葉原-24"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-230",
@@ -6638,14 +6981,16 @@
       "kind": "post_show",
       "artist_id": "SP26-A0218",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": null,
       "start_min": 1305,
       "end_min": 1365,
       "note": "終演後特典会",
       "linked_live_event_ids": [
         "L-6-ベルサール秋葉原-26"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-231",
@@ -6653,14 +6998,16 @@
       "kind": "post_show",
       "artist_id": "SP26-A0219",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": null,
       "start_min": 1305,
       "end_min": 1365,
       "note": "終演後特典会",
       "linked_live_event_ids": [
         "L-6-ベルサール秋葉原-27"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-232",
@@ -6668,29 +7015,33 @@
       "kind": "post_show",
       "artist_id": "SP26-A0220",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
+      "actual_location": "ベルサール秋葉原",
       "booth": null,
       "start_min": 1305,
       "end_min": 1365,
       "note": "終演後特典会",
       "linked_live_event_ids": [
         "L-6-ベルサール秋葉原-28"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-233",
       "date": "2026-12-06",
-      "kind": "post_show",
+      "kind": "meet",
       "artist_id": "SP26-A0221",
       "venue": "ベルサール秋葉原",
-      "actual_location": null,
-      "booth": null,
-      "start_min": 1305,
-      "end_min": 1365,
-      "note": "終演後特典会",
+      "actual_location": "ベルサール秋葉原",
+      "booth": 4,
+      "start_min": 1140,
+      "end_min": 1180,
+      "note": null,
       "linked_live_event_ids": [
         "L-6-ベルサール秋葉原-29"
-      ]
+      ],
+      "location_id": "bell",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-234",
@@ -6698,14 +7049,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0087",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 5,
       "start_min": 590,
       "end_min": 650,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-1"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-235",
@@ -6713,14 +7066,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0223",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 5,
       "start_min": 670,
       "end_min": 730,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-5"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-236",
@@ -6728,14 +7083,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0225",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 5,
       "start_min": 755,
       "end_min": 815,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-9"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-237",
@@ -6743,14 +7100,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0229",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 5,
       "start_min": 835,
       "end_min": 895,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-13"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-238",
@@ -6758,14 +7117,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0231",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 5,
       "start_min": 920,
       "end_min": 980,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-17"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-239",
@@ -6773,14 +7134,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0235",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 5,
       "start_min": 1005,
       "end_min": 1065,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-21"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-240",
@@ -6788,14 +7151,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0238",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
-      "booth": 5,
-      "start_min": 1095,
-      "end_min": 1155,
+      "actual_location": "秋葉原コンベンションホール5F",
+      "booth": 7,
+      "start_min": 1100,
+      "end_min": 1160,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-25"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-241",
@@ -6803,14 +7168,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0030",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 6,
       "start_min": 610,
       "end_min": 670,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-2"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-242",
@@ -6818,14 +7185,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0224",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 6,
       "start_min": 690,
       "end_min": 750,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-6"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-243",
@@ -6833,14 +7202,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0226",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 6,
       "start_min": 775,
       "end_min": 835,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-10"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-244",
@@ -6848,14 +7219,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0102",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 6,
       "start_min": 860,
       "end_min": 920,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-14"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-245",
@@ -6863,14 +7236,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0232",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 6,
       "start_min": 940,
       "end_min": 1000,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-18"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-246",
@@ -6878,14 +7253,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0236",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
-      "booth": 6,
-      "start_min": 1025,
-      "end_min": 1085,
+      "actual_location": "秋葉原コンベンションホール5F",
+      "booth": 7,
+      "start_min": 1030,
+      "end_min": 1090,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-22"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-247",
@@ -6893,14 +7270,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0239",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
-      "booth": 6,
-      "start_min": 1115,
-      "end_min": 1175,
+      "actual_location": "秋葉原コンベンションホール5F",
+      "booth": 8,
+      "start_min": 1125,
+      "end_min": 1185,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-26"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-248",
@@ -6908,14 +7287,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0032",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 7,
       "start_min": 630,
       "end_min": 690,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-3"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-249",
@@ -6923,14 +7304,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0084",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 7,
       "start_min": 710,
       "end_min": 770,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-7"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-250",
@@ -6938,14 +7321,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0227",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 7,
       "start_min": 795,
       "end_min": 855,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-11"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-251",
@@ -6953,14 +7338,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0230",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 7,
       "start_min": 880,
       "end_min": 940,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-15"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-252",
@@ -6968,14 +7355,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0233",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 7,
       "start_min": 960,
       "end_min": 1020,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-19"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-253",
@@ -6983,14 +7372,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0237",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
-      "booth": 7,
-      "start_min": 1045,
-      "end_min": 1105,
+      "actual_location": "秋葉原コンベンションホール5F",
+      "booth": 8,
+      "start_min": 1055,
+      "end_min": 1115,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-23"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-254",
@@ -6998,14 +7389,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0240",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
-      "booth": 7,
-      "start_min": 1140,
-      "end_min": 1200,
+      "actual_location": "秋葉原コンベンションホール5F",
+      "booth": 5,
+      "start_min": 1145,
+      "end_min": 1205,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-27"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-255",
@@ -7013,14 +7406,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0222",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 8,
       "start_min": 650,
       "end_min": 710,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-4"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-256",
@@ -7028,14 +7423,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0100",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 8,
       "start_min": 735,
       "end_min": 795,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-8"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-257",
@@ -7043,14 +7440,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0228",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 8,
       "start_min": 815,
       "end_min": 875,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-12"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-258",
@@ -7058,14 +7457,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0082",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 8,
       "start_min": 900,
       "end_min": 960,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-16"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-259",
@@ -7073,14 +7474,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0234",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール5F",
       "booth": 8,
       "start_min": 985,
       "end_min": 1045,
       "note": "時刻要確認",
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-20"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-260",
@@ -7088,11 +7491,11 @@
       "kind": "meet",
       "artist_id": "SP26-A0242",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
-      "booth": 8,
-      "start_min": 1070,
-      "end_min": 1130,
-      "note": "時刻要確認",
+      "actual_location": "秋葉原コンベンションホール5F",
+      "booth": 6,
+      "start_min": 1020,
+      "end_min": 1080,
+      "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-30"
       ],
@@ -7105,7 +7508,9 @@
         "detail": "時刻要確認（同一ブース重複）",
         "status": "unresolved",
         "source": "official timetable comparison"
-      }
+      },
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-261",
@@ -7113,11 +7518,11 @@
       "kind": "meet",
       "artist_id": "SP26-A0040",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
-      "booth": 8,
+      "actual_location": "秋葉原コンベンションホール5F",
+      "booth": 5,
       "start_min": 1075,
       "end_min": 1135,
-      "note": "時刻要確認",
+      "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-24"
       ],
@@ -7130,7 +7535,9 @@
         "detail": "時刻要確認（同一ブース重複）",
         "status": "unresolved",
         "source": "official timetable comparison"
-      }
+      },
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-262",
@@ -7138,14 +7545,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0056",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
-      "booth": 8,
-      "start_min": 1150,
-      "end_min": 1210,
+      "actual_location": "秋葉原コンベンションホール5F",
+      "booth": 7,
+      "start_min": 1170,
+      "end_min": 1230,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-28"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-263",
@@ -7153,14 +7562,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0241",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
-      "booth": 9,
-      "start_min": 1055,
-      "end_min": 1115,
-      "note": "時刻要確認",
+      "actual_location": "秋葉原コンベンションホール5F",
+      "booth": 8,
+      "start_min": 1195,
+      "end_min": 1255,
+      "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-29"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-264",
@@ -7168,14 +7579,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0243",
       "venue": "秋葉原コンベンションホールA",
-      "actual_location": null,
-      "booth": 9,
-      "start_min": 1125,
-      "end_min": 1180,
-      "note": "時刻要確認",
+      "actual_location": "秋葉原コンベンションホール5F",
+      "booth": 6,
+      "start_min": 1030,
+      "end_min": 1090,
+      "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールA-31"
-      ]
+      ],
+      "location_id": "conv5",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-265",
@@ -7183,14 +7596,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0244",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 10,
       "start_min": 585,
       "end_min": 645,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-1"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-266",
@@ -7198,14 +7613,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0249",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 10,
       "start_min": 660,
       "end_min": 720,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-6"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-267",
@@ -7213,14 +7630,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0252",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 10,
       "start_min": 740,
       "end_min": 800,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-11"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-268",
@@ -7228,14 +7647,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0187",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 10,
       "start_min": 820,
       "end_min": 880,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-16"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-269",
@@ -7243,14 +7664,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0259",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 10,
       "start_min": 895,
       "end_min": 955,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-21"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-270",
@@ -7258,14 +7681,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0263",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 10,
       "start_min": 975,
       "end_min": 1035,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-26"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-271",
@@ -7273,14 +7698,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0267",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 10,
       "start_min": 1045,
       "end_min": 1105,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-30"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-272",
@@ -7288,14 +7715,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0271",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 10,
       "start_min": 1115,
       "end_min": 1175,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-34"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-273",
@@ -7303,14 +7732,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0273",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 10,
       "start_min": 1185,
       "end_min": 1245,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-38"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-274",
@@ -7318,14 +7749,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0245",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 11,
       "start_min": 600,
       "end_min": 660,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-2"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-275",
@@ -7333,14 +7766,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0250",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 11,
       "start_min": 675,
       "end_min": 735,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-7"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-276",
@@ -7348,14 +7783,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0253",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 11,
       "start_min": 755,
       "end_min": 815,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-12"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-277",
@@ -7363,14 +7800,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0070",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 11,
       "start_min": 835,
       "end_min": 895,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-17"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-278",
@@ -7378,14 +7817,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0180",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 11,
       "start_min": 915,
       "end_min": 975,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-22"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-279",
@@ -7393,14 +7834,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0264",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 11,
       "start_min": 990,
       "end_min": 1050,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-27"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-280",
@@ -7408,14 +7851,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0268",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 11,
       "start_min": 1060,
       "end_min": 1120,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-31"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-281",
@@ -7423,14 +7868,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0089",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 11,
       "start_min": 1130,
       "end_min": 1190,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-35"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-282",
@@ -7438,14 +7885,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0246",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 12,
       "start_min": 615,
       "end_min": 675,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-3"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-283",
@@ -7453,14 +7902,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0251",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 12,
       "start_min": 695,
       "end_min": 755,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-8"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-284",
@@ -7468,14 +7919,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0111",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 12,
       "start_min": 770,
       "end_min": 830,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-13"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-285",
@@ -7483,14 +7936,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0256",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 12,
       "start_min": 850,
       "end_min": 910,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-18"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-286",
@@ -7498,14 +7953,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0260",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 12,
       "start_min": 930,
       "end_min": 990,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-23"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-287",
@@ -7513,14 +7970,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0265",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 12,
       "start_min": 1005,
       "end_min": 1065,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-28"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-288",
@@ -7528,14 +7987,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0269",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 12,
       "start_min": 1075,
       "end_min": 1135,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-32"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-289",
@@ -7543,14 +8004,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0272",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 12,
       "start_min": 1145,
       "end_min": 1205,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-36"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-290",
@@ -7558,14 +8021,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0247",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 13,
       "start_min": 630,
       "end_min": 690,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-4"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-291",
@@ -7573,14 +8038,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0125",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 13,
       "start_min": 710,
       "end_min": 770,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-9"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-292",
@@ -7588,14 +8055,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0254",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 13,
       "start_min": 785,
       "end_min": 845,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-14"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-293",
@@ -7603,14 +8072,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0257",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 13,
       "start_min": 865,
       "end_min": 925,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-19"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-294",
@@ -7618,14 +8089,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0261",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 13,
       "start_min": 945,
       "end_min": 1005,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-24"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-295",
@@ -7633,14 +8106,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0266",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 13,
       "start_min": 1025,
       "end_min": 1085,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-29"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-296",
@@ -7648,14 +8123,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0270",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 13,
       "start_min": 1095,
       "end_min": 1155,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-33"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-297",
@@ -7663,14 +8140,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0168",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "YOYO秋葉原",
       "booth": 13,
       "start_min": 1165,
       "end_min": 1225,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-37"
-      ]
+      ],
+      "location_id": "yoyo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-298",
@@ -7678,14 +8157,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0248",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール2F ホワイエ",
       "booth": 14,
       "start_min": 645,
       "end_min": 705,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-5"
-      ]
+      ],
+      "location_id": "conv2",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-299",
@@ -7693,14 +8174,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0150",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール2F ホワイエ",
       "booth": 14,
       "start_min": 725,
       "end_min": 785,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-10"
-      ]
+      ],
+      "location_id": "conv2",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-300",
@@ -7708,14 +8191,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0255",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール2F ホワイエ",
       "booth": 14,
       "start_min": 805,
       "end_min": 865,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-15"
-      ]
+      ],
+      "location_id": "conv2",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-301",
@@ -7723,14 +8208,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0258",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール2F ホワイエ",
       "booth": 14,
       "start_min": 880,
       "end_min": 940,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-20"
-      ]
+      ],
+      "location_id": "conv2",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-302",
@@ -7738,14 +8225,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0262",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール2F ホワイエ",
       "booth": 14,
       "start_min": 960,
       "end_min": 1020,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-25"
-      ]
+      ],
+      "location_id": "conv2",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-303",
@@ -7753,14 +8242,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0275",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール2F ホワイエ",
       "booth": 14,
       "start_min": 1080,
       "end_min": 1140,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-40"
-      ]
+      ],
+      "location_id": "conv2",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-304",
@@ -7768,14 +8259,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0274",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール2F ホワイエ",
       "booth": 15,
       "start_min": 1025,
       "end_min": 1085,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-39"
-      ]
+      ],
+      "location_id": "conv2",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-305",
@@ -7783,14 +8276,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0033",
       "venue": "秋葉原コンベンションホールB",
-      "actual_location": null,
+      "actual_location": "秋葉原コンベンションホール2F ホワイエ",
       "booth": 15,
       "start_min": 1095,
       "end_min": 1155,
       "note": null,
       "linked_live_event_ids": [
         "L-6-秋葉原コンベンションホールB-41"
-      ]
+      ],
+      "location_id": "conv2",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-306",
@@ -7798,14 +8293,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0276",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "Aivicスペース秋葉原",
       "booth": 14,
       "start_min": 1125,
       "end_min": 1185,
       "note": null,
       "linked_live_event_ids": [
         "L-6-パームス秋葉原-1"
-      ]
+      ],
+      "location_id": "aivic",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-307",
@@ -7813,14 +8310,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0280",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "Aivicスペース秋葉原",
       "booth": 14,
       "start_min": 1205,
       "end_min": 1265,
       "note": null,
       "linked_live_event_ids": [
         "L-6-パームス秋葉原-6"
-      ]
+      ],
+      "location_id": "aivic",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-308",
@@ -7828,14 +8327,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0284",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "Aivicスペース秋葉原",
       "booth": 14,
       "start_min": 1275,
       "end_min": 1335,
       "note": null,
       "linked_live_event_ids": [
         "L-6-パームス秋葉原-10"
-      ]
+      ],
+      "location_id": "aivic",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-309",
@@ -7843,14 +8344,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0277",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "Aivicスペース秋葉原",
       "booth": 15,
       "start_min": 1140,
       "end_min": 1200,
       "note": null,
       "linked_live_event_ids": [
         "L-6-パームス秋葉原-2"
-      ]
+      ],
+      "location_id": "aivic",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-310",
@@ -7858,14 +8361,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0198",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "Aivicスペース秋葉原",
       "booth": 15,
       "start_min": 1215,
       "end_min": 1275,
       "note": null,
       "linked_live_event_ids": [
         "L-6-パームス秋葉原-14"
-      ]
+      ],
+      "location_id": "aivic",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-311",
@@ -7873,14 +8378,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0140",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "BUSINESS SYNDICATE KANDA BASE",
       "booth": 16,
       "start_min": 1155,
       "end_min": 1215,
       "note": null,
       "linked_live_event_ids": [
         "L-6-パームス秋葉原-3"
-      ]
+      ],
+      "location_id": "base",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-312",
@@ -7888,14 +8395,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0281",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "BUSINESS SYNDICATE KANDA BASE",
       "booth": 16,
       "start_min": 1225,
       "end_min": 1285,
       "note": null,
       "linked_live_event_ids": [
         "L-6-パームス秋葉原-7"
-      ]
+      ],
+      "location_id": "base",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-313",
@@ -7903,14 +8412,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0139",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "BUSINESS SYNDICATE KANDA BASE",
       "booth": 16,
       "start_min": 1295,
       "end_min": 1355,
       "note": null,
       "linked_live_event_ids": [
         "L-6-パームス秋葉原-11"
-      ]
+      ],
+      "location_id": "base",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-314",
@@ -7918,14 +8429,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0278",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "BUSINESS SYNDICATE KANDA BASE",
       "booth": 17,
       "start_min": 1170,
       "end_min": 1230,
       "note": null,
       "linked_live_event_ids": [
         "L-6-パームス秋葉原-4"
-      ]
+      ],
+      "location_id": "base",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-315",
@@ -7933,14 +8446,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0282",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "BUSINESS SYNDICATE KANDA BASE",
       "booth": 17,
       "start_min": 1240,
       "end_min": 1300,
       "note": null,
       "linked_live_event_ids": [
         "L-6-パームス秋葉原-8"
-      ]
+      ],
+      "location_id": "base",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-316",
@@ -7948,14 +8463,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0129",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "BUSINESS SYNDICATE KANDA BASE",
       "booth": 17,
       "start_min": 1310,
       "end_min": 1370,
       "note": null,
       "linked_live_event_ids": [
         "L-6-パームス秋葉原-12"
-      ]
+      ],
+      "location_id": "base",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-317",
@@ -7963,14 +8480,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0279",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "GARAGE AKIHABARA",
       "booth": 18,
       "start_min": 1185,
       "end_min": 1245,
       "note": null,
       "linked_live_event_ids": [
         "L-6-パームス秋葉原-5"
-      ]
+      ],
+      "location_id": "garage",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-318",
@@ -7978,14 +8497,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0283",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "GARAGE AKIHABARA",
       "booth": 18,
       "start_min": 1255,
       "end_min": 1315,
       "note": null,
       "linked_live_event_ids": [
         "L-6-パームス秋葉原-9"
-      ]
+      ],
+      "location_id": "garage",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-319",
@@ -7993,14 +8514,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0285",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "GARAGE AKIHABARA",
       "booth": 19,
       "start_min": 1160,
       "end_min": 1220,
       "note": null,
       "linked_live_event_ids": [
         "L-6-パームス秋葉原-13"
-      ]
+      ],
+      "location_id": "garage",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-320",
@@ -8008,14 +8531,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0286",
       "venue": "パームス秋葉原",
-      "actual_location": null,
+      "actual_location": "GARAGE AKIHABARA",
       "booth": 19,
       "start_min": 1230,
       "end_min": 1290,
       "note": null,
       "linked_live_event_ids": [
         "L-6-パームス秋葉原-15"
-      ]
+      ],
+      "location_id": "garage",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-321",
@@ -8023,14 +8548,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0172",
       "venue": "アキバステラキューブ",
-      "actual_location": null,
+      "actual_location": "アキバステラキューブ",
       "booth": 20,
       "start_min": 1065,
       "end_min": 1125,
       "note": null,
       "linked_live_event_ids": [
         "L-6-アキバステラキューブ-1"
-      ]
+      ],
+      "location_id": "stella",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-322",
@@ -8038,14 +8565,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0290",
       "venue": "アキバステラキューブ",
-      "actual_location": null,
+      "actual_location": "アキバステラキューブ",
       "booth": 20,
       "start_min": 1145,
       "end_min": 1205,
       "note": null,
       "linked_live_event_ids": [
         "L-6-アキバステラキューブ-6"
-      ]
+      ],
+      "location_id": "stella",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-323",
@@ -8053,14 +8582,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0073",
       "venue": "アキバステラキューブ",
-      "actual_location": null,
+      "actual_location": "アキバステラキューブ",
       "booth": 20,
       "start_min": 1215,
       "end_min": 1275,
       "note": null,
       "linked_live_event_ids": [
         "L-6-アキバステラキューブ-10"
-      ]
+      ],
+      "location_id": "stella",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-324",
@@ -8068,14 +8599,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0143",
       "venue": "アキバステラキューブ",
-      "actual_location": null,
+      "actual_location": "アキバステラキューブ",
       "booth": 21,
       "start_min": 1080,
       "end_min": 1140,
       "note": null,
       "linked_live_event_ids": [
         "L-6-アキバステラキューブ-2"
-      ]
+      ],
+      "location_id": "stella",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-325",
@@ -8083,14 +8616,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0295",
       "venue": "アキバステラキューブ",
-      "actual_location": null,
+      "actual_location": "アキバステラキューブ",
       "booth": 21,
       "start_min": 1155,
       "end_min": 1215,
       "note": null,
       "linked_live_event_ids": [
         "L-6-アキバステラキューブ-14"
-      ]
+      ],
+      "location_id": "stella",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-326",
@@ -8098,14 +8633,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0287",
       "venue": "アキバステラキューブ",
-      "actual_location": null,
+      "actual_location": "アキバステラキューブ",
       "booth": 22,
       "start_min": 1095,
       "end_min": 1155,
       "note": null,
       "linked_live_event_ids": [
         "L-6-アキバステラキューブ-3"
-      ]
+      ],
+      "location_id": "stella",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-327",
@@ -8113,14 +8650,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0291",
       "venue": "アキバステラキューブ",
-      "actual_location": null,
+      "actual_location": "アキバステラキューブ",
       "booth": 22,
       "start_min": 1165,
       "end_min": 1225,
       "note": null,
       "linked_live_event_ids": [
         "L-6-アキバステラキューブ-7"
-      ]
+      ],
+      "location_id": "stella",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-328",
@@ -8128,14 +8667,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0068",
       "venue": "アキバステラキューブ",
-      "actual_location": null,
+      "actual_location": "アキバステラキューブ",
       "booth": 22,
       "start_min": 1235,
       "end_min": 1295,
       "note": null,
       "linked_live_event_ids": [
         "L-6-アキバステラキューブ-11"
-      ]
+      ],
+      "location_id": "stella",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-329",
@@ -8143,14 +8684,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0288",
       "venue": "アキバステラキューブ",
-      "actual_location": null,
+      "actual_location": "524_SpemoLounge秋葉原",
       "booth": 23,
       "start_min": 1110,
       "end_min": 1170,
       "note": null,
       "linked_live_event_ids": [
         "L-6-アキバステラキューブ-4"
-      ]
+      ],
+      "location_id": "spemo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-330",
@@ -8158,14 +8701,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0292",
       "venue": "アキバステラキューブ",
-      "actual_location": null,
+      "actual_location": "524_SpemoLounge秋葉原",
       "booth": 23,
       "start_min": 1180,
       "end_min": 1240,
       "note": null,
       "linked_live_event_ids": [
         "L-6-アキバステラキューブ-8"
-      ]
+      ],
+      "location_id": "spemo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-331",
@@ -8173,14 +8718,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0294",
       "venue": "アキバステラキューブ",
-      "actual_location": null,
+      "actual_location": "524_SpemoLounge秋葉原",
       "booth": 23,
       "start_min": 1250,
       "end_min": 1310,
       "note": null,
       "linked_live_event_ids": [
         "L-6-アキバステラキューブ-12"
-      ]
+      ],
+      "location_id": "spemo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-332",
@@ -8188,14 +8735,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0289",
       "venue": "アキバステラキューブ",
-      "actual_location": null,
+      "actual_location": "524_SpemoLounge秋葉原",
       "booth": 24,
       "start_min": 1125,
       "end_min": 1185,
       "note": null,
       "linked_live_event_ids": [
         "L-6-アキバステラキューブ-5"
-      ]
+      ],
+      "location_id": "spemo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-333",
@@ -8203,14 +8752,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0293",
       "venue": "アキバステラキューブ",
-      "actual_location": null,
+      "actual_location": "524_SpemoLounge秋葉原",
       "booth": 24,
       "start_min": 1195,
       "end_min": 1255,
       "note": null,
       "linked_live_event_ids": [
         "L-6-アキバステラキューブ-9"
-      ]
+      ],
+      "location_id": "spemo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-334",
@@ -8218,14 +8769,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0188",
       "venue": "アキバステラキューブ",
-      "actual_location": null,
+      "actual_location": "524_SpemoLounge秋葉原",
       "booth": 25,
       "start_min": 1100,
       "end_min": 1160,
       "note": null,
       "linked_live_event_ids": [
         "L-6-アキバステラキューブ-13"
-      ]
+      ],
+      "location_id": "spemo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-335",
@@ -8233,14 +8786,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0064",
       "venue": "アキバステラキューブ",
-      "actual_location": null,
+      "actual_location": "524_SpemoLounge秋葉原",
       "booth": 25,
       "start_min": 1170,
       "end_min": 1230,
       "note": null,
       "linked_live_event_ids": [
         "L-6-アキバステラキューブ-15"
-      ]
+      ],
+      "location_id": "spemo",
+      "location_status": "direct_header"
     },
     {
       "id": "M001-336",
@@ -8248,14 +8803,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0296",
       "venue": "SOUNDNOTE AKIHABARA",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 26,
       "start_min": 1060,
       "end_min": 1120,
       "note": null,
       "linked_live_event_ids": [
         "L-6-SOUNDNOTE AKIHABARA-1"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-337",
@@ -8263,14 +8820,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0301",
       "venue": "SOUNDNOTE AKIHABARA",
-      "actual_location": null,
+      "actual_location": "RAUM KANDA",
       "booth": 26,
       "start_min": 1135,
       "end_min": 1195,
       "note": null,
       "linked_live_event_ids": [
         "L-6-SOUNDNOTE AKIHABARA-6"
-      ]
+      ],
+      "location_id": "raum",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-338",
@@ -8278,14 +8837,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0304",
       "venue": "SOUNDNOTE AKIHABARA",
-      "actual_location": null,
-      "booth": 26,
-      "start_min": 1205,
-      "end_min": 1265,
+      "actual_location": "RAUM KANDA",
+      "booth": 27,
+      "start_min": 1220,
+      "end_min": 1280,
       "note": null,
       "linked_live_event_ids": [
         "L-6-SOUNDNOTE AKIHABARA-10"
-      ]
+      ],
+      "location_id": "raum",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-339",
@@ -8293,14 +8854,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0297",
       "venue": "SOUNDNOTE AKIHABARA",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 27,
       "start_min": 1075,
       "end_min": 1135,
       "note": null,
       "linked_live_event_ids": [
         "L-6-SOUNDNOTE AKIHABARA-2"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-340",
@@ -8308,14 +8871,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0108",
       "venue": "SOUNDNOTE AKIHABARA",
-      "actual_location": null,
+      "actual_location": "RAUM KANDA",
       "booth": 27,
       "start_min": 1150,
       "end_min": 1210,
       "note": null,
       "linked_live_event_ids": [
         "L-6-SOUNDNOTE AKIHABARA-7"
-      ]
+      ],
+      "location_id": "raum",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-341",
@@ -8323,14 +8888,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0158",
       "venue": "SOUNDNOTE AKIHABARA",
-      "actual_location": null,
-      "booth": 27,
-      "start_min": 1220,
-      "end_min": 1280,
+      "actual_location": "VILLENT秋葉原",
+      "booth": 28,
+      "start_min": 1245,
+      "end_min": 1305,
       "note": null,
       "linked_live_event_ids": [
         "L-6-SOUNDNOTE AKIHABARA-11"
-      ]
+      ],
+      "location_id": "villent",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-342",
@@ -8338,14 +8905,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0298",
       "venue": "SOUNDNOTE AKIHABARA",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 28,
       "start_min": 1090,
       "end_min": 1150,
       "note": null,
       "linked_live_event_ids": [
         "L-6-SOUNDNOTE AKIHABARA-3"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-343",
@@ -8353,14 +8922,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0302",
       "venue": "SOUNDNOTE AKIHABARA",
-      "actual_location": null,
+      "actual_location": "VILLENT秋葉原",
       "booth": 28,
       "start_min": 1175,
       "end_min": 1235,
       "note": null,
       "linked_live_event_ids": [
         "L-6-SOUNDNOTE AKIHABARA-8"
-      ]
+      ],
+      "location_id": "villent",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-344",
@@ -8368,14 +8939,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0305",
       "venue": "SOUNDNOTE AKIHABARA",
-      "actual_location": null,
-      "booth": 28,
-      "start_min": 1245,
-      "end_min": 1305,
+      "actual_location": "VILLENT秋葉原",
+      "booth": 29,
+      "start_min": 1260,
+      "end_min": 1320,
       "note": null,
       "linked_live_event_ids": [
         "L-6-SOUNDNOTE AKIHABARA-12"
-      ]
+      ],
+      "location_id": "villent",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-345",
@@ -8383,14 +8956,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0299",
       "venue": "SOUNDNOTE AKIHABARA",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 29,
       "start_min": 1105,
       "end_min": 1165,
       "note": null,
       "linked_live_event_ids": [
         "L-6-SOUNDNOTE AKIHABARA-4"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-346",
@@ -8398,14 +8973,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0303",
       "venue": "SOUNDNOTE AKIHABARA",
-      "actual_location": null,
-      "booth": 29,
-      "start_min": 1190,
-      "end_min": 1250,
+      "actual_location": "RAUM KANDA",
+      "booth": 26,
+      "start_min": 1205,
+      "end_min": 1265,
       "note": null,
       "linked_live_event_ids": [
         "L-6-SOUNDNOTE AKIHABARA-9"
-      ]
+      ],
+      "location_id": "raum",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-347",
@@ -8413,14 +8990,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0176",
       "venue": "SOUNDNOTE AKIHABARA",
-      "actual_location": null,
+      "actual_location": "VILLENT秋葉原",
       "booth": 29,
-      "start_min": 1260,
-      "end_min": 1320,
+      "start_min": 1190,
+      "end_min": 1250,
       "note": null,
       "linked_live_event_ids": [
         "L-6-SOUNDNOTE AKIHABARA-13"
-      ]
+      ],
+      "location_id": "villent",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-348",
@@ -8428,14 +9007,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0300",
       "venue": "SOUNDNOTE AKIHABARA",
-      "actual_location": null,
+      "actual_location": "ミーティングスペースAP秋葉原",
       "booth": 30,
       "start_min": 1120,
       "end_min": 1180,
       "note": null,
       "linked_live_event_ids": [
         "L-6-SOUNDNOTE AKIHABARA-5"
-      ]
+      ],
+      "location_id": "ap",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-349",
@@ -8443,14 +9024,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0307",
       "venue": "SOUNDNOTE AKIHABARA",
-      "actual_location": null,
+      "actual_location": "ふれあい貸し会議室 秋葉原No.53",
       "booth": 30,
       "start_min": 1190,
       "end_min": 1250,
       "note": null,
       "linked_live_event_ids": [
         "L-6-SOUNDNOTE AKIHABARA-16"
-      ]
+      ],
+      "location_id": "fureai",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-350",
@@ -8458,14 +9041,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0155",
       "venue": "SOUNDNOTE AKIHABARA",
-      "actual_location": null,
+      "actual_location": "ふれあい貸し会議室 秋葉原No.53",
       "booth": 30,
       "start_min": 1275,
       "end_min": 1335,
       "note": null,
       "linked_live_event_ids": [
         "L-6-SOUNDNOTE AKIHABARA-14"
-      ]
+      ],
+      "location_id": "fureai",
+      "location_status": "interpreted_header"
     },
     {
       "id": "M001-351",
@@ -8480,7 +9065,9 @@
       "note": null,
       "linked_live_event_ids": [
         "L-6-SOUNDNOTE AKIHABARA-15"
-      ]
+      ],
+      "location_id": null,
+      "location_status": "unresolved"
     },
     {
       "id": "M001-352",
@@ -8488,14 +9075,16 @@
       "kind": "meet",
       "artist_id": "SP26-A0308",
       "venue": "SOUNDNOTE AKIHABARA",
-      "actual_location": null,
+      "actual_location": "ふれあい貸し会議室 秋葉原No.53",
       "booth": 31,
       "start_min": 1205,
       "end_min": 1265,
       "note": null,
       "linked_live_event_ids": [
         "L-6-SOUNDNOTE AKIHABARA-17"
-      ]
+      ],
+      "location_id": "fureai",
+      "location_status": "interpreted_header"
     },
     {
       "id": "EN-5-01-01",

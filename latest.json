@@ -1,15 +1,17 @@
 {
   "event": "spark2026-winter",
-  "data": "schedule-d006.json",
-  "dataVersion": "D006",
-  "meet": "meet-m003.json",
-  "meetVersion": "M003",
-  "appVersion": "v10.4",
+  "data": "schedule-d007.json",
+  "dataVersion": "D007",
+  "meet": "meet-m004.json",
+  "meetVersion": "M004",
+  "appVersion": "v10.11",
   "iconVersion": "v2",
   "ennichiVersion": "E001",
   "ennichi": "ennichi-e001.json",
-  "artistVersion": "A019",
+  "artistVersion": "A020",
   "venueVersion": "V004",
-  "noticeVersion": "N001",
-  "notices": "change-notices.json"
+  "noticeVersion": "N002",
+  "notices": "change-notices.json",
+  "meetVenueVersion": "MV003",
+  "meetVenues": "meet-venue-master.json"
 }

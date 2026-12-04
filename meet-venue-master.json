@@ -1,0 +1,215 @@
+{
+  "status": "release_candidate",
+  "venues": [
+    {
+      "id": "bell",
+      "name": "ベルサール秋葉原",
+      "address": "東京都千代田区外神田3-12-8",
+      "building": "住友不動産秋葉原ビル",
+      "source": "https://www.bellesalle.co.jp/shisetsu/tokyo/bs_akihabara/",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E5%A4%96%E7%A5%9E%E7%94%B03-12-8%20%E4%BD%8F%E5%8F%8B%E4%B8%8D%E5%8B%95%E7%94%A3%E7%A7%8B%E8%91%89%E5%8E%9F%E3%83%93%E3%83%AB",
+      "map_status": "address_query_not_pin_verified",
+      "supplement_source": "施設公開情報（当アプリ調べ）"
+    },
+    {
+      "id": "conv5",
+      "name": "秋葉原コンベンションホール5F",
+      "address": "東京都千代田区外神田1-18-13",
+      "building": "秋葉原ダイビル5F",
+      "source": "https://www.akibahall.jp/access.html",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E5%A4%96%E7%A5%9E%E7%94%B01-18-13%20%E7%A7%8B%E8%91%89%E5%8E%9F%E3%83%80%E3%82%A4%E3%83%93%E3%83%AB5F",
+      "map_status": "address_query_not_pin_verified",
+      "supplement_source": "施設公開情報（当アプリ調べ）"
+    },
+    {
+      "id": "conv2",
+      "name": "秋葉原コンベンションホール2F ホワイエ",
+      "address": "東京都千代田区外神田1-18-13",
+      "building": "秋葉原ダイビル2F",
+      "source": "https://www.akibahall.jp/access.html",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E5%A4%96%E7%A5%9E%E7%94%B01-18-13%20%E7%A7%8B%E8%91%89%E5%8E%9F%E3%83%80%E3%82%A4%E3%83%93%E3%83%AB2F",
+      "map_status": "address_query_not_pin_verified",
+      "supplement_source": "施設公開情報（当アプリ調べ）"
+    },
+    {
+      "id": "udx",
+      "name": "秋葉原UDX 6F 605",
+      "address": "東京都千代田区外神田4-14-1",
+      "building": "秋葉原UDX 6F",
+      "source": "https://udx-akibaspace.jp/conference/",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E5%A4%96%E7%A5%9E%E7%94%B04-14-1%20%E7%A7%8B%E8%91%89%E5%8E%9FUDX%206F",
+      "map_status": "address_query_not_pin_verified",
+      "supplement_source": "施設公開情報（当アプリ調べ）"
+    },
+    {
+      "id": "oneup",
+      "name": "OneUp末広町",
+      "address": "東京都千代田区外神田5-1-13",
+      "building": "",
+      "source": "https://www.instabase.jp/space/3819377706",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E5%A4%96%E7%A5%9E%E7%94%B05-1-13",
+      "map_status": "address_query_not_pin_verified",
+      "supplement_source": "施設公開情報（当アプリ調べ）",
+      "caution": "公開住所を掲載しています。入口・階数は主催者・出演者の案内をご確認ください。"
+    },
+    {
+      "id": "glade",
+      "name": "グレイドパーク秋葉原",
+      "address": "東京都千代田区外神田1-15-18",
+      "building": "奥山ビル8F",
+      "source": "https://www.time-sharing.jp/forparty/gplist/focus010",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E5%A4%96%E7%A5%9E%E7%94%B01-15-18%20%E5%A5%A5%E5%B1%B1%E3%83%93%E3%83%AB8F",
+      "map_status": "address_query_not_pin_verified",
+      "supplement_source": "施設公開情報（当アプリ調べ）"
+    },
+    {
+      "id": "rooms",
+      "name": "貸し会議室ルームス 神田／淡路町店",
+      "address": "東京都千代田区神田司町2-7-6",
+      "building": "鈴木ビル2F",
+      "source": "https://www.spacemarket.com/spaces/oa-wbavfw3nmtfdr/",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E7%A5%9E%E7%94%B0%E5%8F%B8%E7%94%BA2-7-6%20%E9%88%B4%E6%9C%A8%E3%83%93%E3%83%AB2F",
+      "map_status": "address_query_not_pin_verified",
+      "supplement_source": "施設公開情報（当アプリ調べ）"
+    },
+    {
+      "id": "good",
+      "name": "Good Space会議室 神田梶山ビル3F",
+      "address": "東京都千代田区内神田2-13-2",
+      "building": "梶山ビル3F",
+      "source": "https://upnow.jp/goodspace/kandakaigisitsu",
+      "map_url": "https://maps.app.goo.gl/swBd5kMpfsyzRjUQA",
+      "map_status": "operator_published_link_not_opened",
+      "supplement_source": "施設公開情報（当アプリ調べ）"
+    },
+    {
+      "id": "river",
+      "name": "RIVERLD神田",
+      "address": "東京都千代田区神田鍛冶町3-5-12",
+      "building": "大橋ビル4F",
+      "source": "https://chinchilla.or.jp/events/venues/riverld-kanda/",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E7%A5%9E%E7%94%B0%E9%8D%9B%E5%86%B6%E7%94%BA3-5-12%20%E5%A4%A7%E6%A9%8B%E3%83%93%E3%83%AB4F",
+      "map_status": "address_query_not_pin_verified",
+      "supplement_source": "施設公開情報（当アプリ調べ）"
+    },
+    {
+      "id": "ap",
+      "name": "ミーティングスペースAP秋葉原",
+      "address": "東京都台東区秋葉原1-1",
+      "building": "秋葉原ビジネスセンター",
+      "source": "https://www.tc-forum.co.jp/ap-akihabara/access/",
+      "map_url": "https://goo.gl/maps/8PoisM8qGuurhVpz5",
+      "map_status": "operator_published_link_not_opened",
+      "supplement_source": "施設公開情報（当アプリ調べ）"
+    },
+    {
+      "id": "base",
+      "name": "BUSINESS SYNDICATE KANDA BASE",
+      "address": "東京都千代田区神田須田町1-13-7",
+      "building": "リアライズ神田ビル5F",
+      "source": "https://business-syndicate.stores.jp/reserve/kanda-base",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E7%A5%9E%E7%94%B0%E9%A0%88%E7%94%B0%E7%94%BA1-13-7%20%E3%83%AA%E3%82%A2%E3%83%A9%E3%82%A4%E3%82%BA%E7%A5%9E%E7%94%B0%E3%83%93%E3%83%AB5F",
+      "map_status": "address_query_not_pin_verified",
+      "supplement_source": "施設公開情報（当アプリ調べ）"
+    },
+    {
+      "id": "culture",
+      "name": "AKIBAカルチャーズ劇場",
+      "address": "東京都千代田区外神田1-7-6",
+      "building": "AKIBAカルチャーズZONE B1F",
+      "source": "https://akibalive.jp/access/",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E5%A4%96%E7%A5%9E%E7%94%B01-7-6%20AKIBA%E3%82%AB%E3%83%AB%E3%83%81%E3%83%A3%E3%83%BC%E3%82%BAZONE%20B1F",
+      "map_status": "address_query_not_pin_verified",
+      "supplement_source": "施設公開情報（当アプリ調べ）"
+    },
+    {
+      "id": "yoyo",
+      "name": "YOYO秋葉原",
+      "address": "東京都千代田区神田和泉町1-11-17",
+      "building": "プラントビル",
+      "source": "https://www.spacemarket.com/spaces/cfhf9lvaio7gu4wt/",
+      "map_url": "https://www.google.com/maps/place/%E3%80%92101-0024%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E7%A5%9E%E7%94%B0%E5%92%8C%E6%B3%89%E7%94%BA%E3%83%97%E3%83%A9%E3%83%B3%E3%83%88%E3%83%93%E3%83%AB/",
+      "map_status": "operator_published_link_not_opened",
+      "supplement_source": "施設公開情報（当アプリ調べ）",
+      "caution": "地図サービスによって住所表記が異なります。プラントビルと主催者・出演者の案内をご確認ください。",
+      "latitude": 35.6995554,
+      "longitude": 139.7778619,
+      "apple_map_url": "https://maps.apple.com/?daddr=35.6995554,139.7778619&dirflg=w",
+      "coordinate_evidence": "利用者提供のGoogle Maps・Apple Maps画面（2026-12-04）で座標と外観の整合を確認。施設掲載住所とApple逆引き住所は相違。入口未確認。"
+    },
+    {
+      "id": "aivic",
+      "name": "Aivicスペース秋葉原",
+      "address": "東京都千代田区神田須田町2-17-13",
+      "building": "清水惣ビルB1",
+      "source": "https://upnow.jp/aivic/aivicpartyakb",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E7%A5%9E%E7%94%B0%E9%A0%88%E7%94%B0%E7%94%BA2-17-13%20%E6%B8%85%E6%B0%B4%E6%83%A3%E3%83%93%E3%83%ABB1",
+      "map_status": "address_query_not_pin_verified",
+      "supplement_source": "施設公開情報（当アプリ調べ）"
+    },
+    {
+      "id": "garage",
+      "name": "GARAGE AKIHABARA",
+      "address": "東京都千代田区岩本町3-6-5",
+      "building": "木所ビル3F",
+      "source": "https://www.spacemarket.com/spaces/garage_akihabara/",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E5%B2%A9%E6%9C%AC%E7%94%BA3-6-5%20%E6%9C%A8%E6%89%80%E3%83%93%E3%83%AB3F",
+      "map_status": "address_query_not_pin_verified",
+      "supplement_source": "施設公開情報（当アプリ調べ）"
+    },
+    {
+      "id": "stella",
+      "name": "アキバステラキューブ",
+      "address": "東京都千代田区外神田6-14-2",
+      "building": "サカイ末広ビル2F",
+      "source": "https://akiba-stella-cube.com/",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E5%A4%96%E7%A5%9E%E7%94%B06-14-2%20%E3%82%B5%E3%82%AB%E3%82%A4%E6%9C%AB%E5%BA%83%E3%83%93%E3%83%AB2F",
+      "map_status": "address_query_not_pin_verified",
+      "supplement_source": "施設公開情報（当アプリ調べ）"
+    },
+    {
+      "id": "spemo",
+      "name": "524_SpemoLounge秋葉原",
+      "address": "東京都千代田区外神田3-11-6",
+      "building": "",
+      "source": "https://www.spacemarket.com/spaces/ygtbnpjemoksqu0p/",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E5%A4%96%E7%A5%9E%E7%94%B03-11-6",
+      "map_status": "address_query_not_pin_verified",
+      "supplement_source": "施設公開情報（当アプリ調べ）",
+      "caution": "公開住所を掲載しています。入口・階数は主催者・出演者の案内をご確認ください。"
+    },
+    {
+      "id": "raum",
+      "name": "RAUM KANDA",
+      "address": "東京都千代田区内神田3-22-6",
+      "building": "ニューカナイビル",
+      "source": "https://karabako-gmo.com/reserve/7044d391-8e95-4bd9-9d68-301fc1cc3dca",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E5%86%85%E7%A5%9E%E7%94%B03-22-6%20%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%AB%E3%83%8A%E3%82%A4%E3%83%93%E3%83%AB",
+      "map_status": "address_query_not_pin_verified",
+      "supplement_source": "施設公開情報（当アプリ調べ）",
+      "caution": "施設には5F・6Fの掲載があります。今回使用する階は主催者・出演者の案内をご確認ください。",
+      "additional_source": "https://karabako-gmo.com/reserve/8e468581-71d6-4713-baf9-c0cb6a0197db"
+    },
+    {
+      "id": "villent",
+      "name": "VILLENT秋葉原",
+      "address": "東京都千代田区岩本町3-11-7",
+      "building": "滝上ビル2F西側",
+      "source": "https://www.spacemarket.com/spaces/villentakihabara/",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E5%B2%A9%E6%9C%AC%E7%94%BA3-11-7%20%E6%BB%9D%E4%B8%8A%E3%83%93%E3%83%AB2F%E8%A5%BF%E5%81%B4",
+      "map_status": "address_query_not_pin_verified",
+      "supplement_source": "施設公開情報（当アプリ調べ）"
+    },
+    {
+      "id": "fureai",
+      "name": "ふれあい貸し会議室 秋葉原No.53",
+      "address": "東京都千代田区神田佐久間町2-15",
+      "building": "秋葉原加藤ビル6F",
+      "source": "https://fureai.space/list/id/120282",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E7%A5%9E%E7%94%B0%E4%BD%90%E4%B9%85%E9%96%93%E7%94%BA2-15%20%E7%A7%8B%E8%91%89%E5%8E%9F%E5%8A%A0%E8%97%A4%E3%83%93%E3%83%AB6F",
+      "map_status": "address_query_not_pin_verified",
+      "supplement_source": "施設公開情報（当アプリ調べ）"
+    }
+  ],
+  "version": "MV003"
+}

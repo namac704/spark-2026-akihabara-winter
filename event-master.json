@@ -11,5 +11,17 @@
     "conventionA": "convention",
     "conventionB": "convention",
     "ennichi": "ennichi"
-  }
+  },
+  "wristband_exchange": {
+    "days": [
+      "2026-12-05",
+      "2026-12-06"
+    ],
+    "start_min": 480,
+    "end_min": null,
+    "venue_id": "bell",
+    "source": "https://x.com/SPARK_Fes",
+    "evidence": "主催者公式X投稿の利用者提供スクリーンショット（2026-12-04 18:16確認）"
+  },
+  "area_map_status": "organizer_published_2026-12-04"
 }

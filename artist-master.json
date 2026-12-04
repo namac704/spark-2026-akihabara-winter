@@ -1,7 +1,7 @@
 {
   "event": "spark2026-winter",
   "scope": "event",
-  "version": "A019",
+  "version": "A020",
   "artists": [
     {
       "id": "SP26-A0001",
@@ -285,7 +285,9 @@
       ],
       "reading": "",
       "official_x": "https://x.com/kirafore_info",
-      "search_candidates": [],
+      "search_candidates": [
+        "きらめき☆アンフォレント"
+      ],
       "research": {
         "official_x": "https://x.com/kirafore_info",
         "aliases": [
@@ -317,6 +319,11 @@
             "キラフォレ"
           ],
           "evidence": "third-party directory search metadata or explicit description; not verified official X"
+        },
+        "A020": {
+          "source": "user-provided reading or kana transcription of display name",
+          "reading_candidate": "きらめき☆アンフォレント",
+          "official_reading_verified": false
         }
       },
       "research_status": "partial",
@@ -1113,7 +1120,9 @@
       "aliases": [],
       "reading": "",
       "official_x": "https://x.com/yoyoyo01f",
-      "search_candidates": [],
+      "search_candidates": [
+        "よーよーよー"
+      ],
       "research": {
         "A007": {
           "date": "2026-12-03",
@@ -1146,6 +1155,11 @@
           "notes": "本人のライブ・特典告知",
           "candidate": "https://x.com/yoyoyo01f",
           "review_pass": 9
+        },
+        "A020": {
+          "source": "user-provided reading or kana transcription of display name",
+          "reading_candidate": "よーよーよー",
+          "official_reading_verified": false
         }
       },
       "research_status": "partial",
@@ -5857,7 +5871,9 @@
       "aliases": [],
       "reading": "",
       "official_x": "https://x.com/bunsuirei_1015",
-      "search_candidates": [],
+      "search_candidates": [
+        "ぶんすいれい"
+      ],
       "research": {
         "A009": {
           "source": "https://mawaseru.live/e/spark202612-winter/",
@@ -5873,6 +5889,11 @@
           "notes": "Pass7: 公式FC運営会社の明示",
           "candidate": "https://x.com/bunsuirei_1015",
           "review_pass": 9
+        },
+        "A020": {
+          "source": "user-provided reading or kana transcription of display name",
+          "reading_candidate": "ぶんすいれい",
+          "official_reading_verified": false
         }
       },
       "research_status": "pending",
@@ -12303,6 +12324,7 @@
       "reading": "",
       "official_x": "https://x.com/FULABI_STAFF",
       "search_candidates": [
+        "ふらさーびっくる",
         "フラビ"
       ],
       "research": {
@@ -12320,6 +12342,11 @@
           "evidence_url": "",
           "checked_at": "2026-12-04T05:06:25.153Z",
           "method": "human_review"
+        },
+        "A020": {
+          "source": "user-provided reading or kana transcription of display name",
+          "reading_candidate": "ふらさーびっくる",
+          "official_reading_verified": false
         }
       },
       "research_status": "pending",
@@ -12653,6 +12680,11 @@
           "evidence_url": "",
           "checked_at": "2026-12-04T05:06:48.653Z",
           "method": "human_review"
+        },
+        "A020": {
+          "source": "user-provided reading or kana transcription of display name",
+          "reading_candidate": "わらうかどにはふくきたる",
+          "official_reading_verified": false
         }
       },
       "research_status": "pending",
@@ -13159,6 +13191,11 @@
           "evidence_url": "",
           "checked_at": "2026-12-04T05:10:18.118Z",
           "method": "human_review"
+        },
+        "A020": {
+          "source": "user-provided reading or kana transcription of display name",
+          "reading_candidate": "てんか",
+          "official_reading_verified": false
         }
       },
       "research_status": "pending",
