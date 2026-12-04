@@ -1,5 +1,5 @@
 {
-  "version": "V003",
+  "version": "V004",
   "checked": "2026-12-03",
   "venues": [
     {
@@ -68,12 +68,14 @@
     {
       "id": "ennichi",
       "name": "縁日会場",
-      "address": "東京都千代田区外神田3-12-8",
-      "building": "ベルサール秋葉原1F エントランス（出演者告知をもとに独自整理・主催者未確認）",
+      "address": null,
+      "building": null,
       "latitude": null,
       "longitude": null,
       "location_status": "saturday_artist_announcements_sunday_unverified",
-      "source": "https://www.instalker.org/PtA_staff"
+      "source": "https://www.instalker.org/PtA_staff",
+      "reference_address": "東京都千代田区外神田3-12-8",
+      "reference_building": "ベルサール秋葉原1F エントランス（出演者告知をもとに独自整理・主催者未確認）"
     }
   ]
 }

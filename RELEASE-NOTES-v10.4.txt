@@ -1,0 +1,1 @@
+v10.4: automatic update with session state; JST initial position; search ordering and clear; unconfirmed guidance and no ennichi maps. Data D006/M003/E001/A019/N001 unchanged. V004 venue reference separation. iOS SW real network test pending.
