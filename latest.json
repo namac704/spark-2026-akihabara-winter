@@ -4,11 +4,11 @@
   "dataVersion": "D006",
   "meet": "meet-m003.json",
   "meetVersion": "M003",
-  "appVersion": "v10.2",
+  "appVersion": "v10.3",
   "iconVersion": "v2",
   "ennichiVersion": "E001",
   "ennichi": "ennichi-e001.json",
-  "artistVersion": "A018",
+  "artistVersion": "A019",
   "venueVersion": "V003",
   "noticeVersion": "N001",
   "notices": "change-notices.json"

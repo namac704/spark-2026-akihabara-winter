@@ -1,7 +1,7 @@
 {
   "event": "spark2026-winter",
   "scope": "event",
-  "version": "A018",
+  "version": "A019",
   "artists": [
     {
       "id": "SP26-A0001",
@@ -7554,11 +7554,9 @@
       "display_name": "spiralia",
       "sources": [],
       "aliases": [],
-      "reading": "",
+      "reading": "スピラリア",
       "official_x": "https://x.com/spiralia_info",
-      "search_candidates": [
-        "スパイラリア"
-      ],
+      "search_candidates": [],
       "research": {
         "A004_candidates": {
           "date": "2026-12-03",
@@ -7581,6 +7579,12 @@
           "notes": "本人のラジオ出演告知",
           "candidate": "https://x.com/spiralia_info",
           "review_pass": 9
+        },
+        "A019": {
+          "date": "2026-12-04",
+          "source": "user supplied IMG_0674.png, official X display name",
+          "reading": "スピラリア",
+          "previous_unverified_candidate": "スパイラリア"
         }
       },
       "research_status": "pending",

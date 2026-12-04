@@ -1,0 +1,2 @@
+v10.3 / A019
+spiralia: official reading スピラリア added; removed unverified スパイラリア candidate. No schedule or X URL changes.
