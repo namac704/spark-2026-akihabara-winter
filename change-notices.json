@@ -1,5 +1,5 @@
 {
-  "version": "N005",
+  "version": "N006",
   "event": "spark2026-winter",
   "records": [
     {
@@ -95,6 +95,19 @@
       "source": "https://x.com/eclatcia_eip/status/2129021070636355981",
       "reported_post": "https://x.com/eclatcia_eip/status/2129021070636355981",
       "evidence_status": "user_supplied_artist_x_screenshot_and_url"
+    },
+    {
+      "day": "6",
+      "kind": "meet",
+      "name": "ADMIRAL×BANQUET",
+      "start": 1135,
+      "short": "",
+      "detail": "会場は出演者公式告知に基づく",
+      "status": "venue_confirmed",
+      "source": "https://x.com/adban_official/status/2129055749326463422",
+      "reported_post": "https://x.com/adban_official/status/2129055749326463422",
+      "evidence_status": "user_supplied_artist_x_screenshot_and_url",
+      "published_at": "2026-12-05T12:30:00+09:00"
     }
   ],
   "confirmed_evidence": [

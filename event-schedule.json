@@ -9058,7 +9058,7 @@
       "kind": "meet",
       "artist_id": "SP26-A0306",
       "venue": "SOUNDNOTE AKIHABARA",
-      "actual_location": null,
+      "actual_location": "ふれあい貸し会議室 秋葉原No.53",
       "booth": 31,
       "start_min": 1135,
       "end_min": 1195,
@@ -9066,8 +9066,15 @@
       "linked_live_event_ids": [
         "L-6-SOUNDNOTE AKIHABARA-15"
       ],
-      "location_id": null,
-      "location_status": "unresolved"
+      "location_id": "fureai",
+      "location_status": "artist_confirmed",
+      "location_review": {
+        "basis": "出演者公式告知",
+        "evidence": "https://x.com/adban_official/status/2129055749326463422",
+        "date": "2026-12-05",
+        "published_at": "2026-12-05T12:30:00+09:00",
+        "evidence_status": "user_supplied_artist_x_screenshot_and_url"
+      }
     },
     {
       "id": "M001-352",
