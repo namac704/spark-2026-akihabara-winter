@@ -1,5 +1,5 @@
 {
-  "version": "N003",
+  "version": "N004",
   "event": "spark2026-winter",
   "records": [
     {
@@ -45,6 +45,17 @@
       "detail": "移動の都合により特典会時間が短くなる可能性あり（出演者告知）",
       "status": "informational",
       "source": "利用者提供出演者公式告知画像"
+    },
+    {
+      "day": "5",
+      "kind": "ennichi",
+      "name": "PATI PATI CANDY...☆",
+      "start": 725,
+      "short": "参加辞退",
+      "detail": "縁日参加辞退（出演者公式告知）",
+      "status": "cancelled",
+      "source": "https://x.com/pati_pati_candy",
+      "evidence_status": "user_supplied_artist_x_screenshot_2026-12-04"
     }
   ]
 }
