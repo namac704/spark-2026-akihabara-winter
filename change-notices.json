@@ -1,5 +1,5 @@
 {
-  "version": "N004",
+  "version": "N005",
   "event": "spark2026-winter",
   "records": [
     {
@@ -32,9 +32,10 @@
       "name": "SEKAIE☆",
       "start": 1020,
       "short": "要確認",
-      "detail": "時刻・ブース要確認（出演者告知：17:50〜18:50／8番）",
+      "detail": "時刻・ブース要確認（出演者告知17:50〜18:50／8番）",
       "status": "unresolved",
-      "source": "利用者提供出演者公式告知画像・主催者資料"
+      "source": "利用者提供出演者公式告知画像・主催者資料",
+      "reported_post": "https://x.com/sekaieofficial/status/2128374239170543967"
     },
     {
       "day": "5",
@@ -42,9 +43,10 @@
       "name": "PHiZZ",
       "start": 1055,
       "short": "短縮可能性",
-      "detail": "移動の都合により特典会時間が短くなる可能性あり（出演者告知）",
+      "detail": "特典会早期終了の可能性あり",
       "status": "informational",
-      "source": "利用者提供出演者公式告知画像"
+      "source": "利用者提供出演者公式告知画像",
+      "reported_post": "https://x.com/phizz_official/status/2129021779574419592"
     },
     {
       "day": "5",
@@ -52,10 +54,65 @@
       "name": "PATI PATI CANDY...☆",
       "start": 725,
       "short": "参加辞退",
-      "detail": "縁日参加辞退（出演者公式告知）",
+      "detail": "縁日参加辞退",
       "status": "cancelled",
       "source": "https://x.com/pati_pati_candy",
-      "evidence_status": "user_supplied_artist_x_screenshot_2026-12-04"
+      "evidence_status": "user_supplied_artist_x_screenshot_2026-12-04",
+      "reported_post": "https://x.com/pati_pati_candy/status/2128873444913856731"
+    },
+    {
+      "day": "5",
+      "kind": "meet",
+      "name": "iCONiQ",
+      "start": 1135,
+      "short": "早期終了",
+      "detail": "19:55より早く終了",
+      "status": "informational",
+      "source": "https://x.com/iconiq_official/status/2129003280143700060",
+      "reported_post": "https://x.com/iconiq_official/status/2129003280143700060",
+      "evidence_status": "user_supplied_artist_x_screenshot_and_url"
+    },
+    {
+      "day": "6",
+      "kind": "meet",
+      "name": "éclatcia",
+      "start": 945,
+      "short": "短縮可能性",
+      "detail": "特典会早期終了の可能性あり",
+      "status": "informational",
+      "source": "https://x.com/eclatcia_eip/status/2129021070636355981",
+      "reported_post": "https://x.com/eclatcia_eip/status/2129021070636355981",
+      "evidence_status": "user_supplied_artist_x_screenshot_and_url"
+    },
+    {
+      "day": "6",
+      "kind": "live",
+      "name": "éclatcia",
+      "start": 920,
+      "short": "5人出演",
+      "detail": "山口紗弥欠席・5人出演",
+      "status": "informational",
+      "source": "https://x.com/eclatcia_eip/status/2129021070636355981",
+      "reported_post": "https://x.com/eclatcia_eip/status/2129021070636355981",
+      "evidence_status": "user_supplied_artist_x_screenshot_and_url"
+    }
+  ],
+  "confirmed_evidence": [
+    {
+      "day": "6",
+      "kind": "meet",
+      "name": "VVSiS",
+      "start": 1090,
+      "reported_post": "https://x.com/vvsis_official/status/2128791432856998058",
+      "detail": "18:10〜19:10採用済み"
+    },
+    {
+      "day": "5",
+      "kind": "meet",
+      "name": "スターチスのラブレター",
+      "start": 1165,
+      "reported_post": "https://x.com/stalove_staff/status/2128863979183526229",
+      "detail": "19:25〜20:25採用済み"
     }
   ]
 }
