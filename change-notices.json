@@ -1,5 +1,5 @@
 {
-  "version": "N006",
+  "version": "N007",
   "event": "spark2026-winter",
   "records": [
     {
@@ -79,18 +79,6 @@
       "start": 945,
       "short": "短縮可能性",
       "detail": "特典会早期終了の可能性あり",
-      "status": "informational",
-      "source": "https://x.com/eclatcia_eip/status/2129021070636355981",
-      "reported_post": "https://x.com/eclatcia_eip/status/2129021070636355981",
-      "evidence_status": "user_supplied_artist_x_screenshot_and_url"
-    },
-    {
-      "day": "6",
-      "kind": "live",
-      "name": "éclatcia",
-      "start": 920,
-      "short": "5人出演",
-      "detail": "山口紗弥欠席・5人出演",
       "status": "informational",
       "source": "https://x.com/eclatcia_eip/status/2129021070636355981",
       "reported_post": "https://x.com/eclatcia_eip/status/2129021070636355981",
